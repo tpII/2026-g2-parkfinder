@@ -10,6 +10,8 @@ struct EventoPlaza {
   int plaza;        // Número de plaza (1, 2, ...)
   bool ocupada;     // true = ocupada, false = libre
   float distancia;  // Distancia medida en cm (-1 si no hubo eco)
+  unsigned long inicioDeteccion;  // millis() de la primera lectura que indicó
+                                  // el cambio (para medir la latencia)
 };
 
 // Configura los pines de todas las plazas. Llamar en setup().

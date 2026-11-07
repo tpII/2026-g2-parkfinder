@@ -2,7 +2,9 @@
 publica el ESP32 y ejecuta el pipeline.
 
 Tópicos (acordados con el equipo del ESP32):
-  parkfinder/plaza/<n>     ->  "ocupada" | "libre"
+  parkfinder/plaza/<n>     ->  "ocupada" | "libre", opcionalmente seguido de
+                               los ms entre la primera lectura del sensor y la
+                               publicación ("ocupada 1532"), para medir la latencia
   plaza 1 = izquierda vista desde la cámara, plaza 2 = derecha.
   parkfinder/esp32/estado  ->  "conectado" | "desconectado"
   "desconectado" es la última voluntad del ESP32: la publica el broker si el
@@ -36,8 +38,14 @@ import paho.mqtt.client as mqtt
 from base_datos import BaseDatos
 from captura import FuenteCamara, FuenteCarpeta
 from motores.motor_tesseract import MotorTesseract
-from pipeline import BASE_POR_DEFECTO, Pipeline, ahora, esperar_reloj
+from datetime import datetime, timedelta
+
+from pipeline import BASE_POR_DEFECTO, Pipeline, ahora, esperar_reloj, hora_deteccion
 from recorte import cargar_plazas
+
+# Un aviso "ocupada" repetido cuya detección es posterior al ingreso abierto
+# (con este margen) puede ser otro vehículo: se lee la patente para verificarlo.
+MARGEN_OTRO_VEHICULO = timedelta(seconds=5)
 
 PREFIJO = "parkfinder/plaza/"
 ESTADOS = {"ocupada", "libre"}
@@ -59,14 +67,20 @@ def calentar_motor(motor):
 
 
 def interpretar(topico, contenido):
-    """(plaza, estado) de un mensaje, o None si no respeta el formato acordado."""
+    """(plaza, estado, deteccion_ms) de un mensaje, o None si no respeta el
+    formato acordado. deteccion_ms es None si el ESP32 no la informó."""
     if not topico.startswith(PREFIJO):
         return None
     plaza = topico[len(PREFIJO):]
-    estado = contenido.strip().lower()
-    if not plaza or "/" in plaza or estado not in ESTADOS:
+    partes = contenido.strip().lower().split()
+    if not plaza or "/" in plaza or not 1 <= len(partes) <= 2 or partes[0] not in ESTADOS:
         return None
-    return plaza, estado
+    deteccion_ms = None
+    if len(partes) == 2:
+        if not partes[1].isdigit():
+            return None
+        deteccion_ms = int(partes[1])
+    return plaza, partes[0], deteccion_ms
 
 
 class Servicio:
@@ -115,11 +129,17 @@ class Servicio:
         if evento is None:
             log.warning("mensaje con formato inválido, ignorado: %s %r", mensaje.topic, contenido)
             return
-        self.eventos.put((*evento, time.perf_counter()))
+        plaza, estado, deteccion_ms = evento
+        if mensaje.retain:
+            # Mensaje retenido que entrega el broker al suscribirse: el tiempo
+            # se calculó cuando el ESP32 lo publicó, quizás hace mucho, y no
+            # sirve para fechar la detección.
+            deteccion_ms = None
+        self.eventos.put((plaza, estado, time.perf_counter(), deteccion_ms))
 
     # --- Atención de eventos (hilo principal) ---
 
-    def atender(self, plaza, estado, recibido):
+    def atender(self, plaza, estado, recibido, deteccion_ms=None):
         if plaza == CONEXION:
             self.atender_conexion(estado)
             return
@@ -127,7 +147,10 @@ class Servicio:
             log.warning("aviso de una plaza no configurada: %s", plaza)
             return
         if self.estado[plaza] == estado:
-            log.info("plaza %s ya estaba %s: aviso repetido, ignorado", plaza, estado)
+            if estado == "ocupada" and self.posible_otro_vehiculo(plaza, recibido, deteccion_ms):
+                self.verificar_vehiculo(plaza, recibido, deteccion_ms)
+            else:
+                log.info("plaza %s ya estaba %s: aviso repetido, ignorado", plaza, estado)
             return
 
         if estado == "ocupada":
@@ -135,7 +158,7 @@ class Servicio:
             # quieto, pero en la maqueta la mano puede seguir tapando la
             # patente después de apoyar la caja (prueba del 03/11).
             time.sleep(self.espera_captura)
-            lectura = self.pipeline.procesar_ocupada(plaza)
+            lectura = self.pipeline.procesar_ocupada(plaza, recibido, deteccion_ms)
             # El texto crudo solo se muestra si la corrección por posición cambió algo.
             crudo = "" if lectura.textos_ocr == lectura.crudas else f", OCR crudo {lectura.textos_ocr}"
             if lectura.patente:
@@ -144,11 +167,12 @@ class Servicio:
                 resultado = f"patente sin leer (sin consenso: {lectura.candidata})"
             else:
                 resultado = "patente sin leer"
+            deteccion = "" if deteccion_ms is None else f"detección {deteccion_ms / 1000:.2f} s + "
             log.info("plaza %s ocupada: %s (%d/%d votos, lecturas %s%s, OCR %.0f ms) "
-                     "%.2f s desde el aviso",
+                     "%s%.2f s desde el aviso",
                      plaza, resultado, lectura.votos,
                      lectura.capturas, lectura.crudas, crudo, lectura.tiempos_ms["ocr"],
-                     time.perf_counter() - recibido)
+                     deteccion, lectura.aviso_ms / 1000)
             if not lectura.patente:
                 self.agendar_relectura(plaza)
         else:
@@ -158,6 +182,48 @@ class Servicio:
             else:
                 log.info("plaza %s libre", plaza)
         self.estado[plaza] = estado
+
+    # --- Aviso "ocupada" repetido: ¿el mismo vehículo u otro? ---
+    # Si mientras el ESP32 estaba desconectado un vehículo salió y entró otro,
+    # al reconectarse el ESP32 solo envía "ocupada", igual que el estado
+    # conocido. Su tiempo de detección, posterior al ingreso abierto, lo delata.
+
+    def posible_otro_vehiculo(self, plaza, recibido, deteccion_ms):
+        if deteccion_ms is None:
+            return False  # aviso sin tiempo o retenido: no se puede fechar
+        abierta = self.pipeline.base.estadia_abierta(plaza)
+        if abierta is None:
+            return True  # la plaza figura ocupada pero no tiene estadía abierta
+        detectado = hora_deteccion(recibido, deteccion_ms)
+        return detectado > datetime.fromisoformat(abierta["ingreso"]) + MARGEN_OTRO_VEHICULO
+
+    def verificar_vehiculo(self, plaza, recibido, deteccion_ms):
+        time.sleep(self.espera_captura)
+        lectura = self.pipeline.leer_plaza(plaza)
+        abierta = self.pipeline.base.estadia_abierta(plaza)
+        anterior = abierta["patente"] if abierta else None
+        if abierta and lectura.patente is None:
+            # No se puede saber si es otro vehículo: se conserva la estadía.
+            log.warning("plaza %s: aviso de ocupada con detección nueva, pero no se pudo "
+                        "leer la patente (lecturas %s); se conserva la estadía de %s",
+                        plaza, lectura.crudas, anterior or "patente sin leer")
+        elif abierta and lectura.patente == anterior:
+            log.info("plaza %s: aviso de ocupada con detección nueva, mismo vehículo (%s)",
+                     plaza, anterior)
+        elif abierta and anterior is None:
+            # La estadía no tenía patente: se completa, conservando su ingreso.
+            self.pipeline.base.completar_patente(lectura, ahora())
+            self.pendientes.pop(plaza, None)
+            log.info("plaza %s: aviso de ocupada con detección nueva, patente %s completada",
+                     plaza, lectura.patente)
+        else:
+            # Otro vehículo: se cierra la estadía anterior y se abre la nueva.
+            lectura = self.pipeline.procesar_ocupada(plaza, recibido, deteccion_ms, lectura)
+            log.info("plaza %s: otro vehículo (%s); se cierra la estadía de %s",
+                     plaza, lectura.patente or "patente sin leer", anterior or "patente sin leer")
+            self.pendientes.pop(plaza, None)
+            if not lectura.patente:
+                self.agendar_relectura(plaza)
 
     def atender_conexion(self, estado):
         if not self.pipeline.base.registrar_conexion(estado, ahora()):

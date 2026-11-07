@@ -21,7 +21,9 @@ void mostrar(const EventoPlaza &e) {
 // Traduce un evento de sensores a la interfaz de comunicación
 void informar(const EventoPlaza &e) {
   mostrar(e);
-  publicarEstado(e.plaza, e.ocupada, e.distancia);
+  Serial.printf("  confirmado en %lu ms desde la primera lectura\n",
+                millis() - e.inicioDeteccion);
+  publicarEstado(e.plaza, e.ocupada, e.distancia, e.inicioDeteccion);
 }
 
 void setup() {

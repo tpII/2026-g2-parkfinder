@@ -3,7 +3,11 @@
 //
 // Temas:     parkfinder/plaza/1  (izquierda, vista desde la cámara)
 //            parkfinder/plaza/2  (derecha)
-// Contenido: "ocupada" o "libre"
+// Contenido: "ocupada" o "libre", seguido de un espacio y los milisegundos
+//            desde la primera lectura que indicó el cambio hasta la
+//            publicación (por ejemplo "ocupada 1532"). Incluye la
+//            confirmación de 1,5 s y, si no había conexión, el tiempo sin
+//            conexión. La Raspberry Pi lo usa para medir la latencia.
 // Publicación con QoS 1 y retain = true.
 //
 // Conexión:  parkfinder/esp32/estado -> "conectado" | "desconectado"
@@ -49,7 +53,9 @@ void comunicacionConectar();
 // Publica el estado de una plaza (numerada desde 1). Si no hay conexión
 // o la publicación falla, queda pendiente y se reenvía al reconectar.
 // Si se acumulan cambios, solo se envía el último (es el estado real).
-void publicarEstado(int plaza, bool ocupada, float distanciaCm);
+// inicioDeteccion: millis() de la primera lectura que indicó el cambio.
+void publicarEstado(int plaza, bool ocupada, float distanciaCm,
+                    unsigned long inicioDeteccion);
 
 // Mantiene la conexión, reconecta si se cae y reenvía los pendientes.
 // Llamar en cada loop().

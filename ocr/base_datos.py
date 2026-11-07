@@ -27,7 +27,9 @@ CREATE TABLE IF NOT EXISTS lecturas (
     t_recorte_ms    REAL,
     t_ocr_ms        REAL,
     t_total_ms      REAL,
-    relectura       INTEGER NOT NULL DEFAULT 0  -- 1: completó la patente de una estadía ya abierta
+    relectura       INTEGER NOT NULL DEFAULT 0,  -- 1: completó la patente de una estadía ya abierta
+    t_deteccion_ms  REAL,              -- ESP32: primera lectura del sensor -> publicación del aviso
+    t_aviso_ms      REAL               -- Raspberry Pi: recepción del aviso -> registro (incluye la espera)
 );
 CREATE TABLE IF NOT EXISTS estadias (
     id          INTEGER PRIMARY KEY,
@@ -35,7 +37,8 @@ CREATE TABLE IF NOT EXISTS estadias (
     patente     TEXT,                  -- NULL: plaza ocupada, patente sin leer
     ingreso     TEXT NOT NULL,
     egreso      TEXT,                  -- NULL mientras el auto sigue en la plaza
-    lectura_id  INTEGER REFERENCES lecturas(id)
+    lectura_id  INTEGER REFERENCES lecturas(id),   -- lectura del ingreso
+    relectura_id INTEGER REFERENCES lecturas(id)   -- relectura que completó la patente
 );
 CREATE INDEX IF NOT EXISTS idx_estadias_patente ON estadias(patente, egreso);
 CREATE INDEX IF NOT EXISTS idx_estadias_plaza ON estadias(plaza, egreso);
@@ -61,6 +64,12 @@ class BaseDatos:
             self._con.execute("ALTER TABLE lecturas ADD COLUMN textos_ocr TEXT")
         if "relectura" not in columnas:
             self._con.execute("ALTER TABLE lecturas ADD COLUMN relectura INTEGER NOT NULL DEFAULT 0")
+        for columna in ("t_deteccion_ms", "t_aviso_ms"):
+            if columna not in columnas:
+                self._con.execute(f"ALTER TABLE lecturas ADD COLUMN {columna} REAL")
+        columnas = {fila[1] for fila in self._con.execute("PRAGMA table_info(estadias)")}
+        if "relectura_id" not in columnas:
+            self._con.execute("ALTER TABLE estadias ADD COLUMN relectura_id INTEGER")
 
     def registrar_ingreso(self, lectura, momento):
         """Guarda la lectura y abre una estadía en la plaza. Devuelve el id de
@@ -88,7 +97,7 @@ class BaseDatos:
             if fila is None:
                 return False
             lectura_id = self._guardar_lectura(lectura, momento, relectura=True)
-            self._con.execute("UPDATE estadias SET patente = ?, lectura_id = ? WHERE id = ?",
+            self._con.execute("UPDATE estadias SET patente = ?, relectura_id = ? WHERE id = ?",
                               (lectura.patente, lectura_id, fila["id"]))
         return True
 
@@ -96,12 +105,13 @@ class BaseDatos:
         cursor = self._con.execute(
             """INSERT INTO lecturas (momento, plaza, patente, formato, votos, capturas,
                    lecturas_crudas, textos_ocr, t_captura_ms, t_recorte_ms, t_ocr_ms, t_total_ms,
-                   relectura)
-               VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                   relectura, t_deteccion_ms, t_aviso_ms)
+               VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
             (momento, lectura.plaza, lectura.patente, lectura.formato, lectura.votos,
              lectura.capturas, json.dumps(lectura.crudas), json.dumps(lectura.textos_ocr),
              lectura.tiempos_ms["captura"], lectura.tiempos_ms["recorte"],
-             lectura.tiempos_ms["ocr"], lectura.tiempos_ms["total"], int(relectura)))
+             lectura.tiempos_ms["ocr"], lectura.tiempos_ms["total"], int(relectura),
+             lectura.deteccion_ms, lectura.aviso_ms))
         return cursor.lastrowid
 
     def registrar_egreso(self, plaza, momento):
@@ -127,6 +137,12 @@ class BaseDatos:
         fila = self._con.execute(
             "SELECT estado FROM conexion_sensado ORDER BY id DESC LIMIT 1").fetchone()
         return fila["estado"] if fila else None
+
+    def estadia_abierta(self, plaza):
+        """Estadía abierta de la plaza (patente, ingreso), o None."""
+        return self._con.execute(
+            "SELECT patente, ingreso FROM estadias WHERE plaza = ? AND egreso IS NULL",
+            (plaza,)).fetchone()
 
     def buscar_patente(self, patente):
         """Estadía abierta de la patente (plaza, ingreso), o None."""

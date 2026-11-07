@@ -60,6 +60,12 @@ class PruebasRelectura(unittest.TestCase):
         fila = self.base._con.execute(
             "SELECT patente, relectura FROM lecturas ORDER BY id DESC LIMIT 1").fetchone()
         self.assertEqual((fila["patente"], fila["relectura"]), ("BJ741CY", 1))
+        # La estadía conserva la lectura del ingreso y apunta a la relectura.
+        estadia = self.base._con.execute(
+            "SELECT e.lectura_id, e.relectura_id, l.relectura FROM estadias e "
+            "JOIN lecturas l ON l.id = e.lectura_id").fetchone()
+        self.assertEqual(estadia["relectura"], 0)
+        self.assertNotEqual(estadia["relectura_id"], estadia["lectura_id"])
         # Lo encuentra el tótem (misma consulta que la estadía abierta por patente).
         self.assertEqual(self.base.buscar_patente("BJ741CY")["plaza"], "1")
 
@@ -133,6 +139,71 @@ class PruebasRelectura(unittest.TestCase):
         self.assertEqual(estados, ["conectado", "desconectado"])
         self.assertEqual(self.base.conexion_sensado(), "desconectado")
         self.assertEqual(self.fuente.capturas, 0)  # no dispara capturas
+
+    def test_guarda_los_tiempos_del_aviso(self):
+        servicio = self.servicio(["BJ741CY", "BJ741CY"])
+        servicio.atender("1", "ocupada", time.perf_counter() - 0.5, deteccion_ms=1532)
+        fila = self.base._con.execute(
+            "SELECT t_deteccion_ms, t_aviso_ms FROM lecturas").fetchone()
+        self.assertEqual(fila["t_deteccion_ms"], 1532)
+        self.assertGreaterEqual(fila["t_aviso_ms"], 500)
+
+    def test_ingreso_con_la_hora_de_llegada(self):
+        # Aviso que llega tarde (ESP32 reconectado): informó 10 min desde la detección.
+        from datetime import datetime, timedelta
+        servicio = self.servicio(["BJ741CY", "BJ741CY"])
+        servicio.atender("1", "ocupada", time.perf_counter(), deteccion_ms=600000)
+        ingreso = datetime.fromisoformat(self.abierta("1")["ingreso"])
+        atraso = datetime.now() - ingreso
+        self.assertTrue(timedelta(minutes=9, seconds=55) <= atraso <= timedelta(minutes=10, seconds=5))
+
+    def abrir_estadia(self, plaza, patente, hace_min):
+        from datetime import datetime, timedelta
+        ingreso = (datetime.now() - timedelta(minutes=hace_min)).isoformat(timespec="seconds")
+        self.base._con.execute("INSERT INTO estadias (plaza, patente, ingreso) VALUES (?, ?, ?)",
+                               (plaza, patente, ingreso))
+        self.base._con.commit()
+
+    def test_otro_vehiculo_durante_la_desconexion(self):
+        # A estaba desde hace 30 min; con el ESP32 desconectado salió y entró B.
+        self.abrir_estadia("1", "XSO059", 30)
+        servicio = self.servicio(["BJ741CY", "BJ741CY"])
+        servicio.atender("1", "ocupada", time.perf_counter(), deteccion_ms=60000)
+        estadias = self.base._con.execute(
+            "SELECT patente, egreso FROM estadias WHERE plaza = '1' ORDER BY id").fetchall()
+        self.assertEqual([(e["patente"], e["egreso"] is None) for e in estadias],
+                         [("XSO059", False), ("BJ741CY", True)])
+
+    def test_mismo_vehiculo_tras_reiniciar_el_esp32(self):
+        self.abrir_estadia("1", "XSO059", 30)
+        servicio = self.servicio(["XSO059", "XSO059"])
+        servicio.atender("1", "ocupada", time.perf_counter(), deteccion_ms=1600)
+        estadias = self.base._con.execute("SELECT patente, egreso FROM estadias").fetchall()
+        self.assertEqual([(e["patente"], e["egreso"]) for e in estadias], [("XSO059", None)])
+
+    def test_aviso_repetido_con_deteccion_vieja_no_captura(self):
+        self.abrir_estadia("1", "XSO059", 1)
+        servicio = self.servicio([])
+        servicio.atender("1", "ocupada", time.perf_counter(), deteccion_ms=600000)
+        self.assertEqual(self.fuente.capturas, 0)
+
+    def test_aviso_retenido_sin_tiempo(self):
+        servicio = self.servicio([])
+        mensaje = mock.Mock(topic="parkfinder/plaza/1", payload=b"ocupada 1600", retain=True)
+        servicio.al_recibir(None, None, mensaje)
+        self.assertIsNone(servicio.eventos.get_nowait()[3])
+        mensaje.retain = False
+        servicio.al_recibir(None, None, mensaje)
+        self.assertEqual(servicio.eventos.get_nowait()[3], 1600)
+
+    def test_interpretar_aviso(self):
+        from suscriptor import interpretar
+        self.assertEqual(interpretar("parkfinder/plaza/1", "ocupada"), ("1", "ocupada", None))
+        self.assertEqual(interpretar("parkfinder/plaza/2", "libre 1530"), ("2", "libre", 1530))
+        self.assertEqual(interpretar("parkfinder/plaza/1", " Ocupada  1532 "), ("1", "ocupada", 1532))
+        for invalido in ("ocupada x", "ocupada 1 2", "llena 10", "", "-5"):
+            self.assertIsNone(interpretar("parkfinder/plaza/1", invalido), invalido)
+        self.assertIsNone(interpretar("parkfinder/plaza/1/x", "ocupada"))
 
     @staticmethod
     def espera(servicio):

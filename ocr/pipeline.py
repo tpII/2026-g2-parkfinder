@@ -27,7 +27,7 @@ import subprocess
 import time
 from collections import Counter
 from dataclasses import dataclass, field
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from base_datos import BaseDatos
@@ -52,10 +52,21 @@ class Lectura:
     crudas: list = field(default_factory=list)   # lectura corregida de cada captura (None = sin patente)
     textos_ocr: list = field(default_factory=list)  # lo que devolvió el motor, antes de corregir
     tiempos_ms: dict = field(default_factory=dict)
+    # Latencia (solo en el ingreso disparado por un aviso del ESP32):
+    deteccion_ms: int = None   # ESP32: primera lectura del sensor -> publicación del aviso
+    aviso_ms: float = None     # Raspberry Pi: recepción del aviso -> registro en la base
 
 
 def ahora():
     return datetime.now().isoformat(timespec="seconds")
+
+
+def hora_deteccion(recibido, deteccion_ms):
+    """Hora en que el ESP32 detectó el cambio: ahora, menos lo que pasó desde
+    que llegó el aviso (recibido: time.perf_counter()) y lo que informó el
+    ESP32 desde la detección hasta la publicación."""
+    return datetime.now() - timedelta(
+        milliseconds=deteccion_ms + 1000 * (time.perf_counter() - recibido))
 
 
 # Hora del RTC (DS3231) que lee el kernel; no existe si el módulo no está.
@@ -173,9 +184,22 @@ class Pipeline:
         lectura.tiempos_ms = {etapa: round(1000 * t, 1) for etapa, t in tiempos.items()}
         return lectura
 
-    def procesar_ocupada(self, plaza):
-        lectura = self.leer_plaza(plaza)
-        self.base.registrar_ingreso(lectura, ahora())
+    def procesar_ocupada(self, plaza, recibido=None, deteccion_ms=None, lectura=None):
+        """recibido: time.perf_counter() al recibir el aviso; deteccion_ms: lo
+        que informó el ESP32. Se guardan para medir la latencia (RNF01).
+        lectura: si ya se leyó la plaza, se registra esa lectura."""
+        if lectura is None:
+            lectura = self.leer_plaza(plaza)
+        lectura.deteccion_ms = deteccion_ms
+        momento = ahora()
+        if recibido is not None:
+            lectura.aviso_ms = round(1000 * (time.perf_counter() - recibido), 1)
+            if deteccion_ms is not None:
+                # Hora de llegada del vehículo: si el ESP32 estuvo
+                # desconectado, su aviso llega tarde pero informa cuánto
+                # pasó, y el ingreso queda con la hora real.
+                momento = hora_deteccion(recibido, deteccion_ms).isoformat(timespec="seconds")
+        self.base.registrar_ingreso(lectura, momento)
         return lectura
 
     def releer_plaza(self, plaza):

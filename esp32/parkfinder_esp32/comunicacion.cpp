@@ -14,7 +14,8 @@ static MQTTClient cliente(256);       // Buffer de 256 bytes, sobra para estos m
 struct EstadoPlaza {
   bool ocupada;
   float distanciaCm;
-  bool pendiente;                     // true = todavía no confirmado por el broker
+  unsigned long inicioDeteccion;      // millis() de la primera lectura del cambio
+  bool pendiente;                    // true = todavía no confirmado por el broker
 };
 static EstadoPlaza estados[MAX_PLAZAS] = {};
 
@@ -29,17 +30,25 @@ static bool mdnsIniciado = false;
 static bool enviar(int plaza) {
   EstadoPlaza &p = estados[plaza - 1];
   String tema = String(TEMA_BASE) + plaza;
-  const char *contenido = p.ocupada ? "ocupada" : "libre";
+  // Estado y milisegundos desde la primera lectura del cambio hasta ahora
+  char contenido[32];
+  snprintf(contenido, sizeof(contenido), "%s %lu",
+           p.ocupada ? "ocupada" : "libre", millis() - p.inicioDeteccion);
 
-  // publish(tema, contenido, retain, qos)
+  // publish(tema, contenido, retain, qos). Con QoS 1 espera la
+  // confirmación del broker: su duración es la ida y vuelta por la red.
+  unsigned long inicioPublicacion = millis();
   bool ok = cliente.publish(tema, contenido, true, 1);
+  unsigned long publicacionMs = millis() - inicioPublicacion;
 
   if (ok) {
     p.pendiente = false;
     if (p.ocupada) {
-      Serial.printf("[MQTT] %s -> %s (%.1f cm)\n", tema.c_str(), contenido, p.distanciaCm);
+      Serial.printf("[MQTT] %s -> %s (%.1f cm, confirmado por el broker en %lu ms)\n",
+                    tema.c_str(), contenido, p.distanciaCm, publicacionMs);
     } else {
-      Serial.printf("[MQTT] %s -> %s\n", tema.c_str(), contenido);
+      Serial.printf("[MQTT] %s -> %s (confirmado por el broker en %lu ms)\n",
+                    tema.c_str(), contenido, publicacionMs);
     }
   } else {
     Serial.printf("[MQTT] %s -> %s (FALLÓ, queda pendiente)\n", tema.c_str(), contenido);
@@ -124,7 +133,8 @@ void comunicacionConectar() {
   cliente.setWill(TEMA_CONEXION, "desconectado", true, 1);
 }
 
-void publicarEstado(int plaza, bool ocupada, float distanciaCm) {
+void publicarEstado(int plaza, bool ocupada, float distanciaCm,
+                    unsigned long inicioDeteccion) {
   if (plaza < 1 || plaza > MAX_PLAZAS) {
     Serial.printf("[MQTT] Plaza %d fuera de rango (1..%d)\n", plaza, MAX_PLAZAS);
     return;
@@ -133,6 +143,7 @@ void publicarEstado(int plaza, bool ocupada, float distanciaCm) {
   EstadoPlaza &p = estados[plaza - 1];
   p.ocupada = ocupada;
   p.distanciaCm = distanciaCm;
+  p.inicioDeteccion = inicioDeteccion;
   p.pendiente = true;
 
   if (cliente.connected()) {

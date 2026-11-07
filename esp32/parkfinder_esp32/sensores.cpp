@@ -144,6 +144,7 @@ bool sensoresActualizar(EventoPlaza &evento) {
   evento.plaza = p.numero;
   evento.ocupada = p.ocupada;
   evento.distancia = distancia;
+  evento.inicioDeteccion = p.inicioCambio;  // el LED ya cambió en este momento
   return true;
 }
 
@@ -153,5 +154,5 @@ int sensoresCantidadPlazas() {
 
 EventoPlaza sensoresEstadoActual(int indice) {
   const Plaza &p = plazas[indice];
-  return { p.numero, p.ocupada, p.ultimaDistancia };
+  return { p.numero, p.ocupada, p.ultimaDistancia, 0 };
 }
