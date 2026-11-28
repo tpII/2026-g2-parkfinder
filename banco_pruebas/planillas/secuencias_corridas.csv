@@ -1,0 +1,81 @@
+corrida,entrada,plaza,patente,tipo
+A1,1,1,XSO059,un vehiculo por vez
+A1,2,2,OD806UY,un vehiculo por vez
+A1,3,1,ICJ068,un vehiculo por vez
+A1,4,2,RE483UK,un vehiculo por vez
+A1,5,1,OVY360,un vehiculo por vez
+A1,6,2,BJ741CY,un vehiculo por vez
+A1,7,1,CY696VJ,un vehiculo por vez
+A1,8,2,AJ606JC,un vehiculo por vez
+A1,9,1,JUC606,un vehiculo por vez
+A1,10,2,OVY360,un vehiculo por vez
+A1,11,1,JU160OC,un vehiculo por vez
+A1,12,2,GUO660,un vehiculo por vez
+A1,13,1,MPT236,un vehiculo por vez
+A1,14,2,ICJ068,un vehiculo por vez
+A1,15,1,AJ606JC,un vehiculo por vez
+A1,16,2,CY696VJ,un vehiculo por vez
+A1,17,1,RE483UK,un vehiculo por vez
+A1,18,2,MPT236,un vehiculo por vez
+A1,19,1,BJ741CY,un vehiculo por vez
+A1,20,2,JUC606,un vehiculo por vez
+A1,21,1,GUO660,un vehiculo por vez
+A1,22,2,XSO059,un vehiculo por vez
+A1,23,1,OD806UY,un vehiculo por vez
+A1,24,2,JU160OC,un vehiculo por vez
+A2,1,1,OD806UY,un vehiculo por vez
+A2,2,2,GUO660,un vehiculo por vez
+A2,3,1,BJ741CY,un vehiculo por vez
+A2,4,2,XSO059,un vehiculo por vez
+A2,5,1,JUC606,un vehiculo por vez
+A2,6,2,OVY360,un vehiculo por vez
+A2,7,1,CY696VJ,un vehiculo por vez
+A2,8,2,ICJ068,un vehiculo por vez
+A2,9,1,MPT236,un vehiculo por vez
+A2,10,2,JU160OC,un vehiculo por vez
+A2,11,1,ICJ068,un vehiculo por vez
+A2,12,2,RE483UK,un vehiculo por vez
+A2,13,1,AJ606JC,un vehiculo por vez
+A2,14,2,JUC606,un vehiculo por vez
+A2,15,1,JU160OC,un vehiculo por vez
+A2,16,2,OD806UY,un vehiculo por vez
+A2,17,1,GUO660,un vehiculo por vez
+A2,18,2,MPT236,un vehiculo por vez
+A2,19,1,XSO059,un vehiculo por vez
+A2,20,2,BJ741CY,un vehiculo por vez
+A2,21,1,OVY360,un vehiculo por vez
+A2,22,2,AJ606JC,un vehiculo por vez
+A2,23,1,RE483UK,un vehiculo por vez
+A2,24,2,CY696VJ,un vehiculo por vez
+B,1,1,MPT236,par 1: dos plazas a la vez
+B,2,2,JU160OC,par 1: dos plazas a la vez
+B,3,1,AJ606JC,par 2: dos plazas a la vez
+B,4,2,RE483UK,par 2: dos plazas a la vez
+B,5,1,RE483UK,par 3: dos plazas a la vez
+B,6,2,MPT236,par 3: dos plazas a la vez
+B,7,1,ICJ068,par 4: dos plazas a la vez
+B,8,2,OD806UY,par 4: dos plazas a la vez
+B,9,1,JUC606,par 5: dos plazas a la vez
+B,10,2,GUO660,par 5: dos plazas a la vez
+B,11,1,BJ741CY,par 6: dos plazas a la vez
+B,12,2,CY696VJ,par 6: dos plazas a la vez
+B,13,1,XSO059,par 7: dos plazas a la vez
+B,14,2,AJ606JC,par 7: dos plazas a la vez
+B,15,1,GUO660,par 8: dos plazas a la vez
+B,16,2,XSO059,par 8: dos plazas a la vez
+B,17,1,CY696VJ,par 9: dos plazas a la vez
+B,18,2,BJ741CY,par 9: dos plazas a la vez
+B,19,1,JU160OC,par 10: dos plazas a la vez
+B,20,2,GUO660,par 10: dos plazas a la vez
+C,1,1,JU160OC,"sin internet, un vehiculo por vez, consulta en el totem"
+C,2,2,OVY360,"sin internet, un vehiculo por vez, consulta en el totem"
+C,3,1,GUO660,"sin internet, un vehiculo por vez, consulta en el totem"
+C,4,2,JUC606,"sin internet, un vehiculo por vez, consulta en el totem"
+C,5,1,AJ606JC,"sin internet, un vehiculo por vez, consulta en el totem"
+C,6,2,MPT236,"sin internet, un vehiculo por vez, consulta en el totem"
+C,7,1,XSO059,"sin internet, un vehiculo por vez, consulta en el totem"
+C,8,2,CY696VJ,"sin internet, un vehiculo por vez, consulta en el totem"
+C,9,1,BJ741CY,"sin internet, un vehiculo por vez, consulta en el totem"
+C,10,2,ICJ068,"sin internet, un vehiculo por vez, consulta en el totem"
+C,11,1,RE483UK,"sin internet, un vehiculo por vez, consulta en el totem"
+C,12,2,OD806UY,"sin internet, un vehiculo por vez, consulta en el totem"

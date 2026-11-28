@@ -141,6 +141,7 @@ def clasificar_por_cuadrante(candidatos):
 
 
 def guardar_debug(imagen_bgr, rectangulos, ruta_salida):
+    """Guarda una copia de la foto con los rectángulos recortados dibujados."""
     debug = imagen_bgr.copy()
     for etiqueta, (x, y, w, h) in rectangulos.items():
         cv2.rectangle(debug, (x, y), (x + w, y + h), (0, 255, 0), 3)
@@ -150,6 +151,7 @@ def guardar_debug(imagen_bgr, rectangulos, ruta_salida):
 
 
 def recortar_original(ruta_imagen, tamano, version):
+    """Recorta las patentes de una foto original según las coordenadas de su tamaño y versión."""
     imagen = cv2.imread(str(ruta_imagen))
     if imagen is None:
         print(f"  [ERROR] No se pudo abrir {ruta_imagen.name}")
@@ -186,6 +188,7 @@ def recortar_original(ruta_imagen, tamano, version):
 
 
 def main():
+    """Recorta todas las fotos de imagenes/originales/ según el CSV de etiquetas."""
     DIR_FUENTE.mkdir(parents=True, exist_ok=True)
 
     with open(CSV_ETIQUETAS, newline="", encoding="utf-8") as f:

@@ -35,6 +35,7 @@ def escenas():
 
 
 def main():
+    """Procesa las fotos de la maqueta como eventos de plaza y muestra lo registrado en la base."""
     for sufijo in ("", "-wal", "-shm"):
         RUTA_BASE.with_name(RUTA_BASE.name + sufijo).unlink(missing_ok=True)
     base = BaseDatos(RUTA_BASE)

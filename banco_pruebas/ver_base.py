@@ -12,6 +12,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 
 
 def main():
+    """Muestra las plazas ocupadas, las últimas estadías y lecturas de la base indicada (o la del sistema)."""
     ruta = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "datos" / "parkfinder.db"
     if not ruta.exists():
         raise SystemExit(f"No existe la base {ruta}")

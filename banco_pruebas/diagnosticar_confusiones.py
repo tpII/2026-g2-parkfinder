@@ -50,6 +50,7 @@ def caja_del_caracter(imagen_gris, texto_esperado_len, posicion):
 
 
 def diagnosticar(nombre, esperado, posicion, caracter_esperado):
+    """Aísla el carácter de la posición indicada y muestra qué lee Tesseract en distintos modos."""
     ruta = buscar_archivo(nombre)
     imagen = cv2.imread(str(ruta))
     preprocesada, _ = preprocesar(imagen)
@@ -90,6 +91,7 @@ def diagnosticar(nombre, esperado, posicion, caracter_esperado):
 
 
 def main():
+    """Diagnostica cada caso de CASOS."""
     print(f"{'archivo':38s} {'detalle'}")
     for caso in CASOS:
         diagnosticar(*caso)

@@ -31,6 +31,7 @@ MOTORES = {
 
 
 def cargar_motor(nombre):
+    """Importa y crea el motor indicado (import perezoso: en la Pi solo hay uno instalado)."""
     modulo, clase = MOTORES[nombre]
     return getattr(importlib.import_module(modulo), clase)()
 
@@ -49,6 +50,7 @@ def pico_memoria_mb():
 
 
 def evaluar_motor(motor, archivos):
+    """Lee cada imagen con el motor y devuelve una fila por imagen con la lectura, si es correcta y el tiempo."""
     filas = []
     for i, ruta in enumerate(archivos, 1):
         imagen = cv2.imread(str(ruta))
@@ -80,6 +82,7 @@ def evaluar_motor(motor, archivos):
 
 
 def main():
+    """Punto de entrada: lee las opciones de la línea de comandos y ejecuta el script."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--motores", default=",".join(MOTORES),
                         help="lista separada por comas: " + ", ".join(MOTORES))

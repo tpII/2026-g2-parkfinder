@@ -1,0 +1,71 @@
+500 recortes de 26 escenas
+
+== base
+  por recorte: correcta 422 (84.4 %), incorrecta 74 (14.8 %), sin_leer 4 (0.8 %)
+  con voto 2 de 3: correcta 129, incorrecta 20, sin_leer 1
+    AJ606JC  correcta  40  incorrecta   0  sin_leer   0
+    BJ741CY  correcta  49  incorrecta   0  sin_leer   1
+    CY696VJ  correcta  18  incorrecta  22  sin_leer   0
+    GUO660   correcta  35  incorrecta   5  sin_leer   0
+    ICJ068   correcta  38  incorrecta   1  sin_leer   1
+    JU160OC  correcta   4  incorrecta  34  sin_leer   2
+    JUC606   correcta  40  incorrecta   0  sin_leer   0
+    MPT236   correcta  40  incorrecta   0  sin_leer   0
+    OD806UY  correcta  40  incorrecta   0  sin_leer   0
+    OVY360   correcta  28  incorrecta  12  sin_leer   0
+    RE483UK  correcta  50  incorrecta   0  sin_leer   0
+    XSO059   correcta  40  incorrecta   0  sin_leer   0
+  confusiones: 0->6 x52, J->I x22
+
+== arreglo_j
+  por recorte: correcta 340 (68.0 %), incorrecta 105 (21.0 %), sin_leer 55 (11.0 %)
+  con voto 2 de 3: correcta 103, incorrecta 29, sin_leer 18
+    AJ606JC  correcta  35  incorrecta   5  sin_leer   0
+    BJ741CY  correcta  33  incorrecta  13  sin_leer   4
+    CY696VJ  correcta  26  incorrecta   2  sin_leer  12
+    GUO660   correcta  12  incorrecta  28  sin_leer   0
+    ICJ068   correcta  15  incorrecta  10  sin_leer  15
+    JU160OC  correcta  29  incorrecta  11  sin_leer   0
+    JUC606   correcta  30  incorrecta  10  sin_leer   0
+    MPT236   correcta  40  incorrecta   0  sin_leer   0
+    OD806UY  correcta  39  incorrecta   1  sin_leer   0
+    OVY360   correcta  12  incorrecta   4  sin_leer  24
+    RE483UK  correcta  50  incorrecta   0  sin_leer   0
+    XSO059   correcta  19  incorrecta  21  sin_leer   0
+  confusiones: 0->6 x75, J->I x27, J->3 x15, J->O x3
+
+== solo_alto_200
+  por recorte: correcta 425 (85.0 %), incorrecta 71 (14.2 %), sin_leer 4 (0.8 %)
+  con voto 2 de 3: correcta 129, incorrecta 20, sin_leer 1
+    AJ606JC  correcta  38  incorrecta   0  sin_leer   2
+    BJ741CY  correcta  49  incorrecta   0  sin_leer   1
+    CY696VJ  correcta  19  incorrecta  21  sin_leer   0
+    GUO660   correcta  35  incorrecta   5  sin_leer   0
+    ICJ068   correcta  40  incorrecta   0  sin_leer   0
+    JU160OC  correcta   3  incorrecta  37  sin_leer   0
+    JUC606   correcta  40  incorrecta   0  sin_leer   0
+    MPT236   correcta  40  incorrecta   0  sin_leer   0
+    OD806UY  correcta  40  incorrecta   0  sin_leer   0
+    OVY360   correcta  31  incorrecta   8  sin_leer   1
+    RE483UK  correcta  50  incorrecta   0  sin_leer   0
+    XSO059   correcta  40  incorrecta   0  sin_leer   0
+  confusiones: 0->6 x50, J->I x21
+
+== solo_borde_20
+  por recorte: correcta 309 (61.8 %), incorrecta 108 (21.6 %), sin_leer 83 (16.6 %)
+  con voto 2 de 3: correcta 91, incorrecta 33, sin_leer 26
+    AJ606JC  correcta  15  incorrecta  19  sin_leer   6
+    BJ741CY  correcta  29  incorrecta   5  sin_leer  16
+    CY696VJ  correcta  14  incorrecta  14  sin_leer  12
+    GUO660   correcta  15  incorrecta  25  sin_leer   0
+    ICJ068   correcta  10  incorrecta   0  sin_leer  30
+    JU160OC  correcta  22  incorrecta  18  sin_leer   0
+    JUC606   correcta  38  incorrecta   2  sin_leer   0
+    MPT236   correcta  40  incorrecta   0  sin_leer   0
+    OD806UY  correcta  33  incorrecta   0  sin_leer   7
+    OVY360   correcta  12  incorrecta  16  sin_leer  12
+    RE483UK  correcta  50  incorrecta   0  sin_leer   0
+    XSO059   correcta  31  incorrecta   9  sin_leer   0
+  confusiones: 0->6 x62, J->I x33, J->3 x29, 0->5 x23, O->L x6, V->O x6, Y->V x6, J->O x4, J->U x1
+
+Detalle en imagenes/maqueta_final/variantes.csv

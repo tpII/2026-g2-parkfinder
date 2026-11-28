@@ -1,0 +1,561 @@
+escena,captura,fondo,posicion,plaza,esperada,encontrada,x0,y0,x1,y1,texto_ocr,corregido,formato,resultado,brillo_imagen,brillo_medio,saturados_pct,contraste,ocr_ms,nota
+final_centrada_BJ741CY_RE483UK_20261127-122339,1,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,104.3,156.9,0.0,139.0,957,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,1,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,104.3,168.7,0.0,144.0,826,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,2,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,106.5,160.5,0.0,142.0,832,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,2,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,106.5,172.4,0.0,148.0,824,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,3,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,108.9,162.6,0.0,143.0,831,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,3,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,108.9,175.6,0.0,149.2,824,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,4,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,112.8,167.2,0.0,146.0,834,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,4,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,112.8,180.8,0.0,154.0,827,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,5,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,113.0,167.4,0.0,146.0,831,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,5,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,113.0,181.0,0.0,154.0,826,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,6,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,113.1,167.5,0.0,146.0,836,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,6,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,113.1,181.0,0.0,153.0,827,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,7,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,113.2,167.4,0.0,146.0,841,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,7,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,113.2,181.1,0.0,153.0,824,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,8,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,113.2,167.4,0.0,146.0,865,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,8,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,113.2,181.1,0.0,153.0,825,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,9,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,113.3,167.5,0.0,146.0,836,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,9,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,113.3,181.2,0.0,153.0,832,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,10,final,centrada,1,BJ741CY,True,223,423,546,504,BJ741CY,BJ741CY,mercosur,correcta,113.3,167.6,0.0,146.0,838,E01
+final_centrada_BJ741CY_RE483UK_20261127-122339,10,final,centrada,2,RE483UK,True,801,416,1129,503,RE483UK,RE483UK,mercosur,correcta,113.3,181.2,0.0,153.0,860,E01
+final_centrada_RE483UK_BJ741CY_20261127-122530,1,final,centrada,1,RE483UK,True,236,422,560,502,RE483UK,RE483UK,mercosur,correcta,105.7,160.0,0.0,149.0,961,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,1,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,105.7,168.1,0.0,148.0,841,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,2,final,centrada,1,RE483UK,True,237,423,559,500,RE483UK,RE483UK,mercosur,correcta,102.2,155.9,0.0,146.0,874,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,2,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,102.2,164.0,0.0,146.0,840,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,3,final,centrada,1,RE483UK,True,236,422,560,502,RE483UK,RE483UK,mercosur,correcta,106.6,160.7,0.0,148.0,830,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,3,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,106.6,169.2,0.0,148.0,841,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,4,final,centrada,1,RE483UK,True,236,422,560,502,RE483UK,RE483UK,mercosur,correcta,106.8,160.9,0.0,148.0,831,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,4,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,106.8,169.4,0.0,148.0,841,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,5,final,centrada,1,RE483UK,True,236,422,560,502,RE483UK,RE483UK,mercosur,correcta,106.9,160.9,0.0,149.0,828,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,5,final,centrada,2,BJ741CY,True,768,423,1090,500,BJ741CY,BJ741CY,mercosur,correcta,106.9,169.7,0.0,148.0,843,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,6,final,centrada,1,RE483UK,True,237,423,559,500,RE483UK,RE483UK,mercosur,correcta,106.9,160.2,0.0,149.0,836,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,6,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,106.9,169.4,0.0,148.0,840,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,7,final,centrada,1,RE483UK,True,236,422,560,502,RE483UK,RE483UK,mercosur,correcta,107.0,161.0,0.0,149.0,833,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,7,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,107.0,169.5,0.0,148.0,839,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,8,final,centrada,1,RE483UK,True,237,423,559,500,RE483UK,RE483UK,mercosur,correcta,107.0,160.3,0.0,149.0,839,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,8,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,107.0,169.5,0.0,148.0,841,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,9,final,centrada,1,RE483UK,True,237,423,559,500,RE483UK,RE483UK,mercosur,correcta,107.0,160.3,0.0,149.0,836,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,9,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,107.0,169.6,0.0,148.0,840,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,10,final,centrada,1,RE483UK,True,236,422,560,502,RE483UK,RE483UK,mercosur,correcta,107.1,161.1,0.0,149.0,828,E02
+final_centrada_RE483UK_BJ741CY_20261127-122530,10,final,centrada,2,BJ741CY,True,768,423,1091,500,BJ741CY,BJ741CY,mercosur,correcta,107.1,169.8,0.0,148.0,879,E02
+final_centrada_MPT236_XSO059_20261127-122737,1,final,centrada,1,MPT236,True,232,418,552,510,MPT236,MPT236,viejo,correcta,97.7,142.0,0.0,142.0,940,E03
+final_centrada_MPT236_XSO059_20261127-122737,1,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,97.7,149.4,0.0,136.0,813,E03
+final_centrada_MPT236_XSO059_20261127-122737,2,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.4,140.2,0.0,141.0,811,E03
+final_centrada_MPT236_XSO059_20261127-122737,2,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,96.4,147.2,0.0,134.0,808,E03
+final_centrada_MPT236_XSO059_20261127-122737,3,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.3,140.1,0.0,141.0,807,E03
+final_centrada_MPT236_XSO059_20261127-122737,3,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,96.3,147.1,0.0,134.0,809,E03
+final_centrada_MPT236_XSO059_20261127-122737,4,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.5,140.2,0.0,141.0,806,E03
+final_centrada_MPT236_XSO059_20261127-122737,4,final,centrada,2,XSO059,True,780,407,1116,509,XSO059,XSO059,viejo,correcta,96.5,147.3,0.0,133.0,814,E03
+final_centrada_MPT236_XSO059_20261127-122737,5,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.4,140.3,0.0,141.0,803,E03
+final_centrada_MPT236_XSO059_20261127-122737,5,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,96.4,147.2,0.0,134.0,808,E03
+final_centrada_MPT236_XSO059_20261127-122737,6,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.7,140.3,0.0,141.0,805,E03
+final_centrada_MPT236_XSO059_20261127-122737,6,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,96.7,147.3,0.0,133.0,816,E03
+final_centrada_MPT236_XSO059_20261127-122737,7,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.7,140.3,0.0,140.0,810,E03
+final_centrada_MPT236_XSO059_20261127-122737,7,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,96.7,147.3,0.0,134.0,811,E03
+final_centrada_MPT236_XSO059_20261127-122737,8,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.9,140.4,0.0,140.0,809,E03
+final_centrada_MPT236_XSO059_20261127-122737,8,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,96.9,147.4,0.0,133.0,813,E03
+final_centrada_MPT236_XSO059_20261127-122737,9,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.6,140.3,0.0,141.0,808,E03
+final_centrada_MPT236_XSO059_20261127-122737,9,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,96.6,147.3,0.0,133.0,809,E03
+final_centrada_MPT236_XSO059_20261127-122737,10,final,centrada,1,MPT236,True,233,418,552,510,MPT236,MPT236,viejo,correcta,96.9,140.6,0.0,140.6,814,E03
+final_centrada_MPT236_XSO059_20261127-122737,10,final,centrada,2,XSO059,True,780,407,1116,509,XSOG59,XSO059,viejo,correcta,96.9,147.6,0.0,134.0,810,E03
+final_centrada_XSO059_MPT236_20261127-122836,1,final,centrada,1,XSO059,True,236,411,567,508,XSOG59,XSO059,viejo,correcta,95.5,139.3,0.0,134.0,948,E04
+final_centrada_XSO059_MPT236_20261127-122836,1,final,centrada,2,MPT236,True,776,414,1098,511,MPT236,MPT236,viejo,correcta,95.5,147.5,0.0,139.0,812,E04
+final_centrada_XSO059_MPT236_20261127-122836,2,final,centrada,1,XSO059,True,236,411,567,508,XSOG59,XSO059,viejo,correcta,96.9,140.7,0.0,134.0,837,E04
+final_centrada_XSO059_MPT236_20261127-122836,2,final,centrada,2,MPT236,True,776,414,1098,511,MPT236,MPT236,viejo,correcta,96.9,148.7,0.0,140.3,808,E04
+final_centrada_XSO059_MPT236_20261127-122836,3,final,centrada,1,XSO059,True,237,411,568,508,XSOG59,XSO059,viejo,correcta,96.9,140.7,0.0,134.0,815,E04
+final_centrada_XSO059_MPT236_20261127-122836,3,final,centrada,2,MPT236,True,776,414,1098,511,MPT236,MPT236,viejo,correcta,96.9,148.7,0.0,139.0,808,E04
+final_centrada_XSO059_MPT236_20261127-122836,4,final,centrada,1,XSO059,True,236,412,567,508,XSOG59,XSO059,viejo,correcta,97.0,140.5,0.0,134.0,846,E04
+final_centrada_XSO059_MPT236_20261127-122836,4,final,centrada,2,MPT236,True,776,414,1098,511,MPT236,MPT236,viejo,correcta,97.0,148.7,0.0,141.0,811,E04
+final_centrada_XSO059_MPT236_20261127-122836,5,final,centrada,1,XSO059,True,237,411,568,508,XSOG59,XSO059,viejo,correcta,97.0,140.8,0.0,134.0,814,E04
+final_centrada_XSO059_MPT236_20261127-122836,5,final,centrada,2,MPT236,True,776,414,1098,511,MPT236,MPT236,viejo,correcta,97.0,148.7,0.0,139.0,802,E04
+final_centrada_XSO059_MPT236_20261127-122836,6,final,centrada,1,XSO059,True,237,411,567,508,XSOG59,XSO059,viejo,correcta,97.1,140.8,0.0,134.0,810,E04
+final_centrada_XSO059_MPT236_20261127-122836,6,final,centrada,2,MPT236,True,776,414,1097,511,MPT236,MPT236,viejo,correcta,97.1,148.7,0.0,139.0,805,E04
+final_centrada_XSO059_MPT236_20261127-122836,7,final,centrada,1,XSO059,True,237,411,567,508,XSOG59,XSO059,viejo,correcta,97.1,140.7,0.0,133.0,814,E04
+final_centrada_XSO059_MPT236_20261127-122836,7,final,centrada,2,MPT236,True,776,414,1098,511,MPT236,MPT236,viejo,correcta,97.1,148.8,0.0,139.0,808,E04
+final_centrada_XSO059_MPT236_20261127-122836,8,final,centrada,1,XSO059,True,237,411,567,508,XSOG59,XSO059,viejo,correcta,97.1,140.8,0.0,134.0,817,E04
+final_centrada_XSO059_MPT236_20261127-122836,8,final,centrada,2,MPT236,True,776,414,1098,511,MPT236,MPT236,viejo,correcta,97.1,148.8,0.0,140.0,811,E04
+final_centrada_XSO059_MPT236_20261127-122836,9,final,centrada,1,XSO059,True,236,411,568,508,XSOG59,XSO059,viejo,correcta,97.1,140.9,0.0,134.0,813,E04
+final_centrada_XSO059_MPT236_20261127-122836,9,final,centrada,2,MPT236,True,776,414,1097,511,MPT236,MPT236,viejo,correcta,97.1,148.7,0.0,140.0,809,E04
+final_centrada_XSO059_MPT236_20261127-122836,10,final,centrada,1,XSO059,True,236,411,567,508,XSOG59,XSO059,viejo,correcta,97.2,140.9,0.0,134.0,818,E04
+final_centrada_XSO059_MPT236_20261127-122836,10,final,centrada,2,MPT236,True,776,414,1098,511,MPT236,MPT236,viejo,correcta,97.2,148.9,0.0,140.0,812,E04
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,1,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,101.2,154.0,0.0,141.0,965,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,1,final,izq_1cm,2,RE483UK,True,722,418,1046,503,RE483UK,RE483UK,mercosur,correcta,101.2,168.2,0.0,144.0,826,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,2,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,106.6,161.9,0.0,146.0,844,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,2,final,izq_1cm,2,RE483UK,True,721,418,1046,503,RE483UK,RE483UK,mercosur,correcta,106.6,176.3,0.0,151.0,822,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,3,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,108.5,163.3,0.0,146.0,839,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,3,final,izq_1cm,2,RE483UK,True,721,418,1046,503,RE483UK,RE483UK,mercosur,correcta,108.5,178.2,0.0,151.0,825,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,4,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,112.6,168.3,0.0,150.0,845,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,4,final,izq_1cm,2,RE483UK,True,721,418,1046,503,RE483UK,RE483UK,mercosur,correcta,112.6,183.7,0.0,156.0,835,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,5,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,112.9,168.7,0.0,149.0,843,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,5,final,izq_1cm,2,RE483UK,True,721,418,1046,503,RE483UK,RE483UK,mercosur,correcta,112.9,184.0,0.0,157.0,828,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,6,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,112.9,168.7,0.0,150.0,843,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,6,final,izq_1cm,2,RE483UK,True,721,418,1046,503,RE483UK,RE483UK,mercosur,correcta,112.9,184.1,0.0,157.0,831,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,7,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,113.0,168.7,0.0,149.0,847,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,7,final,izq_1cm,2,RE483UK,True,721,418,1046,503,RE483UK,RE483UK,mercosur,correcta,113.0,184.1,0.0,157.0,830,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,8,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,113.1,168.7,0.0,149.0,842,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,8,final,izq_1cm,2,RE483UK,True,721,418,1046,503,RE483UK,RE483UK,mercosur,correcta,113.1,184.1,0.0,157.0,850,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,9,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,113.1,168.8,0.0,150.0,1830,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,9,final,izq_1cm,2,RE483UK,True,721,418,1046,503,RE483UK,RE483UK,mercosur,correcta,113.1,184.1,0.0,157.0,1128,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,10,final,izq_1cm,1,BJ741CY,True,194,427,515,503,BJ741CY,BJ741CY,mercosur,correcta,111.7,166.8,0.0,148.0,848,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_BJ741CY_RE483UK_20261127-123039,10,final,izq_1cm,2,RE483UK,True,722,418,1046,503,RE483UK,RE483UK,mercosur,correcta,111.7,182.0,0.0,154.0,827,E05 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,1,final,der_1cm,1,BJ741CY,True,315,427,635,504,BJ741CY,BJ741CY,mercosur,correcta,104.5,163.7,0.0,143.0,972,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,1,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,104.5,165.1,0.0,141.0,824,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,2,final,der_1cm,1,BJ741CY,True,315,427,635,504,BJ741CY,BJ741CY,mercosur,correcta,100.9,160.4,0.0,141.0,872,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,2,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,100.9,160.8,0.0,139.0,824,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,3,final,der_1cm,1,BJ741CY,True,315,427,635,504,BJ741CY,BJ741CY,mercosur,correcta,104.9,164.1,0.0,143.0,839,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,3,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,104.9,166.5,0.0,143.0,827,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,4,final,der_1cm,1,BJ741CY,True,315,427,636,504,BS741CY,BS741CY,mercosur,incorrecta,105.3,164.4,0.0,143.0,868,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,4,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,105.3,167.0,0.0,143.0,832,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,5,final,der_1cm,1,BJ741CY,True,315,427,636,504,BJ741CY,BJ741CY,mercosur,correcta,105.3,164.5,0.0,143.0,839,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,5,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,105.3,167.0,0.0,143.0,830,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,6,final,der_1cm,1,BJ741CY,True,315,427,636,504,BJ741CY,BJ741CY,mercosur,correcta,105.5,164.6,0.0,143.0,842,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,6,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,105.5,167.1,0.0,143.0,829,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,7,final,der_1cm,1,BJ741CY,True,315,427,636,504,BJ741CY,BJ741CY,mercosur,correcta,105.4,164.5,0.0,143.0,836,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,7,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,105.4,167.1,0.0,142.0,829,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,8,final,der_1cm,1,BJ741CY,True,315,427,635,504,BJ741CY,BJ741CY,mercosur,correcta,105.5,164.7,0.0,143.0,837,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,8,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,105.5,167.1,0.0,143.0,830,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,9,final,der_1cm,1,BJ741CY,True,315,427,636,504,BJ741CY,BJ741CY,mercosur,correcta,105.5,164.6,0.0,143.0,843,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,9,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,105.5,167.1,0.0,143.0,828,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,10,final,der_1cm,1,BJ741CY,True,315,427,635,504,BJ741CY,BJ741CY,mercosur,correcta,105.5,164.7,0.0,143.0,838,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_BJ741CY_RE483UK_20261127-123141,10,final,der_1cm,2,RE483UK,True,848,415,1178,502,RE483UK,RE483UK,mercosur,correcta,105.5,167.1,0.0,142.0,858,E06 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,1,final,izq_1cm,1,MPT236,True,167,418,487,510,MPT236,MPT236,viejo,correcta,96.5,136.8,0.0,137.0,939,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,1,final,izq_1cm,2,XSO059,True,696,408,1031,510,XSOG59,XSO059,viejo,correcta,96.5,149.3,0.0,133.0,807,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,2,final,izq_1cm,1,MPT236,True,168,416,488,511,MPT236,MPT236,viejo,correcta,95.7,136.6,0.0,137.0,841,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,2,final,izq_1cm,2,XSO059,True,696,408,1031,510,XSOG59,XSO059,viejo,correcta,95.7,147.8,0.0,133.0,897,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,3,final,izq_1cm,1,MPT236,True,167,418,488,510,MPT236,MPT236,viejo,correcta,95.8,136.2,0.0,137.0,811,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,3,final,izq_1cm,2,XSO059,True,697,408,1031,510,XSOG59,XSO059,viejo,correcta,95.8,147.8,0.0,133.0,809,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,4,final,izq_1cm,1,MPT236,True,167,418,487,510,MPT236,MPT236,viejo,correcta,95.9,136.2,0.0,136.0,812,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,4,final,izq_1cm,2,XSO059,True,697,408,1031,510,XSOG59,XSO059,viejo,correcta,95.9,147.9,0.0,133.0,806,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,5,final,izq_1cm,1,MPT236,True,167,418,487,510,MPT236,MPT236,viejo,correcta,96.1,136.2,0.0,137.0,811,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,5,final,izq_1cm,2,XSO059,True,696,408,1031,510,XSOG59,XSO059,viejo,correcta,96.1,148.0,0.0,133.0,808,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,6,final,izq_1cm,1,MPT236,True,167,418,488,510,MPT236,MPT236,viejo,correcta,96.0,136.2,0.0,137.0,810,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,6,final,izq_1cm,2,XSO059,True,697,408,1031,510,XSOG59,XSO059,viejo,correcta,96.0,147.9,0.0,133.0,810,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,7,final,izq_1cm,1,MPT236,True,167,418,488,510,MPT236,MPT236,viejo,correcta,96.1,136.3,0.0,136.0,820,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,7,final,izq_1cm,2,XSO059,True,696,408,1031,510,XSOG59,XSO059,viejo,correcta,96.1,148.0,0.0,133.0,808,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,8,final,izq_1cm,1,MPT236,True,167,418,487,510,MPT236,MPT236,viejo,correcta,96.0,136.2,0.0,136.0,808,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,8,final,izq_1cm,2,XSO059,True,697,408,1031,510,XSOG59,XSO059,viejo,correcta,96.0,147.9,0.0,133.0,810,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,9,final,izq_1cm,1,MPT236,True,167,416,487,511,MPT236,MPT236,viejo,correcta,96.0,136.8,0.0,136.0,812,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,9,final,izq_1cm,2,XSO059,True,697,408,1031,510,XSOG59,XSO059,viejo,correcta,96.0,148.0,0.0,133.0,809,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,10,final,izq_1cm,1,MPT236,True,167,418,487,510,MPT236,MPT236,viejo,correcta,96.0,136.2,0.0,136.0,812,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_MPT236_XSO059_20261127-123236,10,final,izq_1cm,2,XSO059,True,697,408,1031,510,XSOG59,XSO059,viejo,correcta,96.0,148.0,0.0,133.0,818,E07 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,1,final,der_1cm,1,MPT236,True,288,419,607,511,MPT236,MPT236,viejo,correcta,97.1,143.8,0.0,140.0,946,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,1,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,97.1,145.2,0.0,132.0,815,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,2,final,der_1cm,1,MPT236,True,289,419,606,510,MPT236,MPT236,viejo,correcta,98.5,144.4,0.0,141.0,813,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,2,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,98.5,146.5,0.0,132.0,811,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,3,final,der_1cm,1,MPT236,True,288,419,607,511,MPT236,MPT236,viejo,correcta,98.4,144.8,0.0,141.0,809,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,3,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,98.4,146.5,0.0,132.0,812,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,4,final,der_1cm,1,MPT236,True,288,419,607,511,MPT236,MPT236,viejo,correcta,98.6,144.9,0.0,141.0,813,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,4,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,98.6,146.5,0.0,132.0,811,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,5,final,der_1cm,1,MPT236,True,289,419,606,510,MPT236,MPT236,viejo,correcta,98.5,144.5,0.0,141.7,822,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,5,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,98.5,146.5,0.0,132.0,808,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,6,final,der_1cm,1,MPT236,True,289,419,606,510,MPT236,MPT236,viejo,correcta,98.6,144.6,0.0,141.0,811,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,6,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,98.6,146.6,0.0,132.0,813,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,7,final,der_1cm,1,MPT236,True,288,418,607,510,MPT236,MPT236,viejo,correcta,98.6,144.9,0.0,141.0,814,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,7,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,98.6,146.6,0.0,132.0,808,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,8,final,der_1cm,1,MPT236,True,289,419,606,510,MPT236,MPT236,viejo,correcta,98.7,144.6,0.0,141.0,811,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,8,final,der_1cm,2,XSO059,True,844,404,1182,510,XSOG59,XSO059,viejo,correcta,98.7,146.7,0.0,132.0,814,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,9,final,der_1cm,1,MPT236,True,289,419,606,510,MPT236,MPT236,viejo,correcta,98.7,144.6,0.0,141.0,815,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,9,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,98.7,146.6,0.0,132.0,810,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,10,final,der_1cm,1,MPT236,True,289,419,606,510,MPT236,MPT236,viejo,correcta,98.6,144.7,0.0,141.0,810,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_MPT236_XSO059_20261127-123316,10,final,der_1cm,2,XSO059,True,845,404,1182,510,XSOG59,XSO059,viejo,correcta,98.6,146.7,0.0,132.0,809,E08 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_centrada_VACIA_VACIA_20261127-123357,1,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,131.5,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,1,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,131.5,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,2,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,133.5,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,2,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,133.5,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,3,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,135.7,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,3,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,135.7,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,4,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,135.6,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,4,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,135.6,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,5,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,135.7,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,5,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,135.7,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,6,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,135.7,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,6,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,135.7,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,7,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,135.8,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,7,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,135.8,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,8,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,135.8,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,8,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,135.8,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,9,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,135.8,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,9,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,135.8,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,10,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,135.8,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_VACIA_VACIA_20261127-123357,10,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,135.8,,,,,E09 sin autos: no debe encontrar patente
+final_centrada_BJ741CY_VACIA_20261127-123427,1,final,centrada,1,BJ741CY,True,250,427,571,504,BJ741CY,BJ741CY,mercosur,correcta,118.5,217.8,57.15,189.0,953,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,1,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,118.5,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,2,final,centrada,1,BJ741CY,True,250,427,572,503,BJ741CY,BJ741CY,mercosur,correcta,108.6,189.2,0.02,170.0,850,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,2,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,108.6,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,3,final,centrada,1,BJ741CY,True,250,427,572,503,BJ741CY,BJ741CY,mercosur,correcta,108.7,189.4,0.02,170.0,848,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,3,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,108.7,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,4,final,centrada,1,BJ741CY,True,250,427,572,503,BJ741CY,BJ741CY,mercosur,correcta,108.7,189.4,0.02,170.0,846,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,4,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,108.7,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,5,final,centrada,1,BJ741CY,True,250,427,572,503,BJ741CY,BJ741CY,mercosur,correcta,108.8,189.4,0.02,170.0,848,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,5,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,108.8,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,6,final,centrada,1,BJ741CY,True,250,427,572,504,BJ741CY,BJ741CY,mercosur,correcta,108.8,189.9,0.01,169.0,882,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,6,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,108.8,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,7,final,centrada,1,BJ741CY,True,250,427,572,503,BJ741CY,BJ741CY,mercosur,correcta,108.8,189.5,0.02,170.0,842,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,7,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,108.8,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,8,final,centrada,1,BJ741CY,True,250,427,572,503,BJ741CY,BJ741CY,mercosur,correcta,108.7,189.4,0.02,170.0,846,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,8,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,108.7,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,9,final,centrada,1,BJ741CY,True,250,427,572,503,BJ741CY,BJ741CY,mercosur,correcta,108.9,189.9,0.03,170.0,876,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,9,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,108.9,,,,,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,10,final,centrada,1,BJ741CY,True,250,427,572,503,BJ741CY,BJ741CY,mercosur,correcta,109.4,189.9,0.05,170.0,855,E10
+final_centrada_BJ741CY_VACIA_20261127-123427,10,final,centrada,2,VACIA,False,,,,,,,,vacia_ok,109.4,,,,,E10
+final_centrada_VACIA_RE483UK_20261127-123502,1,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,120.7,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,1,final,centrada,2,RE483UK,True,778,416,1107,503,RE483UK,RE483UK,mercosur,correcta,120.7,220.8,70.86,175.0,931,E11
+final_centrada_VACIA_RE483UK_20261127-123502,2,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,124.9,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,2,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,124.9,222.9,72.77,172.0,801,E11
+final_centrada_VACIA_RE483UK_20261127-123502,3,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,125.7,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,3,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,125.7,222.9,72.33,171.0,803,E11
+final_centrada_VACIA_RE483UK_20261127-123502,4,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,128.6,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,4,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,128.6,224.5,73.8,168.0,798,E11
+final_centrada_VACIA_RE483UK_20261127-123502,5,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,128.9,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,5,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,128.9,224.6,73.81,168.0,804,E11
+final_centrada_VACIA_RE483UK_20261127-123502,6,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,129.0,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,6,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,129.0,224.6,73.81,168.0,797,E11
+final_centrada_VACIA_RE483UK_20261127-123502,7,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,129.1,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,7,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,129.1,224.7,73.83,168.0,804,E11
+final_centrada_VACIA_RE483UK_20261127-123502,8,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,128.9,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,8,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,128.9,224.6,73.77,168.0,910,E11
+final_centrada_VACIA_RE483UK_20261127-123502,9,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,128.9,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,9,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,128.9,224.6,73.81,168.0,917,E11
+final_centrada_VACIA_RE483UK_20261127-123502,10,final,centrada,1,VACIA,False,,,,,,,,vacia_ok,128.9,,,,,E11
+final_centrada_VACIA_RE483UK_20261127-123502,10,final,centrada,2,RE483UK,True,780,417,1106,502,RE483UK,RE483UK,mercosur,correcta,128.9,224.6,73.9,168.0,1470,E11
+final_centrada_AJ606JC_JUC606_20261127-123814,1,final,centrada,1,AJ606JC,True,232,422,554,502,AJ606JC,AJ606JC,mercosur,correcta,107.7,168.2,0.0,154.0,956,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,1,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,107.7,169.5,0.0,151.0,815,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,2,final,centrada,1,AJ606JC,True,232,422,555,502,AJ606JC,AJ606JC,mercosur,correcta,106.1,163.3,0.0,146.0,858,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,2,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,106.1,165.2,0.0,143.0,813,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,3,final,centrada,1,AJ606JC,True,232,422,554,502,AJ606JC,AJ606JC,mercosur,correcta,109.4,167.3,0.0,149.0,829,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,3,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,109.4,169.5,0.0,146.0,814,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,4,final,centrada,1,AJ606JC,True,233,424,553,501,AJ606JC,AJ606JC,mercosur,correcta,109.3,166.5,0.0,149.0,834,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,4,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,109.3,169.4,0.0,146.0,919,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,5,final,centrada,1,AJ606JC,True,233,424,554,501,AJ606JC,AJ606JC,mercosur,correcta,109.5,166.7,0.0,149.0,834,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,5,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,109.5,169.5,0.0,146.0,816,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,6,final,centrada,1,AJ606JC,True,233,424,553,501,AJ606JC,AJ606JC,mercosur,correcta,109.5,166.7,0.0,149.0,835,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,6,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,109.5,169.5,0.0,145.0,814,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,7,final,centrada,1,AJ606JC,True,233,424,554,501,AJ606JC,AJ606JC,mercosur,correcta,109.7,166.8,0.0,149.0,837,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,7,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,109.7,169.6,0.0,146.0,817,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,8,final,centrada,1,AJ606JC,True,233,424,553,501,AJ606JC,AJ606JC,mercosur,correcta,109.7,166.9,0.0,149.0,833,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,8,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,109.7,169.7,0.0,146.0,815,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,9,final,centrada,1,AJ606JC,True,233,424,554,501,AJ606JC,AJ606JC,mercosur,correcta,109.6,166.8,0.0,149.0,835,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,9,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,109.6,169.6,0.0,146.0,810,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,10,final,centrada,1,AJ606JC,True,233,424,554,501,AJ606JC,AJ606JC,mercosur,correcta,109.8,166.9,0.0,148.0,832,E12
+final_centrada_AJ606JC_JUC606_20261127-123814,10,final,centrada,2,JUC606,True,780,413,1113,514,JUC606,JUC606,viejo,correcta,109.8,169.9,0.0,146.0,815,E12
+final_centrada_JUC606_AJ606JC_20261127-123901,1,final,centrada,1,JUC606,True,231,416,563,517,JUC606,JUC606,viejo,correcta,104.4,152.9,0.0,142.0,940,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,1,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,104.4,173.4,0.0,143.0,825,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,2,final,centrada,1,JUC606,True,231,416,563,516,JUC606,JUC606,viejo,correcta,101.1,150.0,0.0,139.0,812,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,2,final,centrada,2,AJ606JC,True,776,417,1103,504,AJ606JC,AJ606JC,mercosur,correcta,101.1,169.4,0.0,141.0,820,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,3,final,centrada,1,JUC606,True,231,416,563,517,JUC606,JUC606,viejo,correcta,104.9,153.1,0.0,142.0,807,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,3,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,104.9,174.3,0.0,143.0,827,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,4,final,centrada,1,JUC606,True,231,416,564,516,JUC606,JUC606,viejo,correcta,105.3,153.8,0.0,141.0,819,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,4,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,105.3,174.8,0.0,143.0,821,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,5,final,centrada,1,JUC606,True,231,416,563,516,JUC606,JUC606,viejo,correcta,105.2,153.7,0.0,141.0,813,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,5,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,105.2,174.8,0.0,143.0,828,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,6,final,centrada,1,JUC606,True,231,416,563,517,JUC606,JUC606,viejo,correcta,105.4,153.6,0.0,141.0,813,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,6,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,105.4,175.0,0.0,144.0,825,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,7,final,centrada,1,JUC606,True,231,416,563,517,JUC606,JUC606,viejo,correcta,105.4,153.6,0.0,141.0,812,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,7,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,105.4,174.9,0.0,144.0,825,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,8,final,centrada,1,JUC606,True,231,415,564,516,JUC606,JUC606,viejo,correcta,105.5,154.3,0.0,142.0,809,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,8,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,105.5,175.1,0.0,144.0,820,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,9,final,centrada,1,JUC606,True,231,416,563,516,JUC606,JUC606,viejo,correcta,105.4,153.8,0.0,141.0,810,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,9,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,105.4,174.9,0.0,144.0,823,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,10,final,centrada,1,JUC606,True,231,416,563,517,JUC606,JUC606,viejo,correcta,105.6,153.7,0.0,142.0,810,E13
+final_centrada_JUC606_AJ606JC_20261127-123901,10,final,centrada,2,AJ606JC,True,776,417,1103,503,AJ606JC,AJ606JC,mercosur,correcta,105.6,175.1,0.0,144.0,824,E13
+final_centrada_JU160OC_OVY360_20261127-124100,1,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,98.4,146.6,0.0,130.0,953,E14
+final_centrada_JU160OC_OVY360_20261127-124100,1,final,centrada,2,OVY360,True,773,418,1108,520,OVY366,OVY366,viejo,incorrecta,98.4,154.5,0.0,135.0,815,E14
+final_centrada_JU160OC_OVY360_20261127-124100,2,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,98.2,146.3,0.0,132.0,853,E14
+final_centrada_JU160OC_OVY360_20261127-124100,2,final,centrada,2,OVY360,True,773,416,1108,521,OVY366,OVY366,viejo,incorrecta,98.2,154.1,0.0,136.0,813,E14
+final_centrada_JU160OC_OVY360_20261127-124100,3,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,98.4,146.8,0.0,131.0,826,E14
+final_centrada_JU160OC_OVY360_20261127-124100,3,final,centrada,2,OVY360,True,773,418,1108,520,OVY366,OVY366,viejo,incorrecta,98.4,154.4,0.0,136.0,818,E14
+final_centrada_JU160OC_OVY360_20261127-124100,4,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,98.9,146.9,0.0,131.0,828,E14
+final_centrada_JU160OC_OVY360_20261127-124100,4,final,centrada,2,OVY360,True,773,418,1108,520,OVY36G,OVY360,viejo,correcta,98.9,154.6,0.0,135.0,816,E14
+final_centrada_JU160OC_OVY360_20261127-124100,5,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,98.9,147.0,0.0,132.0,822,E14
+final_centrada_JU160OC_OVY360_20261127-124100,5,final,centrada,2,OVY360,True,773,416,1108,521,OVY366,OVY366,viejo,incorrecta,98.9,155.0,0.0,136.0,808,E14
+final_centrada_JU160OC_OVY360_20261127-124100,6,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,99.1,147.1,0.0,131.0,821,E14
+final_centrada_JU160OC_OVY360_20261127-124100,6,final,centrada,2,OVY360,True,773,416,1108,521,OVY366,OVY366,viejo,incorrecta,99.1,155.1,0.0,136.0,811,E14
+final_centrada_JU160OC_OVY360_20261127-124100,7,final,centrada,1,JU160OC,True,226,426,548,506,JU160OC,JU160OC,mercosur,correcta,99.1,147.1,0.0,132.0,823,E14
+final_centrada_JU160OC_OVY360_20261127-124100,7,final,centrada,2,OVY360,True,773,416,1108,521,OVY366,OVY366,viejo,incorrecta,99.1,155.0,0.0,136.0,809,E14
+final_centrada_JU160OC_OVY360_20261127-124100,8,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,99.2,147.2,0.0,132.0,821,E14
+final_centrada_JU160OC_OVY360_20261127-124100,8,final,centrada,2,OVY360,True,773,418,1108,520,OVY36G,OVY360,viejo,correcta,99.2,154.9,0.0,136.0,816,E14
+final_centrada_JU160OC_OVY360_20261127-124100,9,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,99.0,147.1,0.0,132.0,824,E14
+final_centrada_JU160OC_OVY360_20261127-124100,9,final,centrada,2,OVY360,True,773,416,1108,521,OVY366,OVY366,viejo,incorrecta,99.0,155.1,0.0,136.0,812,E14
+final_centrada_JU160OC_OVY360_20261127-124100,10,final,centrada,1,JU160OC,True,226,426,548,506,JU166OC,JU166OC,mercosur,incorrecta,99.1,147.1,0.0,131.0,825,E14
+final_centrada_JU160OC_OVY360_20261127-124100,10,final,centrada,2,OVY360,True,773,416,1108,521,OVY36G,OVY360,viejo,correcta,99.1,155.1,0.0,136.0,811,E14
+final_centrada_OVY360_JU160OC_20261127-124149,1,final,centrada,1,OVY360,True,218,422,550,519,OVY360,OVY360,viejo,correcta,97.2,144.6,0.0,132.0,942,E15
+final_centrada_OVY360_JU160OC_20261127-124149,1,final,centrada,2,JU160OC,True,783,423,1106,504,JU160OC,JU160OC,mercosur,correcta,97.2,153.7,0.0,132.9,824,E15
+final_centrada_OVY360_JU160OC_20261127-124149,2,final,centrada,1,OVY360,True,218,422,551,519,OVY366,OVY366,viejo,incorrecta,98.5,145.7,0.0,131.0,851,E15
+final_centrada_OVY360_JU160OC_20261127-124149,2,final,centrada,2,JU160OC,True,783,423,1106,504,JU160OC,JU160OC,mercosur,correcta,98.5,154.6,0.0,133.0,830,E15
+final_centrada_OVY360_JU160OC_20261127-124149,3,final,centrada,1,OVY360,True,218,422,551,519,OVY360,OVY360,viejo,correcta,98.6,145.7,0.0,131.0,814,E15
+final_centrada_OVY360_JU160OC_20261127-124149,3,final,centrada,2,JU160OC,True,783,423,1106,504,JU166OC,JU166OC,mercosur,incorrecta,98.6,154.7,0.0,134.0,821,E15
+final_centrada_OVY360_JU160OC_20261127-124149,4,final,centrada,1,OVY360,True,218,422,551,519,OVY366,OVY366,viejo,incorrecta,98.6,145.7,0.0,131.0,815,E15
+final_centrada_OVY360_JU160OC_20261127-124149,4,final,centrada,2,JU160OC,True,783,423,1106,504,JU166OC,JU166OC,mercosur,incorrecta,98.6,154.7,0.0,134.0,828,E15
+final_centrada_OVY360_JU160OC_20261127-124149,5,final,centrada,1,OVY360,True,218,422,551,519,OVY366,OVY366,viejo,incorrecta,98.6,145.7,0.0,131.0,814,E15
+final_centrada_OVY360_JU160OC_20261127-124149,5,final,centrada,2,JU160OC,True,783,423,1106,504,JU166OC,JU166OC,mercosur,incorrecta,98.6,154.7,0.0,133.0,826,E15
+final_centrada_OVY360_JU160OC_20261127-124149,6,final,centrada,1,OVY360,True,218,422,550,519,OVY360,OVY360,viejo,correcta,98.7,145.7,0.0,132.0,809,E15
+final_centrada_OVY360_JU160OC_20261127-124149,6,final,centrada,2,JU160OC,True,783,423,1106,504,JU166OC,JU166OC,mercosur,incorrecta,98.7,154.7,0.0,134.0,824,E15
+final_centrada_OVY360_JU160OC_20261127-124149,7,final,centrada,1,OVY360,True,218,422,551,519,OVY366,OVY366,viejo,incorrecta,98.7,145.8,0.0,132.0,813,E15
+final_centrada_OVY360_JU160OC_20261127-124149,7,final,centrada,2,JU160OC,True,783,423,1106,504,JU166OC,JU166OC,mercosur,incorrecta,98.7,154.7,0.0,134.0,827,E15
+final_centrada_OVY360_JU160OC_20261127-124149,8,final,centrada,1,OVY360,True,218,422,551,519,OVY366,OVY366,viejo,incorrecta,98.8,145.8,0.0,132.0,812,E15
+final_centrada_OVY360_JU160OC_20261127-124149,8,final,centrada,2,JU160OC,True,783,423,1106,504,JU166OC,JU166OC,mercosur,incorrecta,98.8,154.8,0.0,134.0,826,E15
+final_centrada_OVY360_JU160OC_20261127-124149,9,final,centrada,1,OVY360,True,218,422,551,519,OVY366,OVY366,viejo,incorrecta,98.8,145.8,0.0,132.0,818,E15
+final_centrada_OVY360_JU160OC_20261127-124149,9,final,centrada,2,JU160OC,True,783,423,1106,504,JU160OC,JU160OC,mercosur,correcta,98.8,154.8,0.0,134.0,830,E15
+final_centrada_OVY360_JU160OC_20261127-124149,10,final,centrada,1,OVY360,True,218,422,551,519,OVY366,OVY366,viejo,incorrecta,98.8,145.9,0.0,132.0,820,E15
+final_centrada_OVY360_JU160OC_20261127-124149,10,final,centrada,2,JU160OC,True,783,423,1106,504,JU166OC,JU166OC,mercosur,incorrecta,98.8,154.9,0.0,133.0,858,E15
+final_centrada_CY696VJ_ICJ068_20261127-124342,1,final,centrada,1,CY696VJ,True,230,429,553,510,CY696VJ,CY696VJ,mercosur,correcta,104.2,162.6,0.0,140.0,955,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,1,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,104.2,165.6,0.0,145.0,813,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,2,final,centrada,1,CY696VJ,True,230,429,554,510,CY696VJ,CY696VJ,mercosur,correcta,108.6,169.5,0.0,146.0,869,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,2,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,108.6,172.5,0.0,149.0,817,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,3,final,centrada,1,CY696VJ,True,230,429,554,510,CY696VJ,CY696VJ,mercosur,correcta,111.1,171.4,0.0,147.0,834,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,3,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,111.1,174.9,0.0,151.0,821,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,4,final,centrada,1,CY696VJ,True,230,429,554,510,CY696VIJ,CY696VIJ,,sin_leer,112.9,173.3,0.0,147.0,828,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,4,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,112.9,177.0,0.0,152.0,823,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,5,final,centrada,1,CY696VJ,True,230,429,554,510,CY696VJ,CY696VJ,mercosur,correcta,113.2,173.6,0.0,148.0,832,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,5,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,113.2,177.3,0.0,153.0,822,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,6,final,centrada,1,CY696VJ,True,230,429,553,510,CY696VJ,CY696VJ,mercosur,correcta,113.2,173.9,0.0,147.0,832,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,6,final,centrada,2,ICJ068,True,772,403,1111,514,1CJG68,ICJ068,viejo,correcta,113.2,177.4,0.0,152.0,822,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,7,final,centrada,1,CY696VJ,True,230,429,553,510,CY696VJ,CY696VJ,mercosur,correcta,113.2,173.8,0.0,148.0,837,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,7,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,113.2,177.3,0.0,153.0,817,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,8,final,centrada,1,CY696VJ,True,230,429,553,510,CY696VJ,CY696VJ,mercosur,correcta,113.3,173.9,0.0,147.0,831,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,8,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,113.3,177.4,0.0,153.0,822,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,9,final,centrada,1,CY696VJ,True,230,429,553,510,CY696VJ,CY696VJ,mercosur,correcta,113.4,174.0,0.0,147.0,838,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,9,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,113.4,177.5,0.0,152.0,819,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,10,final,centrada,1,CY696VJ,True,230,429,553,510,CY696VJ,CY696VJ,mercosur,correcta,113.4,174.0,0.0,147.0,834,E16
+final_centrada_CY696VJ_ICJ068_20261127-124342,10,final,centrada,2,ICJ068,True,772,404,1111,514,1CJG68,ICJ068,viejo,correcta,113.4,177.4,0.0,152.0,822,E16
+final_centrada_ICJ068_CY696VJ_20261127-124428,1,final,centrada,1,ICJ068,True,218,410,555,512,ICJG68,ICJ068,viejo,correcta,105.5,158.5,0.0,144.0,942,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,1,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,105.5,176.0,0.0,148.0,832,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,2,final,centrada,1,ICJ068,True,219,410,553,511,ICJG68,ICJ068,viejo,correcta,101.3,153.0,0.0,141.0,812,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,2,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,101.3,169.5,0.0,145.0,829,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,3,final,centrada,1,ICJ068,True,218,410,555,512,ICJG68,ICJ068,viejo,correcta,106.0,157.7,0.0,143.0,820,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,3,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,106.0,176.0,0.0,147.0,831,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,4,final,centrada,1,ICJ068,True,218,410,555,512,ICJG68,ICJ068,viejo,correcta,106.9,158.7,0.0,144.0,842,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,4,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,106.9,177.2,0.0,148.0,834,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,5,final,centrada,1,ICJ068,True,218,410,555,512,ICJG68,ICJ068,viejo,correcta,106.9,158.7,0.0,144.0,815,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,5,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,106.9,177.2,0.0,149.0,830,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,6,final,centrada,1,ICJ068,True,218,410,555,512,ICJG68,ICJ068,viejo,correcta,106.9,158.7,0.0,144.0,816,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,6,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,106.9,177.2,0.0,148.0,838,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,7,final,centrada,1,ICJ068,True,218,410,555,512,ICJG68,ICJ068,viejo,correcta,107.0,158.8,0.0,144.0,819,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,7,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,107.0,177.2,0.0,148.0,830,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,8,final,centrada,1,ICJ068,True,219,410,553,511,ICJG68,ICJ068,viejo,correcta,107.0,158.9,0.0,144.0,812,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,8,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,107.0,177.3,0.0,148.0,853,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,9,final,centrada,1,ICJ068,True,218,410,555,512,ICJG68,ICJ068,viejo,correcta,107.0,158.8,0.0,144.0,815,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,9,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,107.0,177.3,0.0,148.0,824,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,10,final,centrada,1,ICJ068,True,218,410,555,512,ICJG68,ICJ068,viejo,correcta,107.1,158.9,0.0,144.0,815,E17
+final_centrada_ICJ068_CY696VJ_20261127-124428,10,final,centrada,2,CY696VJ,True,786,426,1110,508,CY696VJ,CY696VJ,mercosur,correcta,107.1,177.4,0.0,148.0,830,E17
+final_centrada_OD806UY_GUO660_20261127-124616,1,final,centrada,1,OD806UY,True,237,427,564,509,OD806UY,OD806UY,mercosur,correcta,97.3,143.4,0.0,130.0,951,E18
+final_centrada_OD806UY_GUO660_20261127-124616,1,final,centrada,2,GUO660,True,767,412,1102,514,GUO666,GUO666,viejo,incorrecta,97.3,150.9,0.0,133.0,815,E18
+final_centrada_OD806UY_GUO660_20261127-124616,2,final,centrada,1,OD806UY,True,237,427,564,509,OD806UY,OD806UY,mercosur,correcta,95.1,140.8,0.0,129.0,854,E18
+final_centrada_OD806UY_GUO660_20261127-124616,2,final,centrada,2,GUO660,True,767,412,1102,514,GUO666,GUO666,viejo,incorrecta,95.1,147.6,0.0,130.0,815,E18
+final_centrada_OD806UY_GUO660_20261127-124616,3,final,centrada,1,OD806UY,True,238,427,563,508,OD806UY,OD806UY,mercosur,correcta,95.6,141.0,0.0,130.0,823,E18
+final_centrada_OD806UY_GUO660_20261127-124616,3,final,centrada,2,GUO660,True,768,412,1101,513,GUO660,GUO660,viejo,correcta,95.6,148.1,0.0,131.0,812,E18
+final_centrada_OD806UY_GUO660_20261127-124616,4,final,centrada,1,OD806UY,True,237,427,564,509,OD806UY,OD806UY,mercosur,correcta,95.7,141.1,0.0,130.0,855,E18
+final_centrada_OD806UY_GUO660_20261127-124616,4,final,centrada,2,GUO660,True,767,412,1102,514,GUO666,GUO666,viejo,incorrecta,95.7,148.1,0.0,131.0,812,E18
+final_centrada_OD806UY_GUO660_20261127-124616,5,final,centrada,1,OD806UY,True,237,427,564,509,OD806UY,OD806UY,mercosur,correcta,95.6,141.2,0.0,129.0,827,E18
+final_centrada_OD806UY_GUO660_20261127-124616,5,final,centrada,2,GUO660,True,768,412,1101,513,GUO660,GUO660,viejo,correcta,95.6,148.1,0.0,131.0,810,E18
+final_centrada_OD806UY_GUO660_20261127-124616,6,final,centrada,1,OD806UY,True,237,427,564,509,OD806UY,OD806UY,mercosur,correcta,95.7,141.2,0.0,129.0,824,E18
+final_centrada_OD806UY_GUO660_20261127-124616,6,final,centrada,2,GUO660,True,768,412,1101,513,GUO660,GUO660,viejo,correcta,95.7,148.1,0.0,131.0,817,E18
+final_centrada_OD806UY_GUO660_20261127-124616,7,final,centrada,1,OD806UY,True,237,427,564,509,OD806UY,OD806UY,mercosur,correcta,95.7,141.3,0.0,129.0,825,E18
+final_centrada_OD806UY_GUO660_20261127-124616,7,final,centrada,2,GUO660,True,767,412,1102,514,GUO666,GUO666,viejo,incorrecta,95.7,148.2,0.0,130.0,811,E18
+final_centrada_OD806UY_GUO660_20261127-124616,8,final,centrada,1,OD806UY,True,238,427,563,508,OD806UY,OD806UY,mercosur,correcta,95.8,141.2,0.0,129.0,824,E18
+final_centrada_OD806UY_GUO660_20261127-124616,8,final,centrada,2,GUO660,True,768,412,1101,513,GUO660,GUO660,viejo,correcta,95.8,148.2,0.0,130.0,844,E18
+final_centrada_OD806UY_GUO660_20261127-124616,9,final,centrada,1,OD806UY,True,237,427,564,509,OD806UY,OD806UY,mercosur,correcta,95.8,141.3,0.0,129.0,824,E18
+final_centrada_OD806UY_GUO660_20261127-124616,9,final,centrada,2,GUO660,True,768,412,1101,513,GUO660,GUO660,viejo,correcta,95.8,148.2,0.0,131.0,812,E18
+final_centrada_OD806UY_GUO660_20261127-124616,10,final,centrada,1,OD806UY,True,237,427,564,509,OD806UY,OD806UY,mercosur,correcta,95.9,141.4,0.0,129.0,824,E18
+final_centrada_OD806UY_GUO660_20261127-124616,10,final,centrada,2,GUO660,True,768,412,1101,513,GUO660,GUO660,viejo,correcta,95.9,148.3,0.0,130.0,810,E18
+final_centrada_GUO660_OD806UY_20261127-124710,1,final,centrada,1,OD806UY,True,229,427,554,508,OD806UY,OD806UY,mercosur,correcta,94.1,139.3,0.0,129.0,954,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,1,final,centrada,2,GUO660,True,775,412,1108,513,GUO660,GUO660,viejo,correcta,94.1,146.1,0.0,130.0,816,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,2,final,centrada,1,OD806UY,True,229,427,555,509,OD806UY,OD806UY,mercosur,correcta,97.8,143.2,0.0,130.0,847,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,2,final,centrada,2,GUO660,True,775,412,1108,513,GUO660,GUO660,viejo,correcta,97.8,150.0,0.0,133.0,816,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,3,final,centrada,1,OD806UY,True,228,427,555,509,OD806UY,OD806UY,mercosur,correcta,97.7,142.8,0.0,130.0,823,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,3,final,centrada,2,GUO660,True,775,412,1108,513,GUO660,GUO660,viejo,correcta,97.7,149.7,0.0,132.0,813,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,4,final,centrada,1,OD806UY,True,230,427,554,508,OD806UY,OD806UY,mercosur,correcta,98.0,143.1,0.0,130.0,831,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,4,final,centrada,2,GUO660,True,775,412,1108,513,GUO660,GUO660,viejo,correcta,98.0,150.1,0.0,133.0,816,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,5,final,centrada,1,OD806UY,True,228,427,555,509,OD806UY,OD806UY,mercosur,correcta,98.0,143.2,0.0,129.0,824,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,5,final,centrada,2,GUO660,True,774,412,1109,514,GUO666,GUO666,viejo,incorrecta,98.0,150.1,0.0,132.0,813,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,6,final,centrada,1,OD806UY,True,229,427,555,509,OD806UY,OD806UY,mercosur,correcta,98.0,143.3,0.0,129.0,821,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,6,final,centrada,2,GUO660,True,775,412,1108,513,GUO660,GUO660,viejo,correcta,98.0,150.1,0.0,132.0,814,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,7,final,centrada,1,OD806UY,True,230,427,554,508,OD806UY,OD806UY,mercosur,correcta,98.0,143.2,0.0,130.0,824,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,7,final,centrada,2,GUO660,True,775,412,1108,513,GUO660,GUO660,viejo,correcta,98.0,150.1,0.0,132.0,813,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,8,final,centrada,1,OD806UY,True,228,427,555,509,OD806UY,OD806UY,mercosur,correcta,97.9,143.2,0.0,129.0,826,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,8,final,centrada,2,GUO660,True,775,412,1108,513,GUO660,GUO660,viejo,correcta,97.9,150.1,0.0,132.0,816,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,9,final,centrada,1,OD806UY,True,230,427,554,508,OD806UY,OD806UY,mercosur,correcta,98.1,143.2,0.0,130.0,830,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,9,final,centrada,2,GUO660,True,775,412,1108,513,GUO660,GUO660,viejo,correcta,98.1,150.1,0.0,132.0,815,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,10,final,centrada,1,OD806UY,True,229,427,555,509,OD806UY,OD806UY,mercosur,correcta,98.1,143.4,0.0,129.0,822,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_centrada_GUO660_OD806UY_20261127-124710,10,final,centrada,2,GUO660,True,774,412,1108,513,GUO660,GUO660,viejo,correcta,98.1,150.2,0.0,132.0,850,E19 cajas invertidas por error (quedo igual que E18); esperada corregida
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,1,final,izq_1cm,1,AJ606JC,True,160,426,483,507,AJ606JC,AJ606JC,mercosur,correcta,95.7,140.0,0.0,130.0,954,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,1,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,95.7,149.1,0.0,131.0,812,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,2,final,izq_1cm,1,AJ606JC,True,160,426,483,507,AJ606JC,AJ606JC,mercosur,correcta,96.8,141.2,0.0,130.0,855,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,2,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,96.8,150.0,0.0,131.0,810,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,3,final,izq_1cm,1,AJ606JC,True,160,426,483,507,AJ606JC,AJ606JC,mercosur,correcta,97.0,141.3,0.0,130.0,824,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,3,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,97.0,150.2,0.0,131.0,816,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,4,final,izq_1cm,1,AJ606JC,True,161,426,484,507,AJ606JC,AJ606JC,mercosur,correcta,96.9,141.4,0.0,130.0,851,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,4,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,96.9,150.0,0.0,131.0,925,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,5,final,izq_1cm,1,AJ606JC,True,160,426,483,507,AJ606JC,AJ606JC,mercosur,correcta,97.1,141.4,0.0,130.0,824,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,5,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,97.1,150.1,0.0,131.0,815,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,6,final,izq_1cm,1,AJ606JC,True,160,426,484,507,AJ606JC,AJ606JC,mercosur,correcta,97.0,141.3,0.0,130.0,826,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,6,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,97.0,150.2,0.0,130.0,845,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,7,final,izq_1cm,1,AJ606JC,True,160,426,484,507,AJ606JC,AJ606JC,mercosur,correcta,97.6,141.7,0.0,130.0,824,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,7,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,97.6,150.6,0.0,131.0,811,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,8,final,izq_1cm,1,AJ606JC,True,160,426,483,507,AJ606JC,AJ606JC,mercosur,correcta,97.6,141.7,0.0,130.0,827,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,8,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,97.6,150.6,0.0,130.0,815,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,9,final,izq_1cm,1,AJ606JC,True,160,426,484,507,AJ606JC,AJ606JC,mercosur,correcta,97.7,141.7,0.0,130.0,829,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,9,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,97.7,150.6,0.0,131.0,812,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,10,final,izq_1cm,1,AJ606JC,True,161,426,483,507,AJ606JC,AJ606JC,mercosur,correcta,97.6,141.8,0.0,130.0,819,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_AJ606JC_JUC606_20261127-124913,10,final,izq_1cm,2,JUC606,True,697,414,1027,511,JUC606,JUC606,viejo,correcta,97.6,150.5,0.0,130.0,813,E20 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,1,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,96.3,149.0,0.0,132.0,953,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,1,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,96.3,145.3,0.0,128.0,814,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,2,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,97.8,149.9,0.0,133.0,821,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,2,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,97.8,146.4,0.0,129.0,819,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,3,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,97.8,149.9,0.0,133.0,828,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,3,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,97.8,146.5,0.0,128.0,814,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,4,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,97.8,150.0,0.0,132.0,863,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,4,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,97.8,146.6,0.0,128.0,813,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,5,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,97.7,150.0,0.0,133.0,826,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,5,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,97.7,146.6,0.0,128.0,807,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,6,final,der_1cm,1,AJ606JC,True,312,429,631,506,AJ606JC,AJ606JC,mercosur,correcta,98.0,149.5,0.0,133.0,823,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,6,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,98.0,146.8,0.0,128.0,815,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,7,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,97.9,150.1,0.0,132.0,824,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,7,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,97.9,146.6,0.0,128.0,813,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,8,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,98.0,150.2,0.0,133.0,823,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,8,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,98.0,146.8,0.0,128.0,813,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,9,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,97.9,150.0,0.0,132.0,821,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,9,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,97.9,146.7,0.0,128.0,819,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,10,final,der_1cm,1,AJ606JC,True,311,428,632,508,AJ606JC,AJ606JC,mercosur,correcta,98.0,150.2,0.0,132.0,828,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_AJ606JC_JUC606_20261127-124956,10,final,der_1cm,2,JUC606,True,833,411,1168,511,JUC606,JUC606,viejo,correcta,98.0,146.7,0.0,128.0,818,E21 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,1,final,izq_1cm,1,JU160OC,True,163,429,484,505,JU166OC,JU166OC,mercosur,incorrecta,95.5,136.4,0.0,129.0,958,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,1,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,95.5,150.6,0.0,130.0,815,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,2,final,izq_1cm,1,JU160OC,True,163,429,484,505,JU166OC,JU166OC,mercosur,incorrecta,96.7,137.5,0.0,130.0,863,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,2,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,96.7,151.5,0.0,131.0,814,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,3,final,izq_1cm,1,JU160OC,True,163,429,483,505,JU166OC,JU166OC,mercosur,incorrecta,96.8,137.6,0.0,130.0,828,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,3,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,96.8,151.5,0.0,131.0,812,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,4,final,izq_1cm,1,JU160OC,True,163,429,484,505,JU160OC,JU160OC,mercosur,correcta,96.9,137.6,0.0,129.0,831,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,4,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,96.9,151.6,0.0,131.0,816,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,5,final,izq_1cm,1,JU160OC,True,163,429,483,505,JU166OC,JU166OC,mercosur,incorrecta,97.0,137.6,0.0,130.0,831,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,5,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,97.0,151.6,0.0,131.0,813,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,6,final,izq_1cm,1,JU160OC,True,163,429,484,505,JU166OC,JU166OC,mercosur,incorrecta,96.8,137.6,0.0,130.0,836,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,6,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,96.8,151.6,0.0,131.0,827,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,7,final,izq_1cm,1,JU160OC,True,163,429,484,505,JU166OC,JU166OC,mercosur,incorrecta,97.3,137.9,0.0,129.0,832,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,7,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,97.3,151.9,0.0,130.0,813,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,8,final,izq_1cm,1,JU160OC,True,163,429,484,505,JU166OC,JU166OC,mercosur,incorrecta,97.3,138.0,0.0,129.0,828,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,8,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,97.3,151.9,0.0,130.0,810,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,9,final,izq_1cm,1,JU160OC,True,163,429,483,505,JU166OC,JU166OC,mercosur,incorrecta,97.4,138.0,0.0,129.0,831,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,9,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,97.4,152.0,0.0,131.0,813,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,10,final,izq_1cm,1,JU160OC,True,163,429,483,505,JU166OC,JU166OC,mercosur,incorrecta,97.4,138.0,0.0,128.0,829,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_JU160OC_OVY360_20261127-125202,10,final,izq_1cm,2,OVY360,True,688,410,1020,510,OVY360,OVY360,viejo,correcta,97.4,152.1,0.0,130.0,815,E22 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,1,final,der_1cm,1,JU160OC,True,315,430,636,507,JU166OC,JU166OC,mercosur,incorrecta,96.2,145.0,0.0,130.0,955,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,1,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,96.2,145.9,0.0,129.0,815,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,2,final,der_1cm,1,JU160OC,True,316,430,636,507,JU160OC,JU160OC,mercosur,correcta,97.2,145.7,0.0,131.0,827,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,2,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,97.2,146.7,0.0,129.0,814,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,3,final,der_1cm,1,JU160OC,True,316,430,635,507,JU166OC,JU166OC,mercosur,incorrecta,97.3,145.8,0.0,131.0,823,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,3,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,97.3,146.8,0.0,129.0,810,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,4,final,der_1cm,1,JU160OC,True,316,430,635,507,JU166OC,JU166OC,mercosur,incorrecta,97.3,145.8,0.0,131.0,827,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,4,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,97.3,146.8,0.0,129.0,813,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,5,final,der_1cm,1,JU160OC,True,316,430,636,507,JU1660OC,JU1660OC,,sin_leer,97.4,145.8,0.0,131.0,822,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,5,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,97.4,146.9,0.0,129.0,810,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,6,final,der_1cm,1,JU160OC,True,316,430,635,507,JU166OC,JU166OC,mercosur,incorrecta,97.5,145.9,0.0,131.0,838,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,6,final,der_1cm,2,OVY360,True,836,408,1169,508,OVY360,OVY360,viejo,correcta,97.5,147.1,0.0,129.0,825,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,7,final,der_1cm,1,JU160OC,True,316,430,636,507,JU1660C,JU166OC,mercosur,incorrecta,97.5,145.9,0.0,131.0,828,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,7,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,97.5,147.0,0.0,129.0,817,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,8,final,der_1cm,1,JU160OC,True,316,430,636,507,JU166OC,JU166OC,mercosur,incorrecta,97.6,146.0,0.0,131.0,826,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,8,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,97.6,147.1,0.0,129.0,812,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,9,final,der_1cm,1,JU160OC,True,316,430,636,507,JU166OC,JU166OC,mercosur,incorrecta,97.5,146.0,0.0,131.0,826,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,9,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,97.5,147.0,0.0,129.0,811,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,10,final,der_1cm,1,JU160OC,True,316,430,635,507,JU166OC,JU166OC,mercosur,incorrecta,97.7,146.1,0.0,130.0,830,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_JU160OC_OVY360_20261127-125256,10,final,der_1cm,2,OVY360,True,836,408,1169,509,OVY360,OVY360,viejo,correcta,97.7,147.2,0.0,129.0,850,E23 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,1,final,izq_1cm,1,CY696VJ,True,178,429,501,509,CY696VI,CY696VI,mercosur,incorrecta,97.7,148.2,0.0,126.0,955,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,1,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJG68,ICJ068,viejo,correcta,97.7,156.3,0.0,131.0,815,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,2,final,izq_1cm,1,CY696VJ,True,178,429,502,509,CY696VI,CY696VI,mercosur,incorrecta,103.7,155.9,0.0,132.0,836,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,2,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJG68,ICJ068,viejo,correcta,103.7,165.4,0.0,138.1,823,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,3,final,izq_1cm,1,CY696VJ,True,178,429,502,510,CY696VJ,CY696VJ,mercosur,correcta,108.2,160.5,0.0,134.0,830,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,3,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJG68,ICJ068,viejo,correcta,108.2,170.3,0.0,141.0,818,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,4,final,izq_1cm,1,CY696VJ,True,178,428,502,509,CY696VJ,CY696VJ,mercosur,correcta,104.6,155.8,0.0,131.0,829,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,4,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJG68,ICJ068,viejo,correcta,104.6,165.1,0.0,137.0,819,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,5,final,izq_1cm,1,CY696VJ,True,178,429,502,509,CY696VI,CY696VI,mercosur,incorrecta,104.6,155.6,0.0,131.0,832,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,5,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJ068,ICJ068,viejo,correcta,104.6,165.1,0.0,138.0,824,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,6,final,izq_1cm,1,CY696VJ,True,178,428,502,509,CY696VJ,CY696VJ,mercosur,correcta,104.7,155.9,0.0,131.0,830,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,6,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJ068,ICJ068,viejo,correcta,104.7,165.2,0.0,138.0,821,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,7,final,izq_1cm,1,CY696VJ,True,178,428,502,509,CY696VJ,CY696VJ,mercosur,correcta,104.7,155.8,0.0,131.0,828,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,7,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJ068,ICJ068,viejo,correcta,104.7,165.1,0.0,138.0,816,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,8,final,izq_1cm,1,CY696VJ,True,178,428,502,509,CY696VJ,CY696VJ,mercosur,correcta,104.8,155.9,0.0,131.0,828,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,8,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJ668,ICJ668,viejo,incorrecta,104.8,165.3,0.0,137.0,848,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,9,final,izq_1cm,1,CY696VJ,True,178,428,502,509,CY696VJ,CY696VJ,mercosur,correcta,104.8,156.0,0.0,131.0,831,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,9,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJG68,ICJ068,viejo,correcta,104.8,165.3,0.0,138.0,816,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,10,final,izq_1cm,1,CY696VJ,True,178,428,502,509,CY696VJ,CY696VJ,mercosur,correcta,104.9,156.1,0.0,131.0,830,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_CY696VJ_ICJ068_20261127-125401,10,final,izq_1cm,2,ICJ068,True,677,406,1014,513,ICJ068,ICJ068,viejo,correcta,104.9,165.3,0.0,137.0,816,E24 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,1,final,der_1cm,1,CY696VJ,True,289,429,611,509,CY696VI,CY696VI,mercosur,incorrecta,106.2,168.9,0.0,142.0,960,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,1,final,der_1cm,2,ICJ068,True,837,402,1178,513,ICJG68,ICJ068,viejo,correcta,106.2,163.8,0.0,143.0,826,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,2,final,der_1cm,1,CY696VJ,True,289,429,611,509,CY696VI,CY696VI,mercosur,incorrecta,110.2,174.8,0.0,145.0,833,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,2,final,der_1cm,2,ICJ068,True,837,402,1178,513,ICJG68,ICJ068,viejo,correcta,110.2,169.4,0.0,147.0,824,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,3,final,der_1cm,1,CY696VJ,True,289,429,611,509,CY696VI,CY696VI,mercosur,incorrecta,113.1,177.1,0.0,145.0,831,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,3,final,der_1cm,2,ICJ068,True,837,402,1178,513,ICJG68,ICJ068,viejo,correcta,113.1,172.8,0.0,149.0,817,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,4,final,der_1cm,1,CY696VJ,True,288,429,611,509,CY696VI,CY696VI,mercosur,incorrecta,116.4,181.4,0.0,149.0,833,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,4,final,der_1cm,2,ICJ068,True,837,402,1178,513,1CJG68,ICJ068,viejo,correcta,116.4,177.4,0.01,153.0,823,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,5,final,der_1cm,1,CY696VJ,True,288,429,611,509,CY696VI,CY696VI,mercosur,incorrecta,116.7,181.8,0.0,149.0,835,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,5,final,der_1cm,2,ICJ068,True,837,402,1178,513,1CJG68,ICJ068,viejo,correcta,116.7,177.7,0.01,152.0,818,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,6,final,der_1cm,1,CY696VJ,True,288,429,611,509,CY696VI,CY696VI,mercosur,incorrecta,116.7,181.7,0.0,148.0,836,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,6,final,der_1cm,2,ICJ068,True,837,402,1178,513,1CJG68,ICJ068,viejo,correcta,116.7,177.7,0.01,153.0,822,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,7,final,der_1cm,1,CY696VJ,True,288,429,611,509,CY696VI,CY696VI,mercosur,incorrecta,116.7,181.7,0.0,149.0,834,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,7,final,der_1cm,2,ICJ068,True,837,402,1178,513,ICJG68,ICJ068,viejo,correcta,116.7,177.7,0.01,152.0,824,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,8,final,der_1cm,1,CY696VJ,True,288,429,611,510,CY696VJ,CY696VJ,mercosur,correcta,116.8,182.0,0.0,149.0,836,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,8,final,der_1cm,2,ICJ068,True,837,402,1178,513,ICJG68,ICJ068,viejo,correcta,116.8,177.7,0.02,153.0,821,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,9,final,der_1cm,1,CY696VJ,True,288,429,611,510,CY696VJ,CY696VJ,mercosur,correcta,116.7,182.0,0.0,149.0,832,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,9,final,der_1cm,2,ICJ068,True,837,402,1178,513,1CJG68,ICJ068,viejo,correcta,116.7,177.6,0.01,153.0,820,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,10,final,der_1cm,1,CY696VJ,True,289,429,611,509,CY696VI,CY696VI,mercosur,incorrecta,116.8,181.9,0.0,149.0,836,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_CY696VJ_ICJ068_20261127-125444,10,final,der_1cm,2,ICJ068,True,837,402,1178,513,ICJG68,ICJ068,viejo,correcta,116.8,177.8,0.01,153.0,819,E25 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,1,final,izq_1cm,1,OD806UY,True,173,414,500,499,OD806UY,OD806UY,mercosur,correcta,103.1,152.7,0.0,136.0,955,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,1,final,izq_1cm,2,GUO660,True,696,411,1029,512,GUO660,GUO660,viejo,correcta,103.1,164.6,0.0,142.0,814,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,2,final,izq_1cm,1,OD806UY,True,173,416,500,498,OD806UY,OD806UY,mercosur,correcta,98.9,147.3,0.0,132.0,851,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,2,final,izq_1cm,2,GUO660,True,696,412,1029,512,GUO660,GUO660,viejo,correcta,98.9,158.7,0.0,138.0,817,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,3,final,izq_1cm,1,OD806UY,True,173,416,500,498,OD806UY,OD806UY,mercosur,correcta,103.0,151.0,0.0,134.0,831,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,3,final,izq_1cm,2,GUO660,True,696,411,1029,512,GUO660,GUO660,viejo,correcta,103.0,163.9,0.0,140.0,814,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,4,final,izq_1cm,1,OD806UY,True,173,414,500,499,OD806UY,OD806UY,mercosur,correcta,104.6,153.7,0.0,136.0,828,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,4,final,izq_1cm,2,GUO660,True,696,412,1029,512,GUO660,GUO660,viejo,correcta,104.6,165.7,0.0,142.0,824,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,5,final,izq_1cm,1,OD806UY,True,173,414,500,499,OD806UY,OD806UY,mercosur,correcta,104.7,153.9,0.0,136.0,823,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,5,final,izq_1cm,2,GUO660,True,696,411,1029,512,GUO660,GUO660,viejo,correcta,104.7,166.1,0.0,142.0,819,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,6,final,izq_1cm,1,OD806UY,True,173,416,500,498,OD806UY,OD806UY,mercosur,correcta,104.9,153.1,0.0,136.0,866,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,6,final,izq_1cm,2,GUO660,True,696,411,1029,512,GUO660,GUO660,viejo,correcta,104.9,166.1,0.0,142.0,814,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,7,final,izq_1cm,1,OD806UY,True,173,416,500,498,OD806UY,OD806UY,mercosur,correcta,104.9,153.2,0.0,136.0,830,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,7,final,izq_1cm,2,GUO660,True,696,411,1029,512,GUO660,GUO660,viejo,correcta,104.9,166.1,0.0,141.0,816,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,8,final,izq_1cm,1,OD806UY,True,173,414,500,499,OD806UY,OD806UY,mercosur,correcta,104.9,153.9,0.0,136.0,822,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,8,final,izq_1cm,2,GUO660,True,696,411,1029,512,GUO660,GUO660,viejo,correcta,104.9,166.1,0.0,141.0,843,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,9,final,izq_1cm,1,OD806UY,True,173,416,500,498,OD806UY,OD806UY,mercosur,correcta,104.9,153.2,0.0,136.0,833,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,9,final,izq_1cm,2,GUO660,True,696,411,1029,512,GUO660,GUO660,viejo,correcta,104.9,166.0,0.0,141.0,814,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,10,final,izq_1cm,1,OD806UY,True,173,414,499,499,OD806UY,OD806UY,mercosur,correcta,105.0,154.2,0.0,135.0,824,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_izq_1cm_OD806UY_GUO660_20261127-125621,10,final,izq_1cm,2,GUO660,True,696,411,1029,512,GUO660,GUO660,viejo,correcta,105.0,166.2,0.0,141.0,816,E26 cajas corridas 1 cm a la izquierda (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,1,final,der_1cm,1,OD806UY,True,295,414,623,500,OD806UY,OD806UY,mercosur,correcta,106.6,166.6,0.0,142.0,956,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,1,final,der_1cm,2,GUO660,True,848,407,1182,513,GUO660,GUO660,viejo,correcta,106.6,163.9,0.0,143.0,814,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,2,final,der_1cm,1,OD806UY,True,295,414,623,500,OD806UY,OD806UY,mercosur,correcta,109.8,171.3,0.0,144.0,862,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,2,final,der_1cm,2,GUO660,True,849,407,1182,512,GUO660,GUO660,viejo,correcta,109.8,168.4,0.0,145.0,813,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,3,final,der_1cm,1,OD806UY,True,295,414,623,501,OD806UY,OD806UY,mercosur,correcta,115.1,176.9,0.0,147.0,823,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,3,final,der_1cm,2,GUO660,True,848,407,1182,513,GUO660,GUO660,viejo,correcta,115.1,174.9,0.0,150.0,817,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,4,final,der_1cm,1,OD806UY,True,295,414,622,501,OD806UY,OD806UY,mercosur,correcta,116.5,178.9,0.0,149.0,850,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,4,final,der_1cm,2,GUO660,True,849,407,1182,512,GUO660,GUO660,viejo,correcta,116.5,177.0,0.0,152.0,824,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,5,final,der_1cm,1,OD806UY,True,295,414,623,501,OD806UY,OD806UY,mercosur,correcta,116.6,178.9,0.0,149.0,829,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,5,final,der_1cm,2,GUO660,True,848,407,1182,513,GUO660,GUO660,viejo,correcta,116.6,176.9,0.0,152.0,823,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,6,final,der_1cm,1,OD806UY,True,295,414,622,500,OD806UY,OD806UY,mercosur,correcta,116.8,179.0,0.0,149.0,827,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,6,final,der_1cm,2,GUO660,True,848,407,1182,513,GUO660,GUO660,viejo,correcta,116.8,177.0,0.0,151.0,825,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,7,final,der_1cm,1,OD806UY,True,295,414,623,501,OD806UY,OD806UY,mercosur,correcta,116.8,179.2,0.0,149.0,829,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,7,final,der_1cm,2,GUO660,True,848,407,1182,513,GUO660,GUO660,viejo,correcta,116.8,177.1,0.0,151.0,823,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,8,final,der_1cm,1,OD806UY,True,295,414,623,501,OD806UY,OD806UY,mercosur,correcta,116.4,179.1,0.0,149.0,827,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,8,final,der_1cm,2,GUO660,True,849,407,1182,512,GUO660,GUO660,viejo,correcta,116.4,177.2,0.0,152.0,821,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,9,final,der_1cm,1,OD806UY,True,295,414,623,501,OD806UY,OD806UY,mercosur,correcta,116.4,179.2,0.0,149.0,834,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,9,final,der_1cm,2,GUO660,True,848,407,1182,513,GUO660,GUO660,viejo,correcta,116.4,177.1,0.0,151.0,822,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,10,final,der_1cm,1,OD806UY,True,295,414,623,501,OD806UY,OD806UY,mercosur,correcta,116.4,179.2,0.0,149.0,824,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_der_1cm_OD806UY_GUO660_20261127-125703,10,final,der_1cm,2,GUO660,True,847,407,1182,513,GUO660,GUO660,viejo,correcta,116.4,177.2,0.0,152.0,868,E27 cajas corridas 1 cm a la derecha (vista desde la camara)
+final_centrada_GUO660_OD806UY_20261127-125925,1,final,centrada,1,GUO660,True,219,412,555,514,GUO660,GUO660,viejo,correcta,105.4,154.5,0.0,141.4,952,E19
+final_centrada_GUO660_OD806UY_20261127-125925,1,final,centrada,2,OD806UY,True,778,408,1109,503,OD806UY,OD806UY,mercosur,correcta,105.4,172.2,0.0,146.0,819,E19
+final_centrada_GUO660_OD806UY_20261127-125925,2,final,centrada,1,GUO660,True,219,412,555,514,GUO660,GUO660,viejo,correcta,101.2,150.2,0.0,139.0,849,E19
+final_centrada_GUO660_OD806UY_20261127-125925,2,final,centrada,2,OD806UY,True,778,408,1109,503,OD806UY,OD806UY,mercosur,correcta,101.2,166.7,0.0,143.0,821,E19
+final_centrada_GUO660_OD806UY_20261127-125925,3,final,centrada,1,GUO660,True,219,412,556,514,GUO666,GUO666,viejo,incorrecta,105.8,154.3,0.0,142.0,816,E19
+final_centrada_GUO660_OD806UY_20261127-125925,3,final,centrada,2,OD806UY,True,777,408,1109,503,OD806UY,OD806UY,mercosur,correcta,105.8,172.5,0.0,145.0,818,E19
+final_centrada_GUO660_OD806UY_20261127-125925,4,final,centrada,1,GUO660,True,219,412,555,514,GUO660,GUO660,viejo,correcta,107.0,155.8,0.0,143.0,820,E19
+final_centrada_GUO660_OD806UY_20261127-125925,4,final,centrada,2,OD806UY,True,776,407,1110,503,OD806UY,OD806UY,mercosur,correcta,107.0,174.2,0.0,147.0,822,E19
+final_centrada_GUO660_OD806UY_20261127-125925,5,final,centrada,1,GUO660,True,219,412,556,514,GUO666,GUO666,viejo,incorrecta,107.0,156.0,0.0,143.0,824,E19
+final_centrada_GUO660_OD806UY_20261127-125925,5,final,centrada,2,OD806UY,True,777,408,1109,503,OD806UY,OD806UY,mercosur,correcta,107.0,174.4,0.0,147.0,820,E19
+final_centrada_GUO660_OD806UY_20261127-125925,6,final,centrada,1,GUO660,True,219,412,555,514,GUO660,GUO660,viejo,correcta,107.1,155.9,0.0,143.0,811,E19
+final_centrada_GUO660_OD806UY_20261127-125925,6,final,centrada,2,OD806UY,True,777,408,1109,503,OD806UY,OD806UY,mercosur,correcta,107.1,174.5,0.0,147.0,819,E19
+final_centrada_GUO660_OD806UY_20261127-125925,7,final,centrada,1,GUO660,True,219,412,555,514,GUO660,GUO660,viejo,correcta,107.2,155.9,0.0,143.0,817,E19
+final_centrada_GUO660_OD806UY_20261127-125925,7,final,centrada,2,OD806UY,True,777,408,1109,503,OD806UY,OD806UY,mercosur,correcta,107.2,174.4,0.0,146.0,823,E19
+final_centrada_GUO660_OD806UY_20261127-125925,8,final,centrada,1,GUO660,True,219,412,555,514,GUO660,GUO660,viejo,correcta,107.0,156.0,0.0,142.0,819,E19
+final_centrada_GUO660_OD806UY_20261127-125925,8,final,centrada,2,OD806UY,True,777,408,1109,503,OD806UY,OD806UY,mercosur,correcta,107.0,174.4,0.0,147.0,817,E19
+final_centrada_GUO660_OD806UY_20261127-125925,9,final,centrada,1,GUO660,True,219,412,555,514,GUO660,GUO660,viejo,correcta,107.0,155.9,0.0,143.0,818,E19
+final_centrada_GUO660_OD806UY_20261127-125925,9,final,centrada,2,OD806UY,True,777,408,1109,503,OD806UY,OD806UY,mercosur,correcta,107.0,174.4,0.0,147.0,818,E19
+final_centrada_GUO660_OD806UY_20261127-125925,10,final,centrada,1,GUO660,True,219,412,555,514,GUO660,GUO660,viejo,correcta,107.0,156.0,0.0,143.0,817,E19
+final_centrada_GUO660_OD806UY_20261127-125925,10,final,centrada,2,OD806UY,True,776,407,1110,503,OD806UY,OD806UY,mercosur,correcta,107.0,174.4,0.0,147.0,820,E19

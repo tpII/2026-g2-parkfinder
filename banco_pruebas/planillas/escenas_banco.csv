@@ -1,0 +1,28 @@
+id,grupo,fondo,posicion,p1,p2,n,nota
+E01,actuales,negro,centrada,BJ741CY,RE483UK,10,
+E02,actuales,negro,centrada,RE483UK,BJ741CY,10,
+E03,actuales,negro,centrada,MPT236,XSO059,10,
+E04,actuales,negro,centrada,XSO059,MPT236,10,
+E05,actuales,negro,izq_1cm,BJ741CY,RE483UK,10,cajas corridas 1 cm a la izquierda (vista desde la camara)
+E06,actuales,negro,der_1cm,BJ741CY,RE483UK,10,cajas corridas 1 cm a la derecha (vista desde la camara)
+E07,actuales,negro,izq_1cm,MPT236,XSO059,10,cajas corridas 1 cm a la izquierda (vista desde la camara)
+E08,actuales,negro,der_1cm,MPT236,XSO059,10,cajas corridas 1 cm a la derecha (vista desde la camara)
+E09,actuales,negro,centrada,VACIA,VACIA,10,sin autos: no debe encontrar patente
+E10,actuales,negro,centrada,BJ741CY,VACIA,10,
+E11,actuales,negro,centrada,VACIA,RE483UK,10,
+E12,nuevas,negro,centrada,AJ606JC,JUC606,10,
+E13,nuevas,negro,centrada,JUC606,AJ606JC,10,
+E14,nuevas,negro,centrada,JU160OC,OVY360,10,
+E15,nuevas,negro,centrada,OVY360,JU160OC,10,
+E16,nuevas,negro,centrada,CY696VJ,ICJ068,10,
+E17,nuevas,negro,centrada,ICJ068,CY696VJ,10,
+E18,nuevas,negro,centrada,OD806UY,GUO660,10,
+E19,nuevas,negro,centrada,GUO660,OD806UY,10,
+E20,nuevas,negro,izq_1cm,AJ606JC,JUC606,10,cajas corridas 1 cm a la izquierda (vista desde la camara)
+E21,nuevas,negro,der_1cm,AJ606JC,JUC606,10,cajas corridas 1 cm a la derecha (vista desde la camara)
+E22,nuevas,negro,izq_1cm,JU160OC,OVY360,10,cajas corridas 1 cm a la izquierda (vista desde la camara)
+E23,nuevas,negro,der_1cm,JU160OC,OVY360,10,cajas corridas 1 cm a la derecha (vista desde la camara)
+E24,nuevas,negro,izq_1cm,CY696VJ,ICJ068,10,cajas corridas 1 cm a la izquierda (vista desde la camara)
+E25,nuevas,negro,der_1cm,CY696VJ,ICJ068,10,cajas corridas 1 cm a la derecha (vista desde la camara)
+E26,nuevas,negro,izq_1cm,OD806UY,GUO660,10,cajas corridas 1 cm a la izquierda (vista desde la camara)
+E27,nuevas,negro,der_1cm,OD806UY,GUO660,10,cajas corridas 1 cm a la derecha (vista desde la camara)

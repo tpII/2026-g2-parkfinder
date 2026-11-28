@@ -25,6 +25,7 @@ RUTA_BASE = BASE_DIR / "simulacion.db"
 
 
 def main():
+    """Punto de entrada: lee las opciones de la línea de comandos y ejecuta el script."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--capturas", type=int, default=3)
     args = parser.parse_args()

@@ -24,6 +24,7 @@ DIR_DEBUG = BASE_DIR / "imagenes" / "debug_notebook"
 
 
 def main():
+    """Recorta cada plaza de las fotos de la webcam, la lee y guarda las imágenes de depuración."""
     with open(DIR_FOTOS / "plazas.json", encoding="utf-8") as f:
         config = json.load(f)
     DIR_DEBUG.mkdir(exist_ok=True)

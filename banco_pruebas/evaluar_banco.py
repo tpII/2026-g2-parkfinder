@@ -21,10 +21,12 @@ CSV_SALIDA = BASE_DIR / "resultados_ocr.csv"
 
 
 def leer_texto(imagen):
+    """Texto que lee Tesseract en la imagen, con la configuración del sistema."""
     return pytesseract.image_to_string(imagen, config=CONFIG).strip()
 
 
 def main():
+    """Mide el aporte de cada etapa (preprocesamiento, corrección y validación) sobre el banco."""
     archivos = listar_imagenes()
     if not archivos:
         print("No hay imágenes para evaluar (¿corriste recortar.py y degradar.py?)")

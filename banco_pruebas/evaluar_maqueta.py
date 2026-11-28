@@ -26,6 +26,7 @@ VACIA = "VACIA"
 
 
 def main():
+    """Recorta cada plaza de las fotos de la maqueta, la lee y guarda las imágenes de depuración."""
     resolucion, plazas = cargar_plazas(DIR_FOTOS / "plazas.json")
     DIR_DEBUG.mkdir(exist_ok=True)
     motor = MotorTesseract()

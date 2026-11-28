@@ -30,6 +30,7 @@ NIVELES = {
 
 
 def reducir_resolucion(imagen, escala):
+    """Achica la imagen por `escala` y la vuelve a agrandar: simula una patente lejana."""
     alto, ancho = imagen.shape[:2]
     chico = cv2.resize(imagen, (max(1, round(ancho * escala)), max(1, round(alto * escala))),
                         interpolation=cv2.INTER_AREA)
@@ -37,11 +38,13 @@ def reducir_resolucion(imagen, escala):
 
 
 def agregar_ruido_gaussiano(imagen, sigma):
+    """Suma ruido gaussiano de desvío `sigma`."""
     ruido = _rng.normal(0, sigma, imagen.shape)
     return np.clip(imagen.astype(np.float32) + ruido, 0, 255).astype(np.uint8)
 
 
 def degradar(imagen, parametros):
+    """Aplica reducción de resolución, desenfoque y ruido según `parametros`."""
     salida = reducir_resolucion(imagen, parametros["escala"])
     k = parametros["blur"]
     salida = cv2.GaussianBlur(salida, (k, k), 0)
@@ -50,6 +53,7 @@ def degradar(imagen, parametros):
 
 
 def main():
+    """Genera los tres niveles de degradación de cada recorte del banco."""
     DIR_DEGRADADAS.mkdir(parents=True, exist_ok=True)
     recortes = sorted(DIR_FUENTE.glob("*.jpg"))
     if not recortes:

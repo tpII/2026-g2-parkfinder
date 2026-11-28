@@ -23,6 +23,7 @@ def listar_imagenes():
 
 
 def buscar_archivo(nombre):
+    """Ruta de una imagen del banco, en la carpeta de recortes o en la de degradadas."""
     for carpeta in (DIR_FUENTE, DIR_DEGRADADAS):
         ruta = carpeta / nombre
         if ruta.exists():
@@ -31,16 +32,19 @@ def buscar_archivo(nombre):
 
 
 def patente_esperada(stem):
+    """Patente que contiene la imagen, tomada de su nombre de archivo."""
     return stem.split("_")[2]
 
 
 def nivel_de(stem):
+    """Nivel de degradación de la imagen (leve, medio, fuerte o sin_degradar)."""
     if "_deg_" in stem:
         return stem.split("_deg_")[1]
     return "sin_degradar"
 
 
 def tamano_de(stem):
+    """Tamaño de la patente en la foto original, tomado del nombre de archivo."""
     return stem.split("_")[0]
 
 

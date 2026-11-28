@@ -8,9 +8,11 @@ from motores.base import MotorOCR
 
 
 class MotorPaddle(MotorOCR):
+    """Motor PaddleOCR (descartado: no ejecuta en la Raspberry Pi 3)."""
     nombre = "paddleocr"
 
     def __init__(self):
+        """Crea el lector en inglés, sin los pasos de orientación de documento."""
         self._ocr = PaddleOCR(
             lang="en",
             use_doc_orientation_classify=False,
@@ -21,6 +23,7 @@ class MotorPaddle(MotorOCR):
         )
 
     def leer(self, imagen_bgr):
+        """Devuelve (texto, confianza) del primer resultado del reconocimiento."""
         resultado = self._ocr.predict(imagen_bgr)
         if not resultado:
             return "", 0.0
