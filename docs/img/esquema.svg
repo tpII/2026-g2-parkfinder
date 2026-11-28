@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 710" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#12233F"/>
+    </marker>
+  </defs>
+  <style>
+    .caja { fill: #E9EEF6; stroke: #8393A8; stroke-width: 1.5; }
+    .titulo { font-size: 19px; font-weight: bold; fill: #12233F; text-anchor: middle; }
+    .sub { font-size: 14.5px; fill: #3B4A60; text-anchor: middle; }
+    .rotulo { font-size: 14.5px; fill: #12233F; }
+    .linea { stroke: #12233F; stroke-width: 2.4; fill: none; marker-end: url(#flecha); }
+    .doble { stroke: #12233F; stroke-width: 2.4; fill: none; marker-end: url(#flecha); marker-start: url(#flecha); }
+    .mono { font-family: "Courier New", monospace; font-size: 13px; fill: #12233F; }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="710" fill="#FFFFFF"/>
+
+  <!-- ================= Plaza: sensor, ESP32 y LED ================= -->
+  <text x="115" y="80" class="titulo" fill="#55667E" style="fill:#55667E">Cada plaza (× 2)</text>
+
+  <rect x="15" y="95" width="200" height="100" rx="12" class="caja"/>
+  <rect x="55" y="110" width="120" height="42" rx="6" fill="#1F4E9C"/>
+  <circle cx="86" cy="131" r="15" fill="#D5DDEA" stroke="#9AA9BC" stroke-width="2"/>
+  <circle cx="144" cy="131" r="15" fill="#D5DDEA" stroke="#9AA9BC" stroke-width="2"/>
+  <text x="115" y="182" class="titulo">Sensor HC-SR04</text>
+
+  <path d="M115,195 V258" class="linea"/>
+  <text x="125" y="232" class="rotulo">distancia</text>
+
+  <rect x="15" y="262" width="200" height="110" rx="12" fill="#263238"/>
+  <text x="115" y="302" class="titulo" style="fill:#FFFFFF;font-size:24px">ESP32</text>
+  <text x="115" y="328" class="sub" style="fill:#D5DDEA">filtra el ruido y</text>
+  <text x="115" y="348" class="sub" style="fill:#D5DDEA">maneja el LED</text>
+
+  <path d="M115,372 V430" class="linea"/>
+  <text x="125" y="406" class="rotulo">señal</text>
+
+  <rect x="15" y="434" width="200" height="100" rx="12" class="caja"/>
+  <circle cx="92" cy="468" r="15" fill="#D9384A"/>
+  <circle cx="138" cy="468" r="15" fill="#0B8A5F"/>
+  <text x="115" y="514" class="titulo">LED bicolor</text>
+  <text x="115" y="556" class="sub">rojo: ocupada · verde: libre</text>
+
+
+  <!-- Tópicos -->
+  <rect x="15" y="585" width="262" height="110" rx="10" fill="#FFFFFF" stroke="#8393A8" stroke-dasharray="5 4"/>
+  <text x="27" y="608" class="rotulo" style="font-weight:bold">Tópicos MQTT (QoS 1, retenidos)</text>
+  <text x="27" y="632" class="mono">parkfinder/plaza/N</text>
+  <text x="37" y="650" class="mono">ocupada | libre</text>
+  <text x="27" y="672" class="mono">parkfinder/esp32/estado</text>
+  <text x="37" y="690" class="mono">conectado | desconectado</text>
+
+  <!-- ================= Raspberry Pi ================= -->
+  <rect x="290" y="25" width="450" height="675" rx="16" fill="#F5F8FC" stroke="#1B57E0" stroke-width="2.5" stroke-dasharray="9 6"/>
+  <text x="515" y="58" class="titulo" style="fill:#1B57E0;font-size:23px">Raspberry Pi 3 B+</text>
+
+  <!-- Columna izquierda -->
+  <rect x="305" y="85" width="200" height="75" rx="12" class="caja"/>
+  <text x="405" y="117" class="titulo">Broker MQTT</text>
+  <text x="405" y="141" class="sub">Mosquitto</text>
+
+  <path d="M405,160 V211" class="linea"/>
+  <text x="415" y="191" class="rotulo">aviso</text>
+
+  <rect x="305" y="215" width="200" height="110" rx="12" class="caja"/>
+  <text x="405" y="244" class="titulo">Suscriptor</text>
+  <text x="405" y="268" class="sub">cola de eventos</text>
+  <text x="405" y="289" class="sub">2 lecturas iguales</text>
+  <text x="405" y="310" class="sub">relectura cada 10 s</text>
+
+  <path d="M405,325 V376" class="linea"/>
+  <text x="415" y="356" class="rotulo">registra</text>
+
+  <rect x="305" y="380" width="200" height="95" rx="12" class="caja"/>
+  <text x="405" y="410" class="titulo">Base SQLite</text>
+  <text x="405" y="434" class="sub">estadías · lecturas</text>
+  <text x="405" y="455" class="sub">conexión del ESP32</text>
+
+  <path d="M405,598 V479" class="linea"/>
+  <text x="415" y="530" class="rotulo">consulta</text>
+  <text x="415" y="548" class="rotulo">(solo lectura)</text>
+
+  <rect x="305" y="600" width="200" height="80" rx="12" class="caja"/>
+  <text x="405" y="633" class="titulo">Servicio web</text>
+  <text x="405" y="657" class="sub">Flask + waitress</text>
+
+  <!-- Columna derecha -->
+  <rect x="555" y="215" width="165" height="110" rx="12" class="caja"/>
+  <text x="637" y="250" class="titulo">OCR</text>
+  <text x="637" y="276" class="sub">OpenCV +</text>
+  <text x="637" y="297" class="sub">Tesseract</text>
+
+  <path d="M507,250 H551" class="linea"/>
+  <path d="M553,292 H509" class="linea"/>
+  <text x="530" y="242" class="rotulo" text-anchor="middle" style="font-size:12.5px">recorte</text>
+  <text x="530" y="310" class="rotulo" text-anchor="middle" style="font-size:12.5px">patente</text>
+
+  <rect x="555" y="380" width="165" height="80" rx="12" class="caja"/>
+  <text x="637" y="410" class="titulo">RTC DS3231</text>
+  <text x="637" y="433" class="sub">hora sin internet</text>
+  <text x="637" y="451" class="sub">(I2C)</text>
+
+  <rect x="555" y="480" width="165" height="105" rx="12" class="caja"/>
+  <text x="637" y="508" class="titulo" style="font-size:17px">Almacenamiento</text>
+  <text x="637" y="532" class="sub">microSD: arranque</text>
+  <text x="637" y="553" class="sub">pendrive: sistema,</text>
+  <text x="637" y="572" class="sub">código y datos</text>
+
+  <!-- ================= Cámara ================= -->
+  <rect x="790" y="190" width="195" height="175" rx="12" class="caja"/>
+  <rect x="852" y="205" width="70" height="46" rx="10" fill="#333B45"/>
+  <circle cx="887" cy="228" r="15" fill="#8FA9D6" stroke="#D5DDEA" stroke-width="3"/>
+  <rect x="877" y="251" width="20" height="10" fill="#333B45"/>
+  <text x="887" y="290" class="titulo">Cámara C270</text>
+  <text x="887" y="313" class="sub">USB · 1280 × 960</text>
+  <text x="887" y="336" class="sub">frente a las patentes</text>
+  <text x="887" y="354" class="sub">a 30 cm</text>
+
+  <path d="M788,245 H724" class="linea"/>
+  <text x="755" y="237" class="rotulo" text-anchor="middle" style="font-size:13px">imagen</text>
+  <path d="M722,300 H786" class="linea"/>
+  <text x="755" y="318" class="rotulo" text-anchor="middle" style="font-size:13px">captura</text>
+
+  <!-- ================= Tótem ================= -->
+  <text x="890" y="430" class="titulo">Tótem</text>
+  <text x="890" y="450" class="sub">(celular o tablet)</text>
+  <rect x="820" y="462" width="140" height="232" rx="18" fill="#FFFFFF" stroke="#12233F" stroke-width="3"/>
+  <circle cx="842" cy="488" r="7" fill="#1B57E0"/>
+  <text x="854" y="493" style="font-size:14px;font-weight:bold;fill:#12233F">ParkFinder</text>
+  <rect x="836" y="505" width="108" height="34" rx="6" fill="#FFFFFF" stroke="#12233F" stroke-width="1.5"/>
+  <rect x="836" y="505" width="108" height="9" rx="3" fill="#123A9C"/>
+  <text x="890" y="533" class="mono" text-anchor="middle" style="fill:#9AA9BC">AB 123 CD</text>
+  <rect x="836" y="547" width="108" height="24" rx="6" fill="#1B57E0"/>
+  <text x="890" y="564" style="font-size:12.5px;font-weight:bold;fill:#FFFFFF" text-anchor="middle">Buscar mi auto</text>
+  <rect x="836" y="581" width="108" height="98" rx="6" fill="#E3EAF3"/>
+  <rect x="842" y="587" width="46" height="62" rx="4" fill="#FFFFFF" stroke="#D9384A" stroke-width="2"/>
+  <text x="865" y="623" style="font-size:15px;font-weight:bold;fill:#D9384A" text-anchor="middle">1</text>
+  <rect x="892" y="587" width="46" height="62" rx="4" fill="#FFFFFF" stroke="#0B8A5F" stroke-width="2"/>
+  <text x="915" y="623" style="font-size:15px;font-weight:bold;fill:#0B8A5F" text-anchor="middle">2</text>
+  <text x="890" y="670" style="font-size:11px;fill:#55667E" text-anchor="middle">Entrada</text>
+
+  <!-- ESP32 -> broker (después del recuadro de la Pi, para que no lo tape) -->
+  <path d="M215,300 L302,130" class="linea"/>
+  <text x="268" y="262" class="rotulo" style="font-weight:bold" text-anchor="middle">MQTT</text>
+  <text x="268" y="280" class="rotulo" text-anchor="middle">WiFi</text>
+
+  <path d="M509,640 H816" class="doble"/>
+  <text x="662" y="630" class="rotulo" text-anchor="middle" style="font-weight:bold">HTTP</text>
+  <text x="662" y="662" class="rotulo" text-anchor="middle">red WiFi propia</text>
+</svg>

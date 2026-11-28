@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 820" font-family="Arial, Helvetica, sans-serif">
+<rect width="1520" height="820" fill="#fff"/>
+<path d="M15 680 L1205 680" fill="none" stroke="#c62828" stroke-width="2.2"/>
+<path d="M30 720 L1190 720" fill="none" stroke="#222" stroke-width="2.2"/>
+<text x="45" y="672" text-anchor="start" font-size="12" fill="#c62828">5 V (pin VIN del ESP32)</text>
+<text x="45" y="712" text-anchor="start" font-size="12" fill="#222">GND</text>
+<rect x="520" y="170" width="200" height="420" rx="5" fill="#eef3fb" stroke="#2b5797" stroke-width="1.4"/>
+<text x="620" y="330" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">ESP32</text>
+<text x="620" y="350" text-anchor="middle" font-size="12" fill="#222">placa de desarrollo</text>
+<text x="530" y="234" text-anchor="start" font-size="12" fill="#222">GPIO 13</text>
+<text x="710" y="234" text-anchor="end" font-size="12" fill="#222">GPIO 27</text>
+<circle cx="520" cy="230" r="3.5" fill="#222"/>
+<circle cx="720" cy="230" r="3.5" fill="#222"/>
+<text x="530" y="304" text-anchor="start" font-size="12" fill="#222">GPIO 35</text>
+<text x="710" y="304" text-anchor="end" font-size="12" fill="#222">GPIO 34</text>
+<circle cx="520" cy="300" r="3.5" fill="#222"/>
+<circle cx="720" cy="300" r="3.5" fill="#222"/>
+<text x="530" y="414" text-anchor="start" font-size="12" fill="#222">GPIO 25</text>
+<text x="710" y="414" text-anchor="end" font-size="12" fill="#222">GPIO 32</text>
+<circle cx="520" cy="410" r="3.5" fill="#222"/>
+<circle cx="720" cy="410" r="3.5" fill="#222"/>
+<text x="530" y="474" text-anchor="start" font-size="12" fill="#222">GPIO 26</text>
+<text x="710" y="474" text-anchor="end" font-size="12" fill="#222">GPIO 33</text>
+<circle cx="520" cy="470" r="3.5" fill="#222"/>
+<circle cx="720" cy="470" r="3.5" fill="#222"/>
+<text x="580" y="580" text-anchor="middle" font-size="12" fill="#222">VIN</text>
+<text x="660" y="580" text-anchor="middle" font-size="12" fill="#222">GND</text>
+<text x="620" y="188" text-anchor="middle" font-size="11" fill="#222">micro-USB</text>
+<path d="M580 590 L580 680" fill="none" stroke="#c62828" stroke-width="1.6"/>
+<path d="M660 590 L660 720" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="580" cy="680" r="3.5" fill="#c62828"/>
+<circle cx="660" cy="720" r="3.5" fill="#222"/>
+<rect x="545" y="60" width="150" height="50" rx="5" fill="#f5f5f5" stroke="#666" stroke-width="1.4"/>
+<text x="620" y="82" text-anchor="middle" font-size="12" fill="#222">Cargador 5 V</text>
+<text x="620" y="99" text-anchor="middle" font-size="11" fill="#222">(ESP32)</text>
+<path d="M620 110 L620 170" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="40" y="185" width="150" height="160" rx="5" fill="#eef3fb" stroke="#2b5797" stroke-width="1.4"/>
+<text x="115" y="262" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">HC-SR04</text>
+<text x="115" y="280" text-anchor="middle" font-size="12" fill="#222">plaza 1</text>
+<text x="50" y="209" text-anchor="start" font-size="11" fill="#222">VCC</text>
+<text x="50" y="329" text-anchor="start" font-size="11" fill="#222">GND</text>
+<text x="180" y="234" text-anchor="end" font-size="11" fill="#222">TRIG</text>
+<text x="180" y="304" text-anchor="end" font-size="11" fill="#222">ECHO</text>
+<path d="M40 205 L15 205 L15 680" fill="none" stroke="#c62828" stroke-width="1.6"/>
+<circle cx="15" cy="680" r="3.5" fill="#c62828"/>
+<path d="M40 325 L30 325 L30 720" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="30" cy="720" r="3.5" fill="#222"/>
+<path d="M190 230 L520 230" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M190 300 L230 300" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M230 300 l5 -8 l10 16 l10 -16 l10 16 l10 -16 l10 16 l5 -8" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M290 300 L520 300" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="320" cy="300" r="3.5" fill="#222"/>
+<text x="260" y="286" text-anchor="middle" font-size="12" fill="#222">1 kΩ</text>
+<path d="M320 300 L320 330" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M320 330 l-8 5 l16 10 l-16 10 l16 10 l-16 10 l16 10 l-8 5" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M320 390 L320 720" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="320" cy="720" r="3.5" fill="#222"/>
+<text x="334" y="365" text-anchor="start" font-size="12" fill="#222">2 kΩ</text>
+<path d="M520 410 L470 410" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M410 410 l5 -8 l10 16 l10 -16 l10 16 l10 -16 l10 16 l5 -8" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M410 410 L380 410 L380 425" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="440" y="396" text-anchor="middle" font-size="12" fill="#222">220 Ω</text>
+<circle cx="380" cy="440" r="15" fill="#fff" stroke="#222" stroke-width="1.6"/><text x="374" y="444" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">R</text><text x="386" y="444" font-size="11" text-anchor="middle" fill="#2e7d32" font-weight="bold">V</text>
+<path d="M380 455 L380 470 L520 470" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="410" y="500" text-anchor="middle" font-size="12" fill="#222">LED bicolor</text>
+<text x="410" y="516" text-anchor="middle" font-size="12" fill="#222">plaza 1</text>
+<rect x="1030" y="185" width="150" height="160" rx="5" fill="#eef3fb" stroke="#2b5797" stroke-width="1.4"/>
+<text x="1105" y="262" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">HC-SR04</text>
+<text x="1105" y="280" text-anchor="middle" font-size="12" fill="#222">plaza 2</text>
+<text x="1170" y="209" text-anchor="end" font-size="11" fill="#222">VCC</text>
+<text x="1170" y="329" text-anchor="end" font-size="11" fill="#222">GND</text>
+<text x="1040" y="234" text-anchor="start" font-size="11" fill="#222">TRIG</text>
+<text x="1040" y="304" text-anchor="start" font-size="11" fill="#222">ECHO</text>
+<path d="M1180 205 L1205 205 L1205 680" fill="none" stroke="#c62828" stroke-width="1.6"/>
+<circle cx="1205" cy="680" r="3.5" fill="#c62828"/>
+<path d="M1180 325 L1190 325 L1190 720" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="1190" cy="720" r="3.5" fill="#222"/>
+<path d="M720 230 L1030 230" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1030 300 L990 300" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M930 300 l5 -8 l10 16 l10 -16 l10 16 l10 -16 l10 16 l5 -8" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M930 300 L720 300" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="900" cy="300" r="3.5" fill="#222"/>
+<text x="960" y="286" text-anchor="middle" font-size="12" fill="#222">1 kΩ</text>
+<path d="M900 300 L900 330" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M900 330 l-8 5 l16 10 l-16 10 l16 10 l-16 10 l16 10 l-8 5" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M900 390 L900 720" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="900" cy="720" r="3.5" fill="#222"/>
+<text x="886" y="365" text-anchor="end" font-size="12" fill="#222">2 kΩ</text>
+<path d="M720 410 L750 410" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M750 410 l5 -8 l10 16 l10 -16 l10 16 l10 -16 l10 16 l5 -8" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M810 410 L840 410 L840 425" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="780" y="396" text-anchor="middle" font-size="12" fill="#222">220 Ω</text>
+<circle cx="840" cy="440" r="15" fill="#fff" stroke="#222" stroke-width="1.6"/><text x="834" y="444" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">R</text><text x="846" y="444" font-size="11" text-anchor="middle" fill="#2e7d32" font-weight="bold">V</text>
+<path d="M840 455 L840 470 L720 470" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="810" y="500" text-anchor="middle" font-size="12" fill="#222">LED bicolor</text>
+<text x="810" y="516" text-anchor="middle" font-size="12" fill="#222">plaza 2</text>
+<rect x="1270" y="170" width="200" height="60" rx="5" fill="#fff8e1" stroke="#b36b00" stroke-width="1.4"/>
+<text x="1370" y="188" text-anchor="middle" font-size="11" font-weight="bold" fill="#222">RTC DS3231 (pila CR2032)</text>
+<text x="1290" y="224" text-anchor="middle" font-size="10" fill="#222">VCC</text>
+<path d="M1290 230 L1290 300" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1330" y="224" text-anchor="middle" font-size="10" fill="#222">SDA</text>
+<path d="M1330 230 L1330 300" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1370" y="224" text-anchor="middle" font-size="10" fill="#222">SCL</text>
+<path d="M1370 230 L1370 300" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1410" y="224" text-anchor="middle" font-size="10" fill="#222">GND</text>
+<path d="M1410 230 L1410 300" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="1260" y="300" width="220" height="200" rx="5" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1370" y="380" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Raspberry Pi 3 B+</text>
+<text x="1290" y="316" text-anchor="middle" font-size="9" fill="#222">1: 3,3 V</text>
+<circle cx="1290" cy="300" r="3.5" fill="#222"/>
+<text x="1330" y="316" text-anchor="middle" font-size="9" fill="#222">3: SDA</text>
+<circle cx="1330" cy="300" r="3.5" fill="#222"/>
+<text x="1370" y="316" text-anchor="middle" font-size="9" fill="#222">5: SCL</text>
+<circle cx="1370" cy="300" r="3.5" fill="#222"/>
+<text x="1410" y="316" text-anchor="middle" font-size="9" fill="#222">6: GND</text>
+<circle cx="1410" cy="300" r="3.5" fill="#222"/>
+<text x="1370" y="405" text-anchor="middle" font-size="11" fill="#222">microSD: solo bootcode.bin</text>
+<text x="1370" y="422" text-anchor="middle" font-size="11" fill="#222">y timeout (arranque)</text>
+<text x="1370" y="450" text-anchor="middle" font-size="11" fill="#222">Mosquitto, OCR, SQLite,</text>
+<text x="1370" y="466" text-anchor="middle" font-size="11" fill="#222">tótem y punto de acceso</text>
+<rect x="1260" y="560" width="110" height="60" rx="5" fill="#f5f5f5" stroke="#666" stroke-width="1.4"/>
+<text x="1315" y="585" text-anchor="middle" font-size="12" fill="#222">Cámara</text>
+<text x="1315" y="602" text-anchor="middle" font-size="11" fill="#222">Logitech C270</text>
+<rect x="1390" y="560" width="110" height="60" rx="5" fill="#f5f5f5" stroke="#666" stroke-width="1.4"/>
+<text x="1445" y="585" text-anchor="middle" font-size="12" fill="#222">Pendrive</text>
+<text x="1445" y="602" text-anchor="middle" font-size="11" fill="#222">(sistema y datos)</text>
+<path d="M1315 500 L1315 560" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1308" y="535" text-anchor="end" font-size="10" fill="#222">USB</text>
+<path d="M1445 500 L1445 560" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1452" y="535" text-anchor="start" font-size="10" fill="#222">USB</text>
+<rect x="1300" y="690" width="160" height="50" rx="5" fill="#f5f5f5" stroke="#666" stroke-width="1.4"/>
+<text x="1380" y="712" text-anchor="middle" font-size="12" fill="#222">Cargador 5 V / 3 A</text>
+<text x="1380" y="729" text-anchor="middle" font-size="11" fill="#222">(Raspberry Pi)</text>
+<path d="M1380 500 L1380 690" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1386" y="660" text-anchor="start" font-size="10" fill="#222">micro-USB</text>
+<path d="M700 170 L700 125 L1240 125 L1240 400 L1260 400" fill="none" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="7,5"/>
+<text x="970" y="115" text-anchor="middle" font-size="12" fill="#1565c0">WiFi: MQTT por la red propia de la Raspberry Pi (sin cable entre las placas)</text>
+<text x="20" y="800" text-anchor="start" font-size="12" fill="#555">Pines del ESP32 en disposición lógica, agrupados por plaza (no en su posición física en la placa). Divisor 1 kΩ / 2 kΩ: el ECHO de 5 V llega al GPIO a 3,3 V.</text>
+</svg>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" font-family="Arial, Helvetica, sans-serif" font-size="12">
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="760" fill="#fff"/>
+
+  <!-- Participantes -->
+  <g text-anchor="middle">
+    <g fill="#e8f0fb" stroke="#2b5797" stroke-width="1.2">
+      <rect x="8" y="10" width="124" height="46" rx="4"/>
+      <rect x="148" y="10" width="124" height="46" rx="4"/>
+      <rect x="288" y="10" width="124" height="46" rx="4"/>
+      <rect x="428" y="10" width="124" height="46" rx="4"/>
+      <rect x="568" y="10" width="124" height="46" rx="4"/>
+      <rect x="708" y="10" width="124" height="46" rx="4"/>
+      <rect x="848" y="10" width="124" height="46" rx="4"/>
+    </g>
+    <g font-weight="bold">
+      <text x="70" y="30">ESP32</text>
+      <text x="210" y="30">Mosquitto</text>
+      <text x="350" y="30">Suscriptor</text>
+      <text x="490" y="30">Pipeline</text>
+      <text x="630" y="30">SQLite</text>
+      <text x="770" y="30">Servicio web</text>
+      <text x="910" y="30">Tótem</text>
+    </g>
+    <g font-size="10" fill="#444">
+      <text x="70" y="46">HC-SR04 y LED</text>
+      <text x="210" y="46">broker MQTT</text>
+      <text x="350" y="46">suscriptor.py</text>
+      <text x="490" y="46">cámara, recorte, OCR</text>
+      <text x="630" y="46">base_datos.py</text>
+      <text x="770" y="46">web/app.py</text>
+      <text x="910" y="46">navegador</text>
+    </g>
+  </g>
+
+  <!-- Líneas de vida -->
+  <g stroke="#999" stroke-dasharray="5,4">
+    <line x1="70" y1="56" x2="70" y2="750"/>
+    <line x1="210" y1="56" x2="210" y2="750"/>
+    <line x1="350" y1="56" x2="350" y2="750"/>
+    <line x1="490" y1="56" x2="490" y2="750"/>
+    <line x1="630" y1="56" x2="630" y2="750"/>
+    <line x1="770" y1="56" x2="770" y2="750"/>
+    <line x1="910" y1="56" x2="910" y2="750"/>
+  </g>
+
+  <g stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#f)">
+    <!-- 1 autollamada ESP32 -->
+    <path d="M70,85 h40 v26 h-38"/>
+    <!-- 2 ESP32 -> Mosquitto -->
+    <line x1="70" y1="150" x2="208" y2="150"/>
+    <!-- 3 Mosquitto -> Suscriptor -->
+    <line x1="210" y1="190" x2="348" y2="190"/>
+    <!-- 4 Suscriptor -> Pipeline -->
+    <line x1="350" y1="235" x2="488" y2="235"/>
+    <!-- 5 autollamada Pipeline -->
+    <path d="M490,262 h40 v44 h-38"/>
+    <!-- 6 Pipeline -> SQLite -->
+    <line x1="490" y1="352" x2="628" y2="352"/>
+    <line x1="490" y1="408" x2="628" y2="408"/>
+    <!-- 8 Tótem -> Web -->
+    <line x1="910" y1="500" x2="772" y2="500"/>
+    <!-- 9 Web -> SQLite -->
+    <line x1="770" y1="540" x2="632" y2="540"/>
+    <!-- 11 ESP32 -> Mosquitto (libre) -->
+    <line x1="70" y1="640" x2="208" y2="640"/>
+    <line x1="210" y1="665" x2="348" y2="665"/>
+    <!-- 12 Suscriptor -> SQLite -->
+    <line x1="350" y1="700" x2="628" y2="700"/>
+  </g>
+  <g stroke="#222" stroke-width="1.2" fill="none" stroke-dasharray="6,3" marker-end="url(#f)">
+    <line x1="630" y1="565" x2="768" y2="565"/>
+    <line x1="770" y1="590" x2="908" y2="590"/>
+  </g>
+
+  <!-- Etiquetas -->
+  <g font-size="11">
+    <text x="78" y="78">1. ocupada ≥ 1,5 s: LED rojo</text>
+    <text x="76" y="142">2. publica plaza/1 «ocupada 1608»</text>
+    <text x="76" y="166" font-size="10" fill="#555">QoS 1, retenido</text>
+    <text x="216" y="182">3. entrega el aviso</text>
+    <text x="356" y="227">4. procesar_ocupada(1)</text>
+    <text x="356" y="252" font-size="10" fill="#555">tras 1 s de espera</text>
+    <text x="536" y="276">5. 2 o 3 capturas: recorte, Tesseract,</text>
+    <text x="536" y="291">corregir, verificar_forma, validar;</text>
+    <text x="536" y="306">registra con 2 lecturas iguales</text>
+    <text x="496" y="345">6. registrar_ingreso(plaza, patente, hora)</text>
+  </g>
+
+  <!-- Fragmento alternativo: una de las dos ramas -->
+  <rect x="300" y="314" width="460" height="142" fill="none" stroke="#b36b00" stroke-width="1"/>
+  <path d="M300,314 h40 v14 l-7,7 h-33 z" fill="#fff3e0" stroke="#b36b00" stroke-width="1"/>
+  <text x="306" y="328" font-size="11" font-weight="bold" fill="#b36b00">alt</text>
+  <line x1="300" y1="372" x2="760" y2="372" stroke="#b36b00" stroke-width="1" stroke-dasharray="6,4"/>
+  <g font-size="11">
+    <text x="350" y="329" fill="#b36b00">[dos lecturas iguales]</text>
+    <text x="306" y="388" fill="#b36b00">[sin dos lecturas iguales]</text>
+    <text x="496" y="401">7. registrar_ingreso(plaza, sin patente, hora)</text>
+    <text x="310" y="430">el suscriptor vuelve a leer la plaza cada 10 s, hasta 6 veces,</text>
+    <text x="310" y="446">y completa la patente con la hora de ingreso original</text>
+  </g>
+
+  <g font-size="11">
+    <text x="780" y="478">8. el conductor ingresa</text>
+    <text x="780" y="492">GET /api/patente/…</text>
+    <text x="640" y="532">9. estadía abierta</text>
+    <text x="640" y="557" font-size="10" fill="#555">(solo lectura)</text>
+    <text x="680" y="582" text-anchor="middle"></text>
+    <text x="776" y="583">10. plaza, ubicación, hora</text>
+    <text x="76" y="632">11. publica «libre»: LED verde</text>
+    <text x="216" y="658">entrega el aviso</text>
+    <text x="356" y="692">12. registrar_egreso(plaza, hora)</text>
+  </g>
+</svg>
