@@ -1,0 +1,120 @@
+2026-11-27T13:31:38-0300 parkfinder systemd[1]: Starting parkfinder.service - ParkFinder: lectura de patentes por evento de plaza...
+2026-11-27T13:31:39-0300 parkfinder sh[3869]: hora_rtc: RTC actualizado desde NTP (Fri 27 Nov 13:31:39 -03 2026)
+2026-11-27T13:31:39-0300 parkfinder systemd[1]: Started parkfinder.service - ParkFinder: lectura de patentes por evento de plaza.
+2026-11-27T13:31:41-0300 parkfinder python[3874]: 2026-11-27 13:31:41,429 INFO preprocesamiento: base
+2026-11-27T13:31:42-0300 parkfinder python[3874]: 2026-11-27 13:31:42,461 INFO lectura de práctica del motor OCR: 0.91 s
+2026-11-27T13:31:42-0300 parkfinder python[3874]: 2026-11-27 13:31:42,462 INFO verificación por forma: sí; recortes en: /home/g2/parkfinder/datos/recortes
+2026-11-27T13:31:42-0300 parkfinder python[3874]: 2026-11-27 13:31:42,463 INFO plazas 1, 2, estado inicial {'1': 'libre', '2': 'libre'}
+2026-11-27T13:31:42-0300 parkfinder python[3874]: 2026-11-27 13:31:42,475 INFO conectado al broker, suscripto a parkfinder/plaza/+ y parkfinder/esp32/estado
+2026-11-27T13:31:42-0300 parkfinder python[3874]: 2026-11-27 13:31:42,520 INFO plaza 1 ya estaba libre: aviso repetido, ignorado
+2026-11-27T13:31:42-0300 parkfinder python[3874]: 2026-11-27 13:31:42,521 INFO plaza 2 ya estaba libre: aviso repetido, ignorado
+2026-11-27T13:32:14-0300 parkfinder python[3874]: 2026-11-27 13:32:14,374 INFO plaza 1 ocupada: patente sin leer (0/2 votos, lecturas ['SOG59', 'SOG59'], OCR 1571 ms) detección 1.62 s + 2.96 s desde el aviso
+2026-11-27T13:32:26-0300 parkfinder python[3874]: 2026-11-27 13:32:26,359 INFO plaza 1 relectura 1/6: sin leer (lecturas ['SOG59', 'SOG59'])
+2026-11-27T13:32:38-0300 parkfinder python[3874]: 2026-11-27 13:32:38,293 INFO plaza 1 relectura 2/6: sin leer (lecturas ['SOG59', 'SOG59'])
+2026-11-27T13:32:50-0300 parkfinder python[3874]: 2026-11-27 13:32:50,357 INFO plaza 1 relectura 3/6: XSO059 (2/2 votos, lecturas ['XSO059', 'XSO059'])
+2026-11-27T13:33:12-0300 parkfinder python[3874]: 2026-11-27 13:33:12,164 INFO plaza 2 ocupada: OD806UY (2/2 votos, lecturas ['OD806UY', 'OD806UY'], OCR 1694 ms) detección 1.60 s + 3.11 s desde el aviso
+2026-11-27T13:33:27-0300 parkfinder python[3874]: 2026-11-27 13:33:27,807 INFO plaza 1 libre
+2026-11-27T13:33:36-0300 parkfinder python[3874]: 2026-11-27 13:33:36,087 INFO plaza 1 ocupada: ICJ068 (2/2 votos, lecturas ['ICJ068', 'ICJ068'], OCR crudo ['1CJ668', '1CJ668'], OCR 1671 ms) detección 1.60 s + 3.06 s desde el aviso
+2026-11-27T13:33:49-0300 parkfinder python[3874]: 2026-11-27 13:33:49,921 INFO plaza 2 libre
+2026-11-27T13:34:00-0300 parkfinder python[3874]: 2026-11-27 13:34:00,476 INFO plaza 2 ocupada: RE483UK (2/2 votos, lecturas ['RE483UK', 'RE483UK'], OCR 1663 ms) detección 1.60 s + 3.08 s desde el aviso
+2026-11-27T13:34:13-0300 parkfinder python[3874]: 2026-11-27 13:34:13,475 INFO plaza 1 libre
+2026-11-27T13:34:45-0300 parkfinder python[3874]: 2026-11-27 13:34:45,750 INFO plaza 2 libre
+2026-11-27T13:34:49-0300 parkfinder python[3874]: 2026-11-27 13:34:49,390 INFO plaza 1 ocupada: OVY360 (2/2 votos, lecturas ['OVY360', 'OVY360'], OCR crudo ['OVY366', 'OVY366'], OCR 1623 ms) detección 1.52 s + 3.03 s desde el aviso
+2026-11-27T13:35:31-0300 parkfinder python[3874]: 2026-11-27 13:35:31,974 INFO plaza 2 ocupada: BJ741CY (2/2 votos, lecturas ['BJ741CY', 'BJ741CY'], OCR 1745 ms) detección 1.60 s + 3.14 s desde el aviso
+2026-11-27T13:35:50-0300 parkfinder python[3874]: 2026-11-27 13:35:50,232 INFO plaza 1 libre
+2026-11-27T13:35:57-0300 parkfinder python[3874]: 2026-11-27 13:35:57,493 INFO plaza 1 ocupada: CY696VJ (2/2 votos, lecturas ['CY696VJ', 'CY696VJ'], OCR crudo ['CY696VI', 'CY696VI'], OCR 1705 ms) detección 1.60 s + 3.06 s desde el aviso
+2026-11-27T13:36:16-0300 parkfinder python[3874]: 2026-11-27 13:36:16,863 INFO plaza 1 libre
+2026-11-27T13:36:18-0300 parkfinder python[3874]: 2026-11-27 13:36:18,717 INFO plaza 2 libre
+2026-11-27T13:36:24-0300 parkfinder python[3874]: 2026-11-27 13:36:24,905 INFO plaza 2 ocupada: AJ606JC (2/2 votos, lecturas ['AJ606JC', 'AJ606JC'], OCR crudo ['AJ606JC', 'AI606JC'], OCR 1737 ms) detección 1.62 s + 3.13 s desde el aviso
+2026-11-27T13:37:02-0300 parkfinder python[3874]: 2026-11-27 13:37:02,109 INFO plaza 2 libre
+2026-11-27T13:37:05-0300 parkfinder python[3874]: 2026-11-27 13:37:05,924 INFO plaza 1 ocupada: JUC606 (2/2 votos, lecturas ['JUC606', 'JUC606'], OCR 1609 ms) detección 1.51 s + 3.01 s desde el aviso
+2026-11-27T13:37:47-0300 parkfinder python[3874]: 2026-11-27 13:37:47,386 INFO plaza 1 libre
+2026-11-27T13:37:52-0300 parkfinder python[3874]: 2026-11-27 13:37:52,289 INFO plaza 2 ocupada: OVY360 (2/2 votos, lecturas ['OVY360', 'OVY360'], OCR 1671 ms) detección 1.62 s + 3.09 s desde el aviso
+2026-11-27T13:38:49-0300 parkfinder python[3874]: 2026-11-27 13:38:49,172 INFO plaza 1 ocupada: JU160OC (2/2 votos, lecturas ['JU160OC', 'JU160OC'], OCR crudo ['JU166OC', 'JU166OC'], OCR 1723 ms) detección 1.60 s + 3.12 s desde el aviso
+2026-11-27T13:38:49-0300 parkfinder python[3874]: 2026-11-27 13:38:49,180 WARNING ESP32 desconectado: el estado de las plazas puede no estar al día
+2026-11-27T13:38:49-0300 parkfinder python[3874]: 2026-11-27 13:38:49,184 INFO ESP32 conectado
+2026-11-27T13:38:49-0300 parkfinder python[3874]: 2026-11-27 13:38:49,185 INFO plaza 1 ya estaba ocupada: aviso repetido, ignorado
+2026-11-27T13:39:33-0300 parkfinder python[3874]: 2026-11-27 13:39:33,581 INFO plaza 2 libre
+2026-11-27T13:39:41-0300 parkfinder python[3874]: 2026-11-27 13:39:41,685 INFO plaza 2 ocupada: GUO660 (2/2 votos, lecturas ['GUO660', 'GUO660'], OCR 1670 ms) detección 1.60 s + 3.09 s desde el aviso
+2026-11-27T13:39:51-0300 parkfinder python[3874]: 2026-11-27 13:39:51,305 INFO plaza 1 libre
+2026-11-27T13:39:57-0300 parkfinder python[3874]: 2026-11-27 13:39:57,737 INFO plaza 1 ocupada: MPT236 (2/2 votos, lecturas ['MPT236', 'MPT236'], OCR 1652 ms) detección 1.60 s + 3.05 s desde el aviso
+2026-11-27T13:41:08-0300 parkfinder python[3874]: 2026-11-27 13:41:08,813 INFO plaza 2 libre
+2026-11-27T13:41:27-0300 parkfinder python[3874]: 2026-11-27 13:41:27,753 INFO plaza 1 libre
+2026-11-27T13:41:34-0300 parkfinder python[3874]: 2026-11-27 13:41:34,218 INFO plaza 2 ocupada: ICJ068 (2/3 votos, lecturas ['IICJ66B', 'ICJ068', 'ICJ068'], OCR crudo ['I1CJ668', '1CJG68', 'ICJG68'], OCR 2523 ms) detección 1.62 s + 4.06 s desde el aviso
+2026-11-27T13:42:16-0300 parkfinder python[3874]: 2026-11-27 13:42:16,830 INFO plaza 2 libre
+2026-11-27T13:42:20-0300 parkfinder python[3874]: 2026-11-27 13:42:20,905 INFO plaza 1 ocupada: AJ606JC (2/2 votos, lecturas ['AJ606JC', 'AJ606JC'], OCR 1720 ms) detección 1.60 s + 3.07 s desde el aviso
+2026-11-27T13:42:42-0300 parkfinder python[3874]: 2026-11-27 13:42:42,209 INFO plaza 1 libre
+2026-11-27T13:42:45-0300 parkfinder python[3874]: 2026-11-27 13:42:45,965 INFO plaza 2 ocupada: CY696VJ (2/2 votos, lecturas ['CY696VJ', 'CY696VJ'], OCR 1721 ms) detección 1.63 s + 3.12 s desde el aviso
+2026-11-27T13:42:55-0300 parkfinder python[3874]: 2026-11-27 13:42:55,964 INFO plaza 1 ocupada: RE483UK (2/2 votos, lecturas ['RE483UK', 'RE483UK'], OCR 1703 ms) detección 1.60 s + 3.11 s desde el aviso
+2026-11-27T13:43:28-0300 parkfinder python[3874]: 2026-11-27 13:43:28,398 INFO plaza 2 libre
+2026-11-27T13:43:57-0300 parkfinder python[3874]: 2026-11-27 13:43:57,570 INFO plaza 1 libre
+2026-11-27T13:44:01-0300 parkfinder python[3874]: 2026-11-27 13:44:01,083 INFO plaza 2 ocupada: MPT236 (2/2 votos, lecturas ['MPT236', 'MPT236'], OCR 1681 ms) detección 1.66 s + 3.06 s desde el aviso
+2026-11-27T13:44:52-0300 parkfinder python[3874]: 2026-11-27 13:44:52,866 INFO plaza 2 libre
+2026-11-27T13:44:56-0300 parkfinder python[3874]: 2026-11-27 13:44:56,337 INFO plaza 1 ocupada: BJ741CY (2/2 votos, lecturas ['BJ741CY', 'BJ741CY'], OCR 1682 ms) detección 1.65 s + 3.10 s desde el aviso
+2026-11-27T13:45:33-0300 parkfinder python[3874]: 2026-11-27 13:45:33,428 INFO plaza 1 libre
+2026-11-27T13:46:09-0300 parkfinder python[3874]: 2026-11-27 13:46:09,486 INFO plaza 1 ocupada: GUO660 (2/2 votos, lecturas ['GUO660', 'GUO660'], OCR 1664 ms) detección 1.62 s + 3.10 s desde el aviso
+2026-11-27T13:46:26-0300 parkfinder python[3874]: 2026-11-27 13:46:26,741 INFO plaza 2 ocupada: XSO059 (2/2 votos, lecturas ['XSO059', 'XSO059'], OCR crudo ['XSO059', 'XSOG59'], OCR 1677 ms) detección 1.60 s + 3.04 s desde el aviso
+2026-11-27T13:46:46-0300 parkfinder python[3874]: 2026-11-27 13:46:46,738 INFO plaza 2 libre
+2026-11-27T13:46:46-0300 parkfinder python[3874]: 2026-11-27 13:46:46,913 INFO plaza 1 libre
+2026-11-27T13:46:53-0300 parkfinder python[3874]: 2026-11-27 13:46:53,471 INFO plaza 1 ocupada: OD806UY (2/2 votos, lecturas ['OD806UY', 'OD806UY'], OCR 1665 ms) detección 1.62 s + 3.04 s desde el aviso
+2026-11-27T13:47:13-0300 parkfinder python[3874]: 2026-11-27 13:47:13,964 INFO plaza 2 ocupada: JU160OC (2/2 votos, lecturas ['JU160OC', 'JU160OC'], OCR 1697 ms) detección 1.60 s + 3.11 s desde el aviso
+2026-11-27T13:51:06-0300 parkfinder python[3874]: 2026-11-27 13:51:06,947 INFO plaza 1 libre
+2026-11-27T13:51:07-0300 parkfinder python[3874]: 2026-11-27 13:51:07,106 INFO plaza 2 libre
+2026-11-27T13:51:17-0300 parkfinder python[3874]: 2026-11-27 13:51:17,881 INFO plaza 2 ocupada: JUC606 (2/2 votos, lecturas ['JUC606', 'JUC606'], OCR 1687 ms) detección 1.62 s + 3.05 s desde el aviso
+2026-11-27T13:53:10-0300 parkfinder python[3874]: 2026-11-27 13:53:10,338 INFO plaza 2 libre
+2026-11-27T13:54:13-0300 parkfinder python[3874]: 2026-11-27 13:54:13,032 INFO plaza 1 ocupada: OD806UY (2/2 votos, lecturas ['OD806UY', 'OD806UY'], OCR 1711 ms) detección 1.62 s + 3.09 s desde el aviso
+2026-11-27T13:54:22-0300 parkfinder python[3874]: 2026-11-27 13:54:22,273 INFO plaza 1 libre
+2026-11-27T13:54:29-0300 parkfinder python[3874]: 2026-11-27 13:54:29,483 INFO plaza 2 ocupada: GUO660 (2/2 votos, lecturas ['GUO660', 'GUO660'], OCR crudo ['GUO666', 'GUO666'], OCR 1687 ms) detección 1.62 s + 3.05 s desde el aviso
+2026-11-27T13:54:48-0300 parkfinder python[3874]: 2026-11-27 13:54:48,794 INFO plaza 2 libre
+2026-11-27T13:54:55-0300 parkfinder python[3874]: 2026-11-27 13:54:55,194 INFO plaza 1 ocupada: BJ741CY (2/2 votos, lecturas ['BJ741CY', 'BJ741CY'], OCR 1669 ms) detección 1.62 s + 3.03 s desde el aviso
+2026-11-27T13:55:28-0300 parkfinder python[3874]: 2026-11-27 13:55:28,712 INFO plaza 1 libre
+2026-11-27T13:56:01-0300 parkfinder python[3874]: 2026-11-27 13:56:01,953 INFO plaza 1 ocupada: JUC606 (2/2 votos, lecturas ['JUC606', 'JUC606'], OCR 1689 ms) detección 1.62 s + 3.06 s desde el aviso
+2026-11-27T13:56:35-0300 parkfinder python[3874]: 2026-11-27 13:56:35,243 INFO plaza 1 libre
+2026-11-27T13:56:42-0300 parkfinder python[3874]: 2026-11-27 13:56:42,139 INFO plaza 2 ocupada: OVY360 (2/2 votos, lecturas ['OVY360', 'OVY360'], OCR 1673 ms) detección 1.62 s + 3.10 s desde el aviso
+2026-11-27T13:57:12-0300 parkfinder python[3874]: 2026-11-27 13:57:12,320 INFO plaza 2 libre
+2026-11-27T13:57:18-0300 parkfinder python[3874]: 2026-11-27 13:57:18,711 INFO plaza 1 ocupada: patente sin leer (sin consenso: CY696VJ) (0/3 votos, lecturas ['CY696VJI', 'CY696VJ', 'CY696V'], OCR 2442 ms) detección 1.62 s + 3.96 s desde el aviso
+2026-11-27T13:57:30-0300 parkfinder python[3874]: 2026-11-27 13:57:30,711 INFO plaza 1 relectura 1/6: sin leer (lecturas ['CY696VJI', 'CY696VJI'])
+2026-11-27T13:57:42-0300 parkfinder python[3874]: 2026-11-27 13:57:42,709 INFO plaza 1 relectura 2/6: sin leer (lecturas ['CY696VJI', 'CY696VJI'])
+2026-11-27T13:57:49-0300 parkfinder python[3874]: 2026-11-27 13:57:49,897 INFO plaza 1 libre (se deja de releer)
+2026-11-27T13:57:57-0300 parkfinder python[3874]: 2026-11-27 13:57:57,343 INFO plaza 2 ocupada: patente sin leer (sin consenso: ICJ068) (0/3 votos, lecturas ['ICJ068', '1CJ68', 'IJCJ68'], OCR crudo ['1CJG68', '1CJ68', '11CJ68'], OCR 2518 ms) detección 1.62 s + 4.06 s desde el aviso
+2026-11-27T13:58:09-0300 parkfinder python[3874]: 2026-11-27 13:58:09,404 INFO plaza 2 relectura 1/6: sin leer (lecturas ['IICJ06B', '1CJ68'])
+2026-11-27T13:58:22-0300 parkfinder python[3874]: 2026-11-27 13:58:22,468 INFO plaza 2 relectura 2/6: sin leer (lecturas ['ICJ068', 'IICJ06B', 'IICJ06B'])
+2026-11-27T13:58:24-0300 parkfinder python[3874]: 2026-11-27 13:58:24,028 INFO plaza 2 libre (se deja de releer)
+2026-11-27T14:01:52-0300 parkfinder python[3874]: 2026-11-27 14:01:52,949 INFO plaza 1 ocupada: CY696VJ (2/2 votos, lecturas ['CY696VJ', 'CY696VJ'], OCR 1710 ms) detección 1.62 s + 3.12 s desde el aviso
+2026-11-27T14:02:06-0300 parkfinder python[3874]: 2026-11-27 14:02:06,106 INFO plaza 1 libre
+2026-11-27T14:02:13-0300 parkfinder python[3874]: 2026-11-27 14:02:13,210 INFO plaza 2 ocupada: ICJ068 (2/2 votos, lecturas ['ICJ068', 'ICJ068'], OCR crudo ['1CJG68', '1CJG68'], OCR 1689 ms) detección 1.61 s + 3.11 s desde el aviso
+2026-11-27T14:02:23-0300 parkfinder python[3874]: 2026-11-27 14:02:23,092 INFO plaza 2 libre
+2026-11-27T14:02:29-0300 parkfinder python[3874]: 2026-11-27 14:02:29,375 INFO plaza 1 ocupada: MPT236 (2/2 votos, lecturas ['MPT236', 'MPT236'], OCR 1617 ms) detección 1.62 s + 2.99 s desde el aviso
+2026-11-27T14:02:42-0300 parkfinder python[3874]: 2026-11-27 14:02:42,076 INFO plaza 1 libre
+2026-11-27T14:02:48-0300 parkfinder python[3874]: 2026-11-27 14:02:48,759 INFO plaza 2 ocupada: JU160OC (2/2 votos, lecturas ['JU160OC', 'JU160OC'], OCR 1728 ms) detección 1.62 s + 3.13 s desde el aviso
+2026-11-27T14:03:36-0300 parkfinder python[3874]: 2026-11-27 14:03:36,883 INFO plaza 2 libre
+2026-11-27T14:03:43-0300 parkfinder python[3874]: 2026-11-27 14:03:43,079 INFO plaza 1 ocupada: ICJ068 (2/2 votos, lecturas ['ICJ068', 'ICJ068'], OCR crudo ['ICJG68', 'ICJG68'], OCR 1681 ms) detección 1.62 s + 3.07 s desde el aviso
+2026-11-27T14:04:11-0300 parkfinder python[3874]: 2026-11-27 14:04:11,761 INFO plaza 1 libre
+2026-11-27T14:04:17-0300 parkfinder python[3874]: 2026-11-27 14:04:17,824 INFO plaza 2 ocupada: RE483UK (2/2 votos, lecturas ['RE483UK', 'RE483UK'], OCR 1711 ms) detección 1.62 s + 3.10 s desde el aviso
+2026-11-27T14:04:54-0300 parkfinder python[3874]: 2026-11-27 14:04:54,350 INFO plaza 2 libre
+2026-11-27T14:05:02-0300 parkfinder python[3874]: 2026-11-27 14:05:02,862 INFO plaza 1 ocupada: AJ606JC (2/2 votos, lecturas ['AJ606JC', 'AJ606JC'], OCR 1650 ms) detección 1.62 s + 3.08 s desde el aviso
+2026-11-27T14:05:30-0300 parkfinder python[3874]: 2026-11-27 14:05:30,808 INFO plaza 1 libre
+2026-11-27T14:05:36-0300 parkfinder python[3874]: 2026-11-27 14:05:36,878 INFO plaza 2 ocupada: JUC606 (2/2 votos, lecturas ['JUC606', 'JUC606'], OCR 1671 ms) detección 1.62 s + 3.10 s desde el aviso
+2026-11-27T14:06:02-0300 parkfinder python[3874]: 2026-11-27 14:06:02,245 INFO plaza 2 libre
+2026-11-27T14:06:08-0300 parkfinder python[3874]: 2026-11-27 14:06:08,297 INFO plaza 1 ocupada: JU160OC (2/2 votos, lecturas ['JU160OC', 'JU160OC'], OCR 1721 ms) detección 1.62 s + 3.08 s desde el aviso
+2026-11-27T14:06:34-0300 parkfinder python[3874]: 2026-11-27 14:06:34,825 INFO plaza 1 libre
+2026-11-27T14:06:40-0300 parkfinder python[3874]: 2026-11-27 14:06:40,507 INFO plaza 2 ocupada: OD806UY (2/2 votos, lecturas ['OD806UY', 'OD806UY'], OCR 1726 ms) detección 1.62 s + 3.13 s desde el aviso
+2026-11-27T14:07:11-0300 parkfinder python[3874]: 2026-11-27 14:07:11,886 INFO plaza 2 libre
+2026-11-27T14:07:17-0300 parkfinder python[3874]: 2026-11-27 14:07:17,666 INFO plaza 1 ocupada: GUO660 (2/2 votos, lecturas ['GUO660', 'GUO660'], OCR crudo ['GUO666', 'GUO666'], OCR 1623 ms) detección 1.62 s + 3.01 s desde el aviso
+2026-11-27T14:07:51-0300 parkfinder python[3874]: 2026-11-27 14:07:51,783 INFO plaza 1 libre
+2026-11-27T14:07:56-0300 parkfinder python[3874]: 2026-11-27 14:07:56,881 INFO plaza 2 ocupada: MPT236 (2/2 votos, lecturas ['MPT236', 'MPT236'], OCR 1692 ms) detección 1.62 s + 3.11 s desde el aviso
+2026-11-27T14:08:31-0300 parkfinder python[3874]: 2026-11-27 14:08:31,555 INFO plaza 2 libre
+2026-11-27T14:08:37-0300 parkfinder python[3874]: 2026-11-27 14:08:37,269 INFO plaza 1 ocupada: XSO059 (2/2 votos, lecturas ['XSO059', 'XSO059'], OCR 1667 ms) detección 1.62 s + 3.06 s desde el aviso
+2026-11-27T14:09:00-0300 parkfinder python[3874]: 2026-11-27 14:09:00,426 INFO plaza 1 libre
+2026-11-27T14:09:06-0300 parkfinder python[3874]: 2026-11-27 14:09:06,503 INFO plaza 2 ocupada: BJ741CY (2/2 votos, lecturas ['BJ741CY', 'BJ741CY'], OCR 1732 ms) detección 1.62 s + 3.10 s desde el aviso
+2026-11-27T14:09:31-0300 parkfinder python[3874]: 2026-11-27 14:09:31,069 INFO plaza 2 libre
+2026-11-27T14:09:37-0300 parkfinder python[3874]: 2026-11-27 14:09:37,159 INFO plaza 1 ocupada: OVY360 (2/2 votos, lecturas ['OVY360', 'OVY360'], OCR crudo ['OVY360', 'OVY366'], OCR 1633 ms) detección 1.62 s + 3.03 s desde el aviso
+2026-11-27T14:10:01-0300 parkfinder python[3874]: 2026-11-27 14:10:01,466 INFO plaza 1 libre
+2026-11-27T14:10:07-0300 parkfinder python[3874]: 2026-11-27 14:10:07,033 INFO plaza 2 ocupada: AJ606JC (2/2 votos, lecturas ['AJ606JC', 'AJ606JC'], OCR 1690 ms) detección 1.63 s + 3.11 s desde el aviso
+2026-11-27T14:10:14-0300 parkfinder python[3874]: 2026-11-27 14:10:14,167 INFO plaza 2 libre
+2026-11-27T14:10:20-0300 parkfinder python[3874]: 2026-11-27 14:10:20,033 INFO plaza 1 ocupada: RE483UK (2/2 votos, lecturas ['RE483UK', 'RE483UK'], OCR 1703 ms) detección 1.62 s + 3.08 s desde el aviso
+2026-11-27T14:10:33-0300 parkfinder python[3874]: 2026-11-27 14:10:33,003 INFO plaza 1 libre
+2026-11-27T14:10:39-0300 parkfinder python[3874]: 2026-11-27 14:10:39,094 INFO plaza 2 ocupada: CY696VJ (2/2 votos, lecturas ['CY696VJ', 'CY696VJ'], OCR 1698 ms) detección 1.63 s + 3.11 s desde el aviso
+2026-11-27T14:11:22-0300 parkfinder python[3874]: 2026-11-27 14:11:22,164 INFO plaza 2 libre
+2026-11-27T14:15:16-0300 parkfinder python[3874]: 2026-11-27 14:15:16,674 INFO plaza 2 ocupada: XSO059 (2/2 votos, lecturas ['XSO059', 'XSO059'], OCR crudo ['XSO059', 'XSOG59'], OCR 1671 ms) detección 1.63 s + 3.08 s desde el aviso
+2026-11-27T14:15:40-0300 parkfinder python[3874]: 2026-11-27 14:15:40,254 INFO plaza 2 libre

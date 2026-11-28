@@ -1,0 +1,55 @@
+Stopping parkfinder.service - ParkFinder: lectura de patentes por evento de plaza...
+parkfinder.service: Deactivated successfully.
+Stopped parkfinder.service - ParkFinder: lectura de patentes por evento de plaza.
+parkfinder.service: Consumed 3.237s CPU time.
+Starting parkfinder.service - ParkFinder: lectura de patentes por evento de plaza...
+hora_rtc: RTC actualizado desde NTP (Fri 27 Nov 17:48:28 -03 2026)
+Started parkfinder.service - ParkFinder: lectura de patentes por evento de plaza.
+2026-11-27 17:48:30,239 INFO preprocesamiento: base
+2026-11-27 17:48:31,240 INFO lectura de práctica del motor OCR: 0.91 s
+2026-11-27 17:48:31,241 INFO verificación por forma: sí; recortes en: /home/g2/parkfinder/datos/recortes
+2026-11-27 17:48:31,242 INFO plazas 1, 2, estado inicial {'1': 'libre', '2': 'libre'}
+2026-11-27 17:48:31,254 INFO conectado al broker, suscripto a parkfinder/plaza/+ y parkfinder/esp32/estado
+2026-11-27 17:48:31,298 INFO plaza 1 ya estaba libre: aviso repetido, ignorado
+2026-11-27 17:48:31,299 INFO plaza 2 ya estaba libre: aviso repetido, ignorado
+2026-11-27 17:50:17,501 INFO plaza 1 ocupada: MPT236 (2/2 votos, lecturas ['MPT236', 'MPT236'], OCR 1668 ms) detección 1.61 s + 3.09 s desde el aviso
+2026-11-27 17:50:20,501 INFO plaza 2 ocupada: JU160OC (2/2 votos, lecturas ['JU160OC', 'JU160OC'], OCR crudo ['JU166OC', 'JU1660C'], OCR 1671 ms) detección 1.69 s + 5.32 s desde el aviso
+2026-11-27 17:50:28,989 INFO plaza 2 libre
+2026-11-27 17:50:31,440 INFO plaza 1 libre
+2026-11-27 17:50:38,615 INFO plaza 2 ocupada: RE483UK (2/2 votos, lecturas ['RE483UK', 'RE483UK'], OCR 1699 ms) detección 1.60 s + 3.06 s desde el aviso
+2026-11-27 17:50:41,692 INFO plaza 1 ocupada: AJ606JC (2/2 votos, lecturas ['AJ606JC', 'AJ606JC'], OCR 1689 ms) detección 1.63 s + 5.91 s desde el aviso
+2026-11-27 17:50:49,750 INFO plaza 1 libre
+2026-11-27 17:50:49,919 INFO plaza 2 libre
+2026-11-27 17:51:49,859 INFO plaza 1 ocupada: RE483UK (2/2 votos, lecturas ['RE483UK', 'RE483UK'], OCR 1702 ms) detección 1.60 s + 3.06 s desde el aviso
+2026-11-27 17:51:52,910 INFO plaza 2 ocupada: MPT236 (2/2 votos, lecturas ['MPT236', 'MPT236'], OCR 1658 ms) detección 1.58 s + 5.74 s desde el aviso
+2026-11-27 17:51:58,780 INFO plaza 2 libre
+2026-11-27 17:51:58,984 INFO plaza 1 libre
+2026-11-27 17:52:10,046 INFO plaza 2 ocupada: OD806UY (2/2 votos, lecturas ['OD806UY', 'OD806UY'], OCR 1678 ms) detección 1.60 s + 3.06 s desde el aviso
+2026-11-27 17:52:13,044 INFO plaza 1 ocupada: ICJ068 (2/2 votos, lecturas ['ICJ068', 'ICJ068'], OCR crudo ['ICJ668', 'ICJ068'], OCR 1660 ms) detección 1.72 s + 5.86 s desde el aviso
+2026-11-27 17:52:24,771 INFO plaza 1 libre
+2026-11-27 17:52:24,962 INFO plaza 2 libre
+2026-11-27 17:54:05,965 INFO plaza 2 ocupada: GUO660 (2/2 votos, lecturas ['GUO660', 'GUO660'], OCR 1683 ms) detección 1.60 s + 3.10 s desde el aviso
+2026-11-27 17:54:08,968 INFO plaza 1 ocupada: JUC606 (2/2 votos, lecturas ['JUC606', 'JUC606'], OCR 1659 ms) detección 1.72 s + 5.91 s desde el aviso
+2026-11-27 17:54:17,309 INFO plaza 2 libre
+2026-11-27 17:54:17,495 INFO plaza 1 libre
+2026-11-27 17:54:27,650 INFO plaza 1 ocupada: BJ741CY (2/2 votos, lecturas ['BJ741CY', 'BJ741CY'], OCR 1704 ms) detección 1.61 s + 3.07 s desde el aviso
+2026-11-27 17:54:30,706 INFO plaza 2 ocupada: CY696VJ (2/2 votos, lecturas ['CY696VJ', 'CY696VJ'], OCR 1678 ms) detección 1.52 s + 5.56 s desde el aviso
+2026-11-27 17:54:38,712 INFO plaza 2 libre
+2026-11-27 17:54:38,884 INFO plaza 1 libre
+2026-11-27 17:55:34,096 INFO plaza 1 ocupada: XSO059 (2/2 votos, lecturas ['XSO059', 'XSO059'], OCR crudo ['XSOG59', 'XS0G59'], OCR 1672 ms) detección 1.61 s + 3.06 s desde el aviso
+2026-11-27 17:55:39,837 INFO plaza 2 ocupada: patente sin leer (0/2 votos, lecturas ['AJ606JIC', 'AJ606JIC'], OCR 1692 ms) detección 1.60 s + 3.07 s desde el aviso
+2026-11-27 17:55:52,898 INFO plaza 2 relectura 1/6: AJ606JC (2/3 votos, lecturas ['AJ606JC', 'AJ606JIC', 'AJ606JC'])
+2026-11-27 17:56:15,990 INFO plaza 2 libre
+2026-11-27 17:56:16,161 INFO plaza 1 libre
+2026-11-27 17:56:37,621 INFO plaza 1 ocupada: GUO660 (2/2 votos, lecturas ['GUO660', 'GUO660'], OCR 1676 ms) detección 1.55 s + 3.10 s desde el aviso
+2026-11-27 17:56:40,615 INFO plaza 2 ocupada: XSO059 (2/2 votos, lecturas ['XSO059', 'XSO059'], OCR crudo ['XSOG59', 'XSOG59'], OCR 1639 ms) detección 1.54 s + 4.71 s desde el aviso
+2026-11-27 17:56:51,543 INFO plaza 2 libre
+2026-11-27 17:56:51,724 INFO plaza 1 libre
+2026-11-27 17:57:39,178 INFO plaza 1 ocupada: CY696VJ (2/2 votos, lecturas ['CY696VJ', 'CY696VJ'], OCR crudo ['CY696VI', 'CY696VJ'], OCR 1735 ms) detección 1.60 s + 3.11 s desde el aviso
+2026-11-27 17:57:42,247 INFO plaza 2 ocupada: BJ741CY (2/2 votos, lecturas ['BJ741CY', 'BJ741CY'], OCR 1699 ms) detección 1.71 s + 6.00 s desde el aviso
+2026-11-27 17:57:53,328 INFO plaza 2 libre
+2026-11-27 17:57:53,508 INFO plaza 1 libre
+2026-11-27 17:58:01,968 INFO plaza 2 ocupada: GUO660 (2/2 votos, lecturas ['GUO660', 'GUO660'], OCR 1668 ms) detección 1.60 s + 3.09 s desde el aviso
+2026-11-27 17:58:04,974 INFO plaza 1 ocupada: JU160OC (2/2 votos, lecturas ['JU160OC', 'JU160OC'], OCR crudo ['JU166OC', 'JU166OC'], OCR 1689 ms) detección 2.23 s + 5.59 s desde el aviso
+2026-11-27 17:58:14,575 INFO plaza 1 libre
+2026-11-27 17:58:14,748 INFO plaza 2 libre

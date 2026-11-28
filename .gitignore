@@ -15,6 +15,8 @@ banco_pruebas/imagenes/debug_notebook/
 banco_pruebas/imagenes/debug_maqueta/
 
 *.log
+# Registros del servicio durante las corridas (resultados/)
+!resultados/**/*.log
 
 # Sistema / editor
 .DS_Store
@@ -30,3 +32,10 @@ datos/
 
 # Imagen de ocr/verificar_zonas.py
 verificacion_zonas.jpg
+
+# Claves del broker MQTT (config/mqtt.env.ejemplo es la plantilla)
+config/mqtt.env
+
+# Banco de capturas de la maqueta final: se versionan los recortes (.png) y
+# los CSV; las capturas completas (38 MB) no.
+banco_pruebas/imagenes/maqueta_final/*/*.jpg

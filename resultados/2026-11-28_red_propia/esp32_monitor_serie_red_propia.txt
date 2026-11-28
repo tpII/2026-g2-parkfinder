@@ -1,0 +1,63 @@
+﻿14:13:23.935 Plaza 2: libre
+14:13:23.951   confirmado en 1646 ms desde la primera lectura
+14:13:24.058 [MQTT] parkfinder/plaza/2 -> libre 1646 (confirmado por el broker en 60 ms)
+14:13:53.583 Plaza 1: ocupada (1.0 cm)
+14:13:53.583   confirmado en 1624 ms desde la primera lectura
+14:13:53.583 [MQTT] parkfinder/plaza/1 -> ocupada 1624 (1.0 cm, confirmado por el broker en 60 ms)
+14:14:21.416 Plaza 1: libre
+14:14:21.416   confirmado en 1647 ms desde la primera lectura
+14:14:21.525 [MQTT] parkfinder/plaza/1 -> libre 1648 (confirmado por el broker en 66 ms)
+14:14:30.408 Plaza 2: ocupada (4.6 cm)
+14:14:30.408   confirmado en 1615 ms desde la primera lectura
+14:14:30.517 [MQTT] parkfinder/plaza/2 -> ocupada 1615 (4.6 cm, confirmado por el broker en 64 ms)
+14:14:45.104 Plaza 2: libre
+14:14:45.213   confirmado en 1647 ms desde la primera lectura
+14:14:45.213 [MQTT] parkfinder/plaza/2 -> libre 1647 (confirmado por el broker en 59 ms)
+14:14:53.746 Plaza 1: ocupada (0.9 cm)
+14:14:53.746   confirmado en 1624 ms desde la primera lectura
+14:14:53.855 [MQTT] parkfinder/plaza/1 -> ocupada 1624 (0.9 cm, confirmado por el broker en 66 ms)
+14:15:09.515 Plaza 1: libre
+14:15:09.515   confirmado en 1648 ms desde la primera lectura
+14:15:09.515 [MQTT] parkfinder/plaza/1 -> libre 1649 (confirmado por el broker en 55 ms)
+14:15:20.527 Plaza 2: ocupada (3.8 cm)
+14:15:20.527   confirmado en 1618 ms desde la primera lectura
+14:15:20.527 [MQTT] parkfinder/plaza/2 -> ocupada 1618 (3.8 cm, confirmado por el broker en 60 ms)
+14:15:37.045 Plaza 2: libre
+14:15:37.045   confirmado en 1648 ms desde la primera lectura
+14:15:37.154 [MQTT] parkfinder/plaza/2 -> libre 1648 (confirmado por el broker en 71 ms)
+14:15:44.386 Plaza 1: ocupada (1.0 cm)
+14:15:44.386   confirmado en 1623 ms desde la primera lectura
+14:15:44.496 [MQTT] parkfinder/plaza/1 -> ocupada 1623 (1.0 cm, confirmado por el broker en 58 ms)
+14:16:05.155 Plaza 1: libre
+14:16:05.155   confirmado en 1649 ms desde la primera lectura
+14:16:05.265 [MQTT] parkfinder/plaza/1 -> libre 1650 (confirmado por el broker en 64 ms)
+14:16:11.744 Plaza 2: ocupada (3.2 cm)
+14:16:11.744   confirmado en 1615 ms desde la primera lectura
+14:16:11.745 [MQTT] parkfinder/plaza/2 -> ocupada 1615 (3.2 cm, confirmado por el broker en 58 ms)
+14:16:34.125 Plaza 2: libre
+14:16:34.125   confirmado en 1648 ms desde la primera lectura
+14:16:34.125 [MQTT] parkfinder/plaza/2 -> libre 1648 (confirmado por el broker en 57 ms)
+14:16:42.673 Plaza 1: ocupada (0.9 cm)
+14:16:42.673   confirmado en 1622 ms desde la primera lectura
+14:16:42.791 [MQTT] parkfinder/plaza/1 -> ocupada 1622 (0.9 cm, confirmado por el broker en 62 ms)
+14:17:21.951 Plaza 1: libre
+14:17:21.952   confirmado en 1648 ms desde la primera lectura
+14:17:22.063 [MQTT] parkfinder/plaza/1 -> libre 1649 (confirmado por el broker en 89 ms)
+14:17:34.174 Plaza 2: ocupada (2.8 cm)
+14:17:34.174   confirmado en 1624 ms desde la primera lectura
+14:17:34.276 [MQTT] parkfinder/plaza/2 -> ocupada 1624 (2.8 cm, confirmado por el broker en 62 ms)
+14:17:52.993 Plaza 2: libre
+14:17:52.993   confirmado en 1649 ms desde la primera lectura
+14:17:52.993 [MQTT] parkfinder/plaza/2 -> libre 1649 (confirmado por el broker en 59 ms)
+14:17:58.041 Plaza 1: ocupada (1.0 cm)
+14:17:58.041   confirmado en 1624 ms desde la primera lectura
+14:17:58.150 [MQTT] parkfinder/plaza/1 -> ocupada 1624 (1.0 cm, confirmado por el broker en 61 ms)
+14:18:25.159 Plaza 1: libre
+14:18:25.159   confirmado en 1648 ms desde la primera lectura
+14:18:25.159 [MQTT] parkfinder/plaza/1 -> libre 1649 (confirmado por el broker en 55 ms)
+14:18:30.807 Plaza 2: ocupada (3.3 cm)
+14:18:30.807   confirmado en 1620 ms desde la primera lectura
+14:18:30.932 [MQTT] parkfinder/plaza/2 -> ocupada 1620 (3.3 cm, confirmado por el broker en 55 ms)
+14:18:43.474 Plaza 2: libre
+14:18:43.474   confirmado en 1648 ms desde la primera lectura
+14:18:43.583 [MQTT] parkfinder/plaza/2 -> libre 1648 (confirmado por el broker en 66 ms)
