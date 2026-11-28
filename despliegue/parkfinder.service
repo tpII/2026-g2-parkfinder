@@ -18,10 +18,15 @@ User=g2
 WorkingDirectory=/home/g2/parkfinder/ocr
 Environment=OMP_THREAD_LIMIT=1
 Environment=PYTHONUNBUFFERED=1
+# Usuario y clave del broker (MQTT_USUARIO, MQTT_CLAVE); no se versiona.
+# "-": si no existe, se conecta sin usuario.
+EnvironmentFile=-/home/g2/parkfinder/config/mqtt.env
 # "+": como root (hwclock lo requiere). "-": si falla, el suscriptor igual
 # verifica la hora antes de registrar.
 ExecStartPre=-+/bin/sh /home/g2/parkfinder/despliegue/hora_rtc.sh
-ExecStart=/home/g2/parkfinder/venv/bin/python suscriptor.py --camara 0 --plazas /home/g2/parkfinder/config/plazas.json --espera-captura 1
+# --verificar-forma: corrige por la forma del carácter las confusiones 0/6 y J/I-O-U.
+# --guardar-capturas: guarda el recorte de cada captura, para revisar las lecturas.
+ExecStart=/home/g2/parkfinder/venv/bin/python suscriptor.py --camara 0 --plazas /home/g2/parkfinder/config/plazas.json --espera-captura 1 --verificar-forma --guardar-capturas /home/g2/parkfinder/datos/recortes
 Restart=on-failure
 RestartSec=5
 

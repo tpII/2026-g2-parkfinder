@@ -21,6 +21,10 @@ tapaba la patente, un reflejo, lecturas sin consenso), se vuelve a leer cada
 haya avisos en espera. Si se lee, se completa la estadía abierta sin cambiar
 su hora de ingreso; si la plaza se libera, se deja de releer.
 
+Broker: si están definidas las variables de entorno MQTT_USUARIO y MQTT_CLAVE
+(el servicio las carga de config/mqtt.env), se conecta con ese usuario; si no,
+sin usuario (broker abierto, solo para pruebas en la PC).
+
 Uso:
   python suscriptor.py --camara 0 --plazas plazas.json
   python suscriptor.py --carpeta FOTOS --patron "d30*.jpg" --plazas plazas.json   (sin cámara)
@@ -28,6 +32,7 @@ Uso:
 
 import argparse
 import logging
+import os
 import queue
 import time
 
@@ -84,7 +89,12 @@ def interpretar(topico, contenido):
 
 
 class Servicio:
+    """Servicio MQTT: recibe los avisos del ESP32, los atiende de a uno (una sola
+    cámara) y relee las plazas que quedaron sin patente."""
     def __init__(self, pipeline, espera_captura, relectura_intervalo=10.0, relectura_intentos=6):
+        """pipeline: Pipeline; espera_captura: segundos antes de capturar;
+        relectura cada relectura_intervalo s, hasta relectura_intentos veces.
+        El estado de partida de cada plaza sale de la base."""
         self.pipeline = pipeline
         self.espera_captura = espera_captura
         self.relectura_intervalo = relectura_intervalo
@@ -104,6 +114,7 @@ class Servicio:
     # --- Callbacks de MQTT (hilo de red): solo encolan ---
 
     def al_conectar(self, cliente, _datos, _flags, codigo, _propiedades):
+        """Al (re)conectarse al broker, se suscribe a las plazas y a la conexión del ESP32."""
         if codigo.is_failure:
             log.error("el broker rechazó la conexión: %s", codigo)
             return
@@ -112,9 +123,11 @@ class Servicio:
         log.info("conectado al broker, suscripto a %s+ y %s", PREFIJO, TEMA_CONEXION)
 
     def al_desconectar(self, _cliente, _datos, _flags, codigo, _propiedades):
+        """Informa la desconexión del broker; paho-mqtt reconecta solo."""
         log.warning("desconectado del broker (%s), reintentando", codigo)
 
     def al_recibir(self, _cliente, _datos, mensaje):
+        """Valida un mensaje y lo encola (hilo de red de MQTT: no lee la cámara acá)."""
         contenido = mensaje.payload.decode("utf-8", errors="replace")
         if not contenido:
             return  # mensaje vacío: se borró el estado retenido del tópico, no es un aviso
@@ -140,6 +153,7 @@ class Servicio:
     # --- Atención de eventos (hilo principal) ---
 
     def atender(self, plaza, estado, recibido, deteccion_ms=None):
+        """Procesa un aviso: abre o cierra la estadía, o lo ignora si repite el estado."""
         if plaza == CONEXION:
             self.atender_conexion(estado)
             return
@@ -156,7 +170,7 @@ class Servicio:
         if estado == "ocupada":
             # Espera antes de capturar: el ESP32 confirma 1,5 s con el auto
             # quieto, pero en la maqueta la mano puede seguir tapando la
-            # patente después de apoyar la caja (prueba del 03/11).
+            # patente después de apoyar la caja.
             time.sleep(self.espera_captura)
             lectura = self.pipeline.procesar_ocupada(plaza, recibido, deteccion_ms)
             # El texto crudo solo se muestra si la corrección por posición cambió algo.
@@ -189,6 +203,8 @@ class Servicio:
     # conocido. Su tiempo de detección, posterior al ingreso abierto, lo delata.
 
     def posible_otro_vehiculo(self, plaza, recibido, deteccion_ms):
+        """True si un aviso ocupada repetido puede ser otro vehículo: su
+        detección es posterior al ingreso de la estadía abierta."""
         if deteccion_ms is None:
             return False  # aviso sin tiempo o retenido: no se puede fechar
         abierta = self.pipeline.base.estadia_abierta(plaza)
@@ -198,6 +214,8 @@ class Servicio:
         return detectado > datetime.fromisoformat(abierta["ingreso"]) + MARGEN_OTRO_VEHICULO
 
     def verificar_vehiculo(self, plaza, recibido, deteccion_ms):
+        """Lee la plaza y, si la patente es otra, cierra la estadía anterior
+        y abre la nueva con la hora de detección."""
         time.sleep(self.espera_captura)
         lectura = self.pipeline.leer_plaza(plaza)
         abierta = self.pipeline.base.estadia_abierta(plaza)
@@ -226,6 +244,7 @@ class Servicio:
                 self.agendar_relectura(plaza)
 
     def atender_conexion(self, estado):
+        """Registra la conexión o desconexión del ESP32 (la consulta el tótem)."""
         if not self.pipeline.base.registrar_conexion(estado, ahora()):
             return  # el mismo estado que ya estaba registrado
         if estado == "desconectado":
@@ -236,6 +255,7 @@ class Servicio:
     # --- Relectura de plazas ocupadas sin patente ---
 
     def agendar_relectura(self, plaza):
+        """Agenda la relectura de una plaza que quedó sin patente."""
         if self.relectura_intentos > 0:
             self.pendientes[plaza] = {"intentos": 0,
                                       "proximo": time.monotonic() + self.relectura_intervalo}
@@ -248,6 +268,7 @@ class Servicio:
         return max(0.0, proximo - time.monotonic())
 
     def releer_pendientes(self):
+        """Relee las plazas cuyo turno venció, salvo que haya avisos esperando."""
         for plaza in sorted(self.pendientes):
             if not self.eventos.empty():
                 return  # los avisos del ESP32 tienen prioridad
@@ -276,6 +297,7 @@ class Servicio:
                 pendiente["proximo"] = time.monotonic() + self.relectura_intervalo
 
     def ejecutar(self):
+        """Bucle principal: atiende avisos y, mientras no llegan, relee pendientes."""
         while True:
             try:
                 evento = self.eventos.get(timeout=self.espera_hasta_relectura())
@@ -286,6 +308,7 @@ class Servicio:
 
 
 def main():
+    """Arranca el servicio: opciones, cámara, motor, base, reloj y conexión MQTT."""
     parser = argparse.ArgumentParser(description="Servicio MQTT de ParkFinder.")
     origen = parser.add_mutually_exclusive_group(required=True)
     origen.add_argument("--camara", type=int, help="índice de la cámara")
@@ -294,6 +317,12 @@ def main():
     parser.add_argument("--plazas", required=True, help="JSON de plazas (formato de recorte.py)")
     parser.add_argument("--base", default=str(BASE_POR_DEFECTO), help="archivo SQLite")
     parser.add_argument("--capturas", type=int, default=3)
+    parser.add_argument("--verificar-forma", action="store_true",
+                        help="corregir 0/6 y J/I-O-U por la forma del carácter (verificar_forma.py)")
+    parser.add_argument("--guardar-capturas", metavar="CARPETA",
+                        help="guardar el recorte de cada captura en esta carpeta")
+    parser.add_argument("--preproceso", default="base",
+                        help="variante de preprocesamiento.VARIANTES (base, arreglo_j...)")
     parser.add_argument("--votos-minimos", type=int, default=2,
                         help="capturas que deben coincidir para registrar la patente")
     parser.add_argument("--espera-captura", type=float, default=0.0,
@@ -325,9 +354,13 @@ def main():
                         fuente.resolucion, tuple(resolucion))
     else:
         fuente = FuenteCarpeta(args.carpeta, patron=args.patron, repetir=True)
-    motor = MotorTesseract()
+    motor = MotorTesseract(args.preproceso)
+    log.info("preprocesamiento: %s", args.preproceso)
     log.info("lectura de práctica del motor OCR: %.2f s", calentar_motor(motor))
-    pipeline = Pipeline(fuente, motor, plazas, resolucion, base, args.capturas, args.votos_minimos)
+    pipeline = Pipeline(fuente, motor, plazas, resolucion, base, args.capturas, args.votos_minimos,
+                        verificar=args.verificar_forma, dir_capturas=args.guardar_capturas)
+    log.info("verificación por forma: %s; recortes en: %s",
+             "sí" if args.verificar_forma else "no", args.guardar_capturas or "no se guardan")
     servicio = Servicio(pipeline, args.espera_captura,
                         args.relectura_intervalo, args.relectura_intentos)
     log.info("plazas %s, estado inicial %s", ", ".join(plazas), servicio.estado)
@@ -336,11 +369,13 @@ def main():
 
     # Sesión limpia: al (re)conectarse, el estado de cada plaza llega por su
     # mensaje retenido, que es el último y el real. Con sesión persistente el
-    # broker guardaba todos los avisos mientras el servicio estaba apagado y
-    # los entregaba juntos al volver: cada "ocupada" viejo disparaba una
-    # captura de la escena actual y abría estadías falsas (prueba del 09/10).
+    # broker guardaría todos los avisos mientras el servicio está apagado y
+    # los entregaría juntos al volver: cada "ocupada" viejo disparaba una
+    # captura de la escena actual y abriría estadías falsas.
     cliente = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id="parkfinder-pi",
                           clean_session=True)
+    if os.environ.get("MQTT_USUARIO"):
+        cliente.username_pw_set(os.environ["MQTT_USUARIO"], os.environ.get("MQTT_CLAVE"))
     cliente.on_connect = servicio.al_conectar
     cliente.on_disconnect = servicio.al_desconectar
     cliente.on_message = servicio.al_recibir

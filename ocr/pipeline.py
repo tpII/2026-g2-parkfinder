@@ -6,10 +6,15 @@ Se leen hasta `capturas` imágenes por evento y gana la lectura válida más
 repetida (la confianza de Tesseract no sirve: con --psm 8 + lista blanca da
 0), solo si la repiten al menos `votos_minimos` capturas. Con una sola
 lectura válida no se registra: una "U" en lugar de un 0 o una C puede dar
-una patente con formato válido pero incorrecta (error silencioso, 09/10).
+una patente con formato válido pero incorrecta (error silencioso).
 Sin consenso, la plaza queda ocupada con la patente sin leer. Se corta
 antes si una lectura ya alcanzó el mínimo o si ninguna puede alcanzarlo con
 las capturas que faltan.
+
+Con `verificar=True`, cada lectura pasa además por verificar_forma.py, que
+corrige por la forma del carácter las confusiones 0/6 y J/I-O-U que dan otra
+patente válida. Con `dir_capturas`, se guarda el recorte de cada captura
+(AAAAMMDD-HHMMSS_p{plaza}_c{n}.png), para revisar después las lecturas.
 
 Prueba manual (sin cámara, con una foto y un JSON de plazas de recorte.py):
   python pipeline.py --carpeta FOTOS --plazas plazas.json --plaza 1
@@ -30,12 +35,15 @@ from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from pathlib import Path
 
+import cv2
+
 from base_datos import BaseDatos
 from captura import ErrorCaptura, FuenteCamara, FuenteCarpeta
 from motores.motor_tesseract import MotorTesseract
 from postproceso import corregir
 from recorte import cargar_plazas, escalar_zona, recortar_plaza
 from validacion import validar
+from verificar_forma import verificar_forma
 
 RAIZ = Path(__file__).resolve().parent.parent
 BASE_POR_DEFECTO = RAIZ / "datos" / "parkfinder.db"
@@ -43,6 +51,8 @@ BASE_POR_DEFECTO = RAIZ / "datos" / "parkfinder.db"
 
 @dataclass
 class Lectura:
+    """Resultado de leer una plaza: patente registrada (o None), votos, capturas
+    y tiempos de cada etapa, que se guardan en la tabla lecturas."""
     plaza: str
     patente: str = None       # None: ninguna captura dio una lectura válida
     formato: str = None
@@ -58,6 +68,7 @@ class Lectura:
 
 
 def ahora():
+    """Hora actual en ISO 8601, al segundo (formato de la base)."""
     return datetime.now().isoformat(timespec="seconds")
 
 
@@ -76,6 +87,7 @@ TOLERANCIA_RTC_SEG = 60    # solo detecta errores groseros (horas), no la deriva
 
 
 def ntp_sincronizado():
+    """True si systemd informa que el reloj está sincronizado por NTP."""
     try:
         salida = subprocess.run(["timedatectl", "show", "-p", "NTPSynchronized", "--value"],
                                 capture_output=True, text=True, timeout=5).stdout
@@ -104,6 +116,7 @@ def reloj_confiable():
 
 
 def esperar_reloj(maximo_seg=120):
+    """Espera hasta maximo_seg a que el reloj sea confiable; True si lo es."""
     for _ in range(maximo_seg):
         if reloj_confiable():
             return True
@@ -112,7 +125,14 @@ def esperar_reloj(maximo_seg=120):
 
 
 class Pipeline:
-    def __init__(self, fuente, motor, plazas, resolucion, base, capturas=3, votos_minimos=2):
+    """Lectura de una plaza (capturas, recorte, OCR, corrección, verificación por
+    forma, validación y votación) y registro del resultado en la base."""
+    def __init__(self, fuente, motor, plazas, resolucion, base, capturas=3, votos_minimos=2,
+                 verificar=False, dir_capturas=None):
+        """fuente: FuenteImagen; motor: MotorOCR; plazas y resolucion: zonas de
+        config/plazas.json; base: BaseDatos. Registra la patente si al menos
+        votos_minimos de hasta `capturas` lecturas coinciden. verificar activa
+        verificar_forma; dir_capturas guarda el recorte de cada captura."""
         if not 1 <= votos_minimos <= capturas:
             raise ValueError(f"votos_minimos debe estar entre 1 y {capturas}")
         self.votos_minimos = votos_minimos
@@ -122,6 +142,10 @@ class Pipeline:
         self.resolucion = resolucion
         self.base = base
         self.capturas = capturas
+        self.verificar = verificar
+        self.dir_capturas = Path(dir_capturas) if dir_capturas else None
+        if self.dir_capturas:
+            self.dir_capturas.mkdir(parents=True, exist_ok=True)
 
     def leer_plaza(self, plaza):
         """Captura, recorta y lee la plaza hasta `capturas` veces."""
@@ -164,6 +188,11 @@ class Pipeline:
             texto, _ = self.motor.leer(recorte)
             tiempos["ocr"] += time.perf_counter() - inicio
             patente = corregir(texto)
+            if self.verificar:
+                patente = verificar_forma(recorte, patente)
+            if self.dir_capturas:
+                nombre = f"{datetime.now():%Y%m%d-%H%M%S}_p{plaza}_c{lectura.capturas}.png"
+                cv2.imwrite(str(self.dir_capturas / nombre), recorte)
             lectura.crudas.append(patente)
             lectura.textos_ocr.append(texto)
             formato = validar(patente)
@@ -211,10 +240,12 @@ class Pipeline:
         return lectura, completada
 
     def procesar_libre(self, plaza):
+        """Registra el egreso de la estadía abierta de la plaza."""
         return self.base.registrar_egreso(plaza, ahora())
 
 
 def main():
+    """Procesa un evento de plaza sin MQTT, con la cámara o una carpeta (pruebas)."""
     parser = argparse.ArgumentParser(description="Procesa un evento de plaza.")
     origen = parser.add_mutually_exclusive_group(required=True)
     origen.add_argument("--camara", type=int, help="índice de la cámara")
