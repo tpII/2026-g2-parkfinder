@@ -206,7 +206,7 @@ Probado con Raspberry Pi OS Lite de 64 bits (Debian 12 _bookworm_), Python 3.11,
 
 ### Cámara
 
-Ubicar la cámara de frente a las patentes, a su altura y centrada entre las plazas, fija a la maqueta, y calibrar las zonas como en el paso 4 de la [puesta en marcha](#puesta-en-marcha). La patente tiene que quedar con margen dentro de su zona para tolerar un vehículo algo corrido.
+Ubicar la cámara de frente a las patentes, a su altura, centrada entre las plazas y a unos 30 cm de ellas, fija a la maqueta, y calibrar las zonas como en el paso 4 de la [puesta en marcha](#puesta-en-marcha). La patente tiene que quedar con margen dentro de su zona para tolerar un vehículo algo corrido.
 
 ## Pruebas
 
@@ -247,9 +247,8 @@ cd web && ../venv/bin/python -m unittest      # API del tótem
 - **Videos:** [Informe de Avance de noviembre](https://youtu.be/-pc7rcMdibY) · [Plan de Proyecto](https://youtu.be/3SANUAXyRSI)
 
 ## Autores
+- **Maranzana Valentina**
+- **Perez Del Llano Thiago Tomas**
+- **Seijo Gerónimo**
 
-- **Gerónimo Seijo**
-- **Valentina Maranzana**
-- **Thiago Tomas Perez Del Llano**
-
-Docente a cargo: **Gastón Marón**.
+Docente a cargo: **Marón Gastón**
