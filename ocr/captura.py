@@ -17,10 +17,12 @@ import cv2
 
 
 class ErrorCaptura(RuntimeError):
+    """La fuente no entregó imagen (cámara desconectada, carpeta agotada)."""
     pass
 
 
 class FuenteImagen(ABC):
+    """Interfaz común de las fuentes de imagen: cámara o carpeta de fotos."""
     nombre = "fuente"
 
     @abstractmethod
@@ -33,6 +35,7 @@ class FuenteImagen(ABC):
         return [self.capturar() for _ in range(n)]
 
     def cerrar(self):
+        """Libera la fuente (por defecto, nada)."""
         pass
 
     def __enter__(self):
@@ -51,6 +54,8 @@ class FuenteCamara(FuenteImagen):
 
     def __init__(self, indice=0, ancho=1280, alto=720, formato="MJPG",
                  calentamiento=10, descarte=2):
+        """Abre la cámara con V4L2 (DirectShow en Windows), fija formato y
+        resolución y descarta `calentamiento` cuadros mientras ajusta la exposición."""
         backend = cv2.CAP_DSHOW if os.name == "nt" else cv2.CAP_V4L2
         self._cap = cv2.VideoCapture(indice, backend)
         if not self._cap.isOpened():
@@ -75,6 +80,7 @@ class FuenteCamara(FuenteImagen):
     def capturar(self):
         # La cámara sigue capturando aunque nadie lea: sin descartar lo que
         # quedó en el buffer, la foto puede ser de antes del evento.
+        """Descarta los cuadros viejos del buffer y devuelve uno nuevo (BGR)."""
         for _ in range(self._descarte):
             self._cap.grab()
         ok, imagen = self._cap.read()
@@ -83,6 +89,7 @@ class FuenteCamara(FuenteImagen):
         return imagen
 
     def cerrar(self):
+        """Libera la cámara."""
         self._cap.release()
 
 
@@ -94,6 +101,8 @@ class FuenteCarpeta(FuenteImagen):
     nombre = "carpeta"
 
     def __init__(self, carpeta, patron="*.jpg", repetir=False):
+        """Fotos de `carpeta` que cumplen `patron`, en orden; con `repetir`
+        vuelve a empezar al terminar."""
         self.rutas = sorted(Path(carpeta).glob(patron))
         if not self.rutas:
             raise ErrorCaptura(f"no hay imágenes {patron} en {carpeta}")
@@ -105,6 +114,7 @@ class FuenteCarpeta(FuenteImagen):
         return len(self.rutas)
 
     def capturar(self):
+        """Devuelve la siguiente foto de la carpeta."""
         if self._siguiente >= len(self.rutas):
             if not self._repetir:
                 raise ErrorCaptura("no quedan imágenes en la carpeta")
@@ -119,6 +129,8 @@ class FuenteCarpeta(FuenteImagen):
 
 
 def main():
+    """Prueba manual: toma n capturas de la cámara o de una carpeta, informa
+    tamaño, tiempo y brillo de cada una y, con --guardar, guarda la última."""
     parser = argparse.ArgumentParser(description="Prueba manual de una fuente de imagen.")
     origen = parser.add_mutually_exclusive_group(required=True)
     origen.add_argument("--camara", type=int, help="índice de la cámara (0 = la primera)")

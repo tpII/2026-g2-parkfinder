@@ -19,6 +19,7 @@ from test_votacion import FuenteFalsa, MotorFalso
 
 
 class PruebasRelectura(unittest.TestCase):
+    """Relectura de plazas sin patente, conexión del ESP32 y cambio de vehículo durante una desconexión."""
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         self.base = BaseDatos(Path(self.dir.name) / "prueba.db")
@@ -41,6 +42,7 @@ class PruebasRelectura(unittest.TestCase):
         return Servicio(tuberia, espera_captura=0, relectura_intervalo=0, relectura_intentos=intentos)
 
     def abierta(self, plaza):
+        """Estadía abierta de la plaza en la base de prueba."""
         return self.base._con.execute(
             "SELECT patente, ingreso FROM estadias WHERE plaza = ? AND egreso IS NULL",
             (plaza,)).fetchone()
@@ -158,6 +160,7 @@ class PruebasRelectura(unittest.TestCase):
         self.assertTrue(timedelta(minutes=9, seconds=55) <= atraso <= timedelta(minutes=10, seconds=5))
 
     def abrir_estadia(self, plaza, patente, hace_min):
+        """Abre una estadía con la patente dada, ingresada hace `hace_min` minutos."""
         from datetime import datetime, timedelta
         ingreso = (datetime.now() - timedelta(minutes=hace_min)).isoformat(timespec="seconds")
         self.base._con.execute("INSERT INTO estadias (plaza, patente, ingreso) VALUES (?, ?, ?)",
@@ -207,6 +210,7 @@ class PruebasRelectura(unittest.TestCase):
 
     @staticmethod
     def espera(servicio):
+        """Segundos hasta la próxima relectura del servicio."""
         return servicio.espera_hasta_relectura()
 
 

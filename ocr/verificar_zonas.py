@@ -88,6 +88,7 @@ def verificar(imagen, plazas, resolucion, motor):
 
 
 def main():
+    """Punto de entrada: captura (o abre --imagen) y verifica las zonas, una vez o en forma continua."""
     parser = argparse.ArgumentParser(description="Verifica las zonas de las plazas.")
     parser.add_argument("--plazas", default=str(PLAZAS))
     parser.add_argument("--camara", type=int, default=0)

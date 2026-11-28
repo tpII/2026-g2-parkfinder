@@ -5,6 +5,8 @@ from abc import ABC, abstractmethod
 
 
 class MotorOCR(ABC):
+    """Interfaz común de los motores de OCR (RNF04): el resto del sistema solo
+    usa leer(), por lo que el motor se puede cambiar sin tocar nada más."""
     nombre = "motor"
 
     @abstractmethod

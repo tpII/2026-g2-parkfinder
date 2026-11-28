@@ -51,7 +51,9 @@ CREATE TABLE IF NOT EXISTS conexion_sensado (
 
 
 class BaseDatos:
+    """Base SQLite del sistema: estadías, lecturas y conexión del ESP32."""
     def __init__(self, ruta):
+        """Abre (o crea) la base en ruta, en modo WAL, con el esquema ESQUEMA."""
         Path(ruta).parent.mkdir(parents=True, exist_ok=True)
         self._con = sqlite3.connect(ruta)
         self._con.row_factory = sqlite3.Row
@@ -102,6 +104,7 @@ class BaseDatos:
         return True
 
     def _guardar_lectura(self, lectura, momento, relectura=False):
+        """Inserta una lectura con sus tiempos y devuelve su id."""
         cursor = self._con.execute(
             """INSERT INTO lecturas (momento, plaza, patente, formato, votos, capturas,
                    lecturas_crudas, textos_ocr, t_captura_ms, t_recorte_ms, t_ocr_ms, t_total_ms,
@@ -157,4 +160,5 @@ class BaseDatos:
         ).fetchall()
 
     def cerrar(self):
+        """Cierra la conexión con la base."""
         self._con.close()

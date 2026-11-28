@@ -13,6 +13,7 @@ from base_datos import BaseDatos  # ocr/, en el path por app.py
 
 
 class PruebasTotem(unittest.TestCase):
+    """Rutas de la API del tótem sobre una base de prueba."""
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         carpeta = Path(self.dir.name)

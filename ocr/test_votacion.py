@@ -17,10 +17,12 @@ class FuenteFalsa:
     o lanza ErrorCaptura si el elemento es la excepción."""
 
     def __init__(self, textos):
+        """Guarda la secuencia de textos que devolverán las capturas."""
         self.textos = list(textos)
         self.capturas = 0
 
     def capturar(self):
+        """Devuelve el próximo texto como imagen, o lanza ErrorCaptura si el elemento previsto es esa excepción."""
         texto = self.textos[self.capturas]
         self.capturas += 1
         if texto is ErrorCaptura:
@@ -29,11 +31,14 @@ class FuenteFalsa:
 
 
 class MotorFalso:
+    """Motor que devuelve como lectura el texto previsto en la imagen."""
     def leer(self, recorte):
+        """Devuelve el "recorte" como lectura: en esta prueba ya es el texto."""
         return recorte, 0  # el "recorte" ya es el texto
 
 
 def leer(textos, capturas=3, votos_minimos=2):
+    """Lee una plaza con la secuencia de textos dada y devuelve (lectura, capturas hechas)."""
     fuente = FuenteFalsa(textos)
     tuberia = Pipeline(fuente, MotorFalso(), {"1": [0, 0, 1, 1]}, [1280, 960], base=None,
                        capturas=capturas, votos_minimos=votos_minimos)
@@ -44,6 +49,7 @@ def leer(textos, capturas=3, votos_minimos=2):
 
 
 class PruebasVotacion(unittest.TestCase):
+    """Votación entre capturas y mínimo de lecturas coincidentes del pipeline."""
     def test_dos_iguales_registra_y_corta(self):
         lectura, capturas = leer(["BJ741CY", "BJ741CY", "BJ741CY"])
         self.assertEqual(lectura.patente, "BJ741CY")
@@ -52,7 +58,7 @@ class PruebasVotacion(unittest.TestCase):
         self.assertEqual(capturas, 2)  # la tercera no hace falta
 
     def test_una_sola_valida_no_registra(self):
-        # Caso del 09/10: una "U" en lugar de la C da un formato válido pero incorrecto.
+        # Una "U" en lugar de la C da un formato válido pero incorrecto.
         lectura, capturas = leer(["BJ741UY", None, None])
         self.assertIsNone(lectura.patente)
         self.assertEqual(lectura.votos, 0)
