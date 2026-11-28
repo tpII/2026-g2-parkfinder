@@ -9,6 +9,7 @@ Uso: python simular_esp32.py [--broker localhost] [--pausa 4]
 """
 
 import argparse
+import os
 import time
 
 import paho.mqtt.client as mqtt
@@ -29,6 +30,7 @@ SIN_PAUSA = {4}  # índices que se publican inmediatamente después del anterior
 
 
 def main():
+    """Punto de entrada: lee las opciones de la línea de comandos y ejecuta el script."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--broker", default="localhost")
     parser.add_argument("--puerto", type=int, default=1883)
@@ -37,6 +39,9 @@ def main():
     args = parser.parse_args()
 
     cliente = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id="simulador-esp32")
+    # Broker con usuario: MQTT_USUARIO y MQTT_CLAVE (el usuario esp32).
+    if os.environ.get("MQTT_USUARIO"):
+        cliente.username_pw_set(os.environ["MQTT_USUARIO"], os.environ.get("MQTT_CLAVE"))
     cliente.connect(args.broker, args.puerto)
     cliente.loop_start()
 

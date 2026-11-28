@@ -10,6 +10,7 @@ Uso (desde la PC, con el venv del proyecto):
 """
 
 import argparse
+import os
 
 import paho.mqtt.client as mqtt
 
@@ -17,6 +18,7 @@ PREFIJO = "parkfinder/plaza/"
 
 
 def main():
+    """Punto de entrada: lee las opciones de la línea de comandos y ejecuta el script."""
     parser = argparse.ArgumentParser(description="Simula el aviso de un sensor de plaza.")
     parser.add_argument("plaza", nargs="?", help="número de plaza (1 = izquierda vista desde la cámara)")
     parser.add_argument("estado", nargs="?", choices=["ocupada", "libre"])
@@ -29,6 +31,9 @@ def main():
         parser.error("indicar plaza y estado (por ejemplo: 1 ocupada), o --limpiar")
 
     cliente = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id="simulador-sensor")
+    # Broker con usuario: MQTT_USUARIO y MQTT_CLAVE (el usuario esp32).
+    if os.environ.get("MQTT_USUARIO"):
+        cliente.username_pw_set(os.environ["MQTT_USUARIO"], os.environ.get("MQTT_CLAVE"))
     cliente.connect(args.broker, args.puerto)
     cliente.loop_start()
     if args.limpiar:

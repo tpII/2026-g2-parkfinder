@@ -1,0 +1,13 @@
+# Permisos por usuario de Mosquitto para ParkFinder.
+
+# ESP32: publica el estado de cada plaza y su estado de conexión (incluida la
+# última voluntad "desconectado", que el broker publica en su nombre), y el
+# diagnóstico del último reinicio.
+user esp32
+topic write parkfinder/plaza/+
+topic write parkfinder/esp32/estado
+topic write parkfinder/esp32/arranque
+
+# Servicio de la Pi (suscriptor.py): solo lee.
+user parkfinder-pi
+topic read parkfinder/#
