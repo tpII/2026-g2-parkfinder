@@ -1,8 +1,21 @@
 {
-  "_comentario": "Zonas de las plazas en la maqueta (C270 a 30 cm, 1280x960). Calibradas el 2026-10-07 sin los anclajes definitivos de la cámara: revisar al anclarla. Plaza 1 = izquierda vista desde la cámara.",
-  "resolucion": [1280, 960],
+  "_comentario": "Zonas de lectura de cada plaza: [x, y, ancho, alto] en píxeles, sobre una imagen de la resolución indicada (cámara C270 a 1280x960). Plaza 1 = izquierda vista desde la cámara. Cada zona deja unos 90 px de margen a cada lado de la patente (unos 2 cm en la maqueta). Se verifican con ocr/verificar_zonas.py.",
+  "resolucion": [
+    1280,
+    960
+  ],
   "plazas": {
-    "1": [60, 270, 595, 290],
-    "2": [670, 270, 580, 290]
+    "1": [
+      155,
+      287,
+      490,
+      220
+    ],
+    "2": [
+      652,
+      287,
+      490,
+      220
+    ]
   }
 }
