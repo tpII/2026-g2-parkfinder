@@ -39,10 +39,13 @@ namespace {
   };
 }
 
-// Para agregar una plaza, sumar una línea.
+// Para agregar una plaza, sumar una línea. El Echo va a un pin sin función en
+// el arranque (34, 35, 36 o 39, solo entrada): el GPIO 12 fija la tensión de la
+// memoria flash al arrancar, y con el Echo en alto el ESP32 no vuelve a
+// arrancar después de un reinicio.
 static Plaza plazas[] = {
   // numero, Trig, Echo, LED rojo, LED verde, ocupada, conocida, candidato, contador, inicio, distancia
-  { 1, 13, 12, 25, 26, false, false, false, 0, 0, -1 },
+  { 1, 13, 35, 25, 26, false, false, false, 0, 0, -1 },  // Echo en 35: solo entrada, sin función en el arranque
   { 2, 27, 34, 32, 33, false, false, false, 0, 0, -1 },  // Echo en 34: solo entrada, sin función en el arranque
 };
 
@@ -93,6 +96,7 @@ static void actualizarLed(const Plaza &p) {
   }
 }
 
+// Ver sensores.h.
 void sensoresIniciar() {
   for (int i = 0; i < CANTIDAD_PLAZAS; i++) {
     Plaza &p = plazas[i];
@@ -106,6 +110,7 @@ void sensoresIniciar() {
   }
 }
 
+// Ver sensores.h.
 bool sensoresActualizar(EventoPlaza &evento) {
   // Elegir la plaza de este turno y avanzar a la siguiente
   Plaza &p = plazas[plazaActual];
@@ -148,10 +153,12 @@ bool sensoresActualizar(EventoPlaza &evento) {
   return true;
 }
 
+// Ver sensores.h.
 int sensoresCantidadPlazas() {
   return CANTIDAD_PLAZAS;
 }
 
+// Ver sensores.h.
 EventoPlaza sensoresEstadoActual(int indice) {
   const Plaza &p = plazas[indice];
   return { p.numero, p.ocupada, p.ultimaDistancia, 0 };

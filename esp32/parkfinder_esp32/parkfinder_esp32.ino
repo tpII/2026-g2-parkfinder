@@ -26,6 +26,8 @@ void informar(const EventoPlaza &e) {
   publicarEstado(e.plaza, e.ocupada, e.distancia, e.inicioDeteccion);
 }
 
+// Inicia el monitor serie, los sensores y la comunicación. No publica el
+// estado inicial: se informa cuando el sensor lo confirma.
 void setup() {
   Serial.begin(115200);
   sensoresIniciar();
@@ -40,6 +42,8 @@ void setup() {
   // (~1,5 s), como cualquier cambio, y se publica (retenido) en loop().
 }
 
+// Cada INTERVALO_MS: atiende la conexión, mide la siguiente plaza y publica
+// los cambios confirmados.
 void loop() {
   comunicacionAtender();
 
