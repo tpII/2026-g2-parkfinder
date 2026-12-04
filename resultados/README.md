@@ -24,6 +24,8 @@ Maqueta final, con la verificación por forma activada (`--verificar-forma`) y l
 | `corrida_B_2026-11-27.csv` | Dos vehículos a la vez: pares de patentes colocados en las dos plazas al mismo tiempo. |
 | `servicio_A1_A2_2026-11-27.log`, `servicio_B_2026-11-27.log` | Registro del servicio durante cada corrida. |
 | `recortes_A1_A2/`, `recortes_B/` | Recorte de la zona de cada captura (`fecha-hora_pPLAZA_cCAPTURA.png`). |
+| `verificacion_forma_banco.csv` | Efecto de la verificación por forma en los 520 recortes con patente del banco de capturas: lectura del servicio sin verificación y con ella, y resultado de cada una. Se genera con `banco_pruebas/evaluar_verificacion.py`, a partir de las lecturas guardadas en `capturas.csv`. |
+| `verificacion_forma_diagnostico_BJ741CY.csv` | Lo mismo sobre las 12 capturas de diagnóstico de BJ741CY de `banco_pruebas/imagenes/diagnostico_2026-11-07/`, que no se usaron para fijar los umbrales. Esas capturas no tenían lecturas guardadas: se leyeron con `evaluar_verificacion.py --recortes` (Tesseract 5.4 en Windows). |
 | `zonas_soporte_anterior.jpg`, `zonas_soporte_definitivo.jpg` | Verificación de las zonas (`ocr/verificar_zonas.py`) con el soporte de la cámara de A1 y A2, y con el definitivo, usado desde la corrida B. |
 
 El banco de capturas de la misma maqueta (28 escenas, 520 recortes) está en `banco_pruebas/imagenes/maqueta_final/`: `capturas.csv` con cada lectura, `variantes.csv` con las variantes de preprocesamiento y los recortes `cNN_pN.png` de cada escena. Las capturas completas (`cNN.jpg`) no se versionan.

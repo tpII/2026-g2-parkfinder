@@ -1,0 +1,13 @@
+archivo,esperada,texto_ocr,sin_verificacion,con_verificacion,resultado_sin,resultado_con
+00_recorte.png,BJ741CY,BJ741CY,BJ741CY,BJ741CY,correcta,correcta
+01_recorte.png,BJ741CY,BO741CY,BO741CY,BJ741CY,incorrecta,correcta
+02_recorte.png,BJ741CY,BO741CY,BO741CY,BJ741CY,incorrecta,correcta
+03_recorte.png,BJ741CY,BU741CY,BU741CY,BJ741CY,incorrecta,correcta
+04_recorte.png,BJ741CY,BJ741CY,BJ741CY,BJ741CY,correcta,correcta
+05_recorte.png,BJ741CY,BU741CY,BU741CY,BJ741CY,incorrecta,correcta
+06_recorte.png,BJ741CY,BJ741CY,BJ741CY,BJ741CY,correcta,correcta
+07_recorte.png,BJ741CY,BU741CY,BU741CY,BJ741CY,incorrecta,correcta
+08_recorte.png,BJ741CY,BJ741CY,BJ741CY,BJ741CY,correcta,correcta
+09_recorte.png,BJ741CY,BU741CY,BU741CY,BJ741CY,incorrecta,correcta
+10_recorte.png,BJ741CY,BU741CY,BU741CY,BJ741CY,incorrecta,correcta
+11_recorte.png,BJ741CY,BO741CY,BO741CY,BJ741CY,incorrecta,correcta
