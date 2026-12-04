@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="web/static/logo.svg" alt="ParkFinder" width="90">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner_oscuro.svg">
+    <img src="docs/img/banner.svg" alt="ParkFinder" width="520">
+  </picture>
 </p>
-
-<h1 align="center">ParkFinder</h1>
 
 <p align="center">
   Sistema de localización de vehículos en estacionamiento<br>
@@ -167,9 +168,14 @@ Con el sistema ya instalado (ver [Instalación desde cero](#instalación-desde-c
 
 ### Raspberry Pi
 
-Probado con Raspberry Pi OS Lite de 64 bits (Debian 12 _bookworm_), Python 3.11, Tesseract 5.3.0 y Mosquitto 2.0.11, con el usuario `g2` y el código en `~/parkfinder`.
+Probado con Raspberry Pi OS (Legacy) Lite de 64 bits (Debian 12 _bookworm_), Python 3.11, Tesseract 5.3.0 y Mosquitto 2.0.11, con el usuario `g2` y el código en `~/parkfinder`. La versión actual de Raspberry Pi OS se basa en Debian 13 y trae otra versión de Python, con la que el sistema no se probó.
 
-1. Grabar Raspberry Pi OS Lite en el _pendrive_ y preparar la **microSD de arranque**, que permite arrancar con la cámara conectada: [`docs/despliegue/SD_ARRANQUE.md`](docs/despliegue/SD_ARRANQUE.md).
+1. Grabar Raspberry Pi OS (Legacy) Lite de 64 bits en el _pendrive_ con Raspberry Pi Imager, configurando en sus opciones:
+   - **nombre de equipo `parkfinder`:** el ESP32 busca el _broker_ como `parkfinder.local`;
+   - **usuario `g2`:** los servicios corren con ese usuario desde `/home/g2/parkfinder`;
+   - la red WiFi con internet, para la instalación, y el acceso por SSH.
+
+   Después, preparar la **microSD de arranque**, que permite arrancar con la cámara conectada: [`docs/despliegue/SD_ARRANQUE.md`](docs/despliegue/SD_ARRANQUE.md).
 2. Conectar e instalar el **RTC**: [`docs/despliegue/RTC_DS3231.md`](docs/despliegue/RTC_DS3231.md).
 3. Instalar los paquetes y el código (con internet):
 
@@ -195,7 +201,7 @@ Probado con Raspberry Pi OS Lite de 64 bits (Debian 12 _bookworm_), Python 3.11,
 
 1. IDE de Arduino 2.3.10. En **Preferencias > URL adicionales del gestor de placas**, agregar `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json` e instalar **esp32** de Espressif Systems, versión **3.3.12**.
 2. Instalar la biblioteca **MQTT** de Joël Gähwiler, versión **2.5.3**, desde el gestor de bibliotecas, o copiar [`esp32/bibliotecas/MQTT`](esp32/bibliotecas) a `Documentos/Arduino/libraries/`.
-3. Copiar `esp32/parkfinder_esp32/credenciales_ejemplo.h` como `credenciales.h` y completar la red `ParkFinder` y el usuario `esp32` del _broker_. Este archivo no se versiona.
+3. Copiar `esp32/parkfinder_esp32/credenciales_ejemplo.h` como `credenciales.h` y completar la red `ParkFinder` y el usuario `esp32` del _broker_. Borrar las líneas de `WIFI_SSID_2` y `WIFI_CLAVE_2`, para que el ESP32 solo se conecte a la red propia. Este archivo no se versiona.
 4. Abrir `parkfinder_esp32.ino`, elegir la placa **ESP32 Dev Module** y el puerto, y cargarlo. Con `arduino-cli`:
 
    ```bash
