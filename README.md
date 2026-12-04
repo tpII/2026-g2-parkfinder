@@ -242,15 +242,14 @@ cd web && ../venv/bin/python -m unittest      # API del tótem
 <p align="center"><i>Cámara sobre la maqueta: zona de cada plaza (azul) y patente encontrada (verde).</i></p>
 
 <p align="center">
-  <img src="docs/img/esp32.jpg" alt="ESP32 con sensores y LED" width="600">
+  <img src="docs/img/montaje.jpg" alt="Montaje del ESP32 en la maqueta final" width="700">
 </p>
-<p align="center"><i>ESP32 con los dos sensores y los dos LED.</i></p>
+<p align="center"><i>Montaje en la maqueta final: ESP32 y divisores de tensión en la protoboard, detrás de la pared de las plazas, junto a la Raspberry Pi. El conexionado está en el <a href="#materiales">esquemático</a>.</i></p>
 
 ## Documentación
 
 - 📓 **Bitácora:** [wiki del repositorio](https://github.com/tpII/2026-g2-parkfinder/wiki)
 - **Informes:** [`informes/`](informes)
-- **Videos:** [Informe de Avance de noviembre](https://youtu.be/-pc7rcMdibY) · [Plan de Proyecto](https://youtu.be/3SANUAXyRSI)
 
 ## Autores
 - **Maranzana Valentina**
